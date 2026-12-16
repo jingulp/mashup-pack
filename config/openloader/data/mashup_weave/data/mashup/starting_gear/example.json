@@ -1,0 +1,26 @@
+{
+  "title": "Example Kit",
+  "players": [],
+  "line": "Here. It's not much, but it's sharp.",
+  "items": [
+    {
+      "item": "minecraft:iron_sword"
+    },
+    {
+      "item": "minecraft:iron_helmet",
+      "slot": "head"
+    },
+    {
+      "item": "minecraft:shield",
+      "slot": "offhand"
+    },
+    {
+      "item": "minecraft:bread",
+      "count": 16
+    },
+    {
+      "item": "minecraft:torch",
+      "count": 32
+    }
+  ]
+}

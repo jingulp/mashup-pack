@@ -1,0 +1,42 @@
+{
+  "name": "Storage Without End",
+  "icon": "ae2:controller",
+  "category": "patchouli:loom",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Craft first:$() Find a $(l)meteorite$() (a $(item)Meteorite Compass$() points to one): sky stone, certus quartz and the $(item)Inscriber$() presses are inside. Build the Inscriber, then an $(item)ME Controller$(), an $(item)ME Drive$() with a $(item)1k ME Item Storage Cell$(), a terminal, and cable between them.",
+      "title": "How to Start"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Powered by:$() Electricity (FE) into an $(item)Energy Acceptor$() on the network.$(br2)$(l)Makes:$() Every item you own in one searchable list, from any terminal on the cable. Later: autocrafting."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "An $(item)ME Interface$() within three blocks of a hero $(l)bench$() feeds it whatever you tell it to stock. One by the $(l)Hearth$() stocking a feast keeps supper laid. With a $(item)Crafting Card$() and patterns, the network makes more as they're used.",
+      "title": "Feeding the Base"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Ender Storage$(): an $(item)Ender Chest$() or $(item)Ender Tank$() with three colors on its lid shares its contents with every other one set to the same colors, anywhere in the world. An $(item)Ender Pouch$() opens it from your pocket. Agree your colors with your friends.",
+      "title": "Ender Storage"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Craft first:$() A $(item)Workbench Plus$() first (iron, gold and diamond blocks and redstone): the quarry is made in it, from 32 diamonds, 32 gold, 64 iron, 16 redstone and 4 ender pearls, and so is the $(item)Marker Plus$(). Set markers round the square you want dug.",
+      "title": "How to Start"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Powered by:$() Electricity (FE) into the quarry (and into the workbench while it works).$(br2)$(l)Makes:$() Everything inside the marked square, down to the bottom of the world, into a chest you place beside it."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A quarry throws out more deepslate, tuff and andesite than anyone can build with. The town's $(l)Prospector$() takes it by the stack for emeralds, and a quarry at work by his house makes him feel at home.",
+      "title": "Where It Goes"
+    }
+  ],
+  "advancement": "mashup:way/open2"
+}

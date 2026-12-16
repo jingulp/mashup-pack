@@ -1,0 +1,25 @@
+{
+  "name": "The King",
+  "icon": "antarchy:king_scale",
+  "category": "patchouli:usurpers",
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "antarchy:king_scale",
+      "text": "He banished his own Queen and rules alone from the royal tree. Mid-fight he issues decrees and calls every creature near him to his side. A flock of Terrible Terrors is caged in his branches.",
+      "title": "The King"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Where:$() The royal tree in Elythia (ride a brown ant through to Elythia).$(br2)$(l)Captive:$() Terrible Terror flock$(br)$(l)Gift:$() Royal Vigor (see Weaver Gifts)",
+      "title": "Lair"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "He issues decrees in the fight, and between them he commands the hostile creatures around him to fight for him for a while. His heads bite and he fires a beam from range. Clear his crowd, then close in. Act V gear (Ultimate armor or the MekaSuit).",
+      "title": "The Fight"
+    }
+  ],
+  "advancement": "mashup:path/act4"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Still Minecraft",
+  "icon": "minecraft:grass_block",
+  "category": "patchouli:weave",
+  "sortnum": -1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Play the way you always have. Punch a tree, build a shelter, find iron. Until someone among you wears a full set of iron armor, nothing new comes looking for you: the nights are ordinary nights.$(br2)There is more out here than you're used to, and it will wait until you go looking.",
+      "title": "Still Minecraft"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "This book is short on purpose. It fills in as the world opens up: each time you beat an act's boss, new chapters appear.",
+      "title": "It Grows"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The recipe list ($(l)JEI$(), the item panel beside your inventory) works the same way. Until then it lists plain Minecraft. Then building blocks and storage, and the next morning what comes after. The rest stays out of sight until you get there."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Someone is walking the road toward you. He'll be there on your second morning, and he's carrying something for you.$(br2)Ask him anything. Show him anything you pick up and he'll tell you what it's for.",
+      "title": "A Visitor"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The soft light and shadows are a shader. If the game runs slowly:$(br2)$(li)Press $(l)K$() to switch it off or on.$(li)Or keep it and lower it: $(l)Options > Video Settings > Shader Packs > Shader Pack Settings$(), then set $(l)Profile$() to Low or Potato.$(li)Lower $(l)Render Distance$() to 8-10.",
+      "title": "If It Runs Slowly"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "High and below keep every mod's lamps and machines looking right. Profiles above High trace colored light from vanilla blocks only."
+    }
+  ]
+}

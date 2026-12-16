@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/explore_act4",
+  "display": {
+    "icon": {
+      "item": "create:track"
+    },
+    "title": "Through the Fire",
+    "description": "Ride a train through a Nether portal.",
+    "frame": "goal",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

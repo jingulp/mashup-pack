@@ -1,0 +1,10 @@
+# J.A.R.V.I.S PLAYLIST
+# Change the text after name= to choose the playlist name displayed in-game.
+name=My Stark Playlist
+
+# Put one exact .ogg filename per line below. The order here is the play order.
+# Remove the # from the example lines after replacing them with your real filenames.
+#
+# workshop_theme.ogg
+# battle mix 01.ogg
+# flying_song.ogg

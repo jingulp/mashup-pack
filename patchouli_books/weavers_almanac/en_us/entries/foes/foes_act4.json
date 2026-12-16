@@ -1,0 +1,14 @@
+{
+  "name": "Act IV: The Wither",
+  "icon": "minecraft:wither_skeleton_skull",
+  "category": "patchouli:foes",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Where:$() You make it: four soul sand in a T and three wither skeleton skulls (Nether fortresses) on top.$(br2)$(l)The fight:$() The Ladder puts it in Act IV. Fight it far from home or deep underground, because it breaks blocks. Bring Smite, milk for the withering, and a bow; at half health its armor turns arrows, so close in.",
+      "title": "The Wither"
+    }
+  ],
+  "advancement": "mashup:path/act3"
+}

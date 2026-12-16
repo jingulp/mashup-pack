@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/build_act3",
+  "display": {
+    "icon": {
+      "item": "minecraft:spyglass"
+    },
+    "title": "Seen From the Road",
+    "description": "Raise a tower over JP's town, with a bell or a clock on it.",
+    "frame": "goal",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

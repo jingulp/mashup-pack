@@ -1,0 +1,15 @@
+{
+  "name": "Spine Volley",
+  "icon": "minecraft:spectral_arrow",
+  "category": "patchouli:gifts",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:spectral_arrow",
+      "text": "Loose a glowing Nadder spine (spectral arrow). Ability key, 1.5 s cooldown.$(br2)$(l)Reclaimed from:$() The Harbinger, Keeper of the Iron Cage",
+      "title": "Spine Volley"
+    }
+  ],
+  "advancement": "mashup:path/act1"
+}

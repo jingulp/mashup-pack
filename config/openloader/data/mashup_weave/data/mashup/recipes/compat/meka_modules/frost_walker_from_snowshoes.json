@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanism"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "artifacts"
+    }
+  ],
+  "pattern": [
+    "A#A",
+    "APA"
+  ],
+  "key": {
+    "A": {
+      "tag": "forge:alloys/elite"
+    },
+    "#": {
+      "item": "artifacts:snowshoes"
+    },
+    "P": {
+      "item": "mekanism:module_base"
+    }
+  },
+  "result": {
+    "item": "mekanism:module_frost_walker_unit"
+  }
+}

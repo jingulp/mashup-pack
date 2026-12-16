@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/build",
+  "display": {
+    "icon": {
+      "item": "minecraft:chiseled_bookshelf"
+    },
+    "title": "A Library",
+    "description": "Read the power of a chiseled bookshelf.",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

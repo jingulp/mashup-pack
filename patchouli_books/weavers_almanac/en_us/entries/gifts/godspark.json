@@ -1,0 +1,15 @@
+{
+  "name": "Godspark",
+  "icon": "minecraft:gold_ingot",
+  "category": "patchouli:gifts",
+  "sortnum": 12,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:gold_ingot",
+      "text": "Your punches hit like a god's: +3 unarmed damage. (passive)$(br2)$(l)Reclaimed from:$() Defeat a god of one of the five Civilizations.",
+      "title": "Godspark"
+    }
+  ],
+  "advancement": "mashup:path/act1"
+}

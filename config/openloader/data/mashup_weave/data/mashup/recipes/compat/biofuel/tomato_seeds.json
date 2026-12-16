@@ -1,0 +1,22 @@
+{
+  "type": "mekanism:crushing",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanism"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "farmersdelight"
+    }
+  ],
+  "input": {
+    "ingredient": {
+      "item": "farmersdelight:tomato_seeds"
+    }
+  },
+  "output": {
+    "count": 2,
+    "item": "mekanism:bio_fuel"
+  }
+}

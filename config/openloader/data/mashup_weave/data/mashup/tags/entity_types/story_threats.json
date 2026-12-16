@@ -1,0 +1,85 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#mashup:kaiju",
+      "required": false
+    },
+    {
+      "id": "#mashup:bosses",
+      "required": false
+    },
+    {
+      "id": "#mashup:uninvited",
+      "required": false
+    },
+    {
+      "id": "mashup:kingpin",
+      "required": false
+    },
+    {
+      "id": "mashup:green_goblin",
+      "required": false
+    },
+    {
+      "id": "mashup:mysterio",
+      "required": false
+    },
+    {
+      "id": "mashup:ultron",
+      "required": false
+    },
+    {
+      "id": "mashup:thanos",
+      "required": false
+    },
+    {
+      "id": "mashup:doom",
+      "required": false
+    },
+    {
+      "id": "mashup:ultron_sentry",
+      "required": false
+    },
+    {
+      "id": "mashup:mysterio_drone",
+      "required": false
+    },
+    {
+      "id": "mashup:doombot",
+      "required": false
+    },
+    {
+      "id": "mashup:henchman",
+      "required": false
+    },
+    {
+      "id": "mashup:cull_obsidian",
+      "required": false
+    },
+    {
+      "id": "mashup:proxima_midnight",
+      "required": false
+    },
+    {
+      "id": "mashup:corvus_glaive",
+      "required": false
+    },
+    {
+      "id": "mashup:ebony_maw",
+      "required": false
+    },
+    {
+      "id": "mashup:supergiant",
+      "required": false
+    },
+    {
+      "id": "mashup:outrider",
+      "required": false
+    },
+    {
+      "id": "mashup:astral_doom",
+      "required": false
+    }
+  ]
+}

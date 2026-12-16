@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "legendsmod"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "projectred_core"
+    }
+  ],
+  "ingredients": [
+    {
+      "item": "projectred_core:sapphire"
+    }
+  ],
+  "result": {
+    "item": "legendsmod:sapphire"
+  }
+}

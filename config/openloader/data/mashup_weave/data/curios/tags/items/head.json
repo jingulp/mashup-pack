@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "mashup:miners_lamp",
+      "required": false
+    },
+    {
+      "id": "mashup:ember_lamp",
+      "required": false
+    }
+  ]
+}

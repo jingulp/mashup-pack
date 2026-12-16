@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/mine_act2",
+  "display": {
+    "icon": {
+      "item": "mashup:thread_shard"
+    },
+    "title": "A Seam of Light",
+    "description": "Break a thread crystal out of a deep geode.",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

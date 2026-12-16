@@ -1,0 +1,25 @@
+{
+  "name": "The Queen",
+  "icon": "antarchy:queen_scale",
+  "category": "patchouli:usurpers",
+  "sortnum": 9,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "antarchy:queen_scale",
+      "text": "Once she ruled Elythia beside the King, until he struck her down and threw her out. Bitter, and stronger for her fall through the dimensions, she tears black holes in the world. A Hobgobbler that wandered into her domain never wandered out.",
+      "title": "The Queen"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Where:$() The underside of Thoraxis (ride a red ant through to Thoraxis; Antarchy's guide disk gives coordinates).$(br2)$(l)Captive:$() Hobgobbler$(br)$(l)Gift:$() Antling (see Weaver Gifts)",
+      "title": "Lair"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Her heads bite; she fires beams from range (up to three at once later in the fight) and opens black holes that last twenty seconds. Close the distance (she can't beam you up close) and stay clear of a black hole. Act IV gear (Cataclysm or Antarchy weapons, Protection IV).",
+      "title": "The Fight"
+    }
+  ],
+  "advancement": "mashup:path/act3"
+}

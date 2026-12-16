@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "antarchy:myrmite_iron_ore",
+      "required": false
+    },
+    {
+      "id": "antarchy:broodstone_iron_ore",
+      "required": false
+    },
+    {
+      "id": "antarchy:rockite_iron_ore",
+      "required": false
+    }
+  ]
+}

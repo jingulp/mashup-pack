@@ -1,0 +1,78 @@
+{
+  "name": "Stark's Workshop",
+  "icon": "mashup:arc_reactor",
+  "category": "patchouli:workshops",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Craft first:$() An $(item)Accelerator Emitter$(), forty or more $(item)Accelerator Conduit$(), a $(item)Beam Prism$() and a $(item)Target Cradle$() (their recipes follow).$(br2)$(l)Powered by:$() 10,000 FE every tick into the emitter; switch it on by hand, by redstone or by computer.",
+      "title": "How to Start"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Makes:$() The $(l)Synthesized Element$() from an AE2 Singularity or a Vibranium Ingot; four $(l)Pym Particles$() from Antimetal."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Stark's first reactor ran on $(l)palladium$(), and it was killing him. With no element fit to replace it, he made one: he tore through his workshop to build a particle accelerator, and aimed its beam with a prism by hand.",
+      "title": "A New Element"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Place the $(item)Accelerator Emitter$().$(li)Lay $(item)Accelerator Conduit$() out of it in a ring around the room (at least $(l)40$()), ending in a $(item)Beam Prism$() back within a few blocks of the emitter.$(li)Put a $(item)Target Cradle$() in line with the prism and set the target on it.$(li)Right-click the prism to turn it until the beam meets the cradle.",
+      "title": "Building the Ring"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Power the emitter (10,000 FE a tick) and right-click it to switch on."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The beam runs the ring, leaves the prism and strikes the target for thirty seconds:$(li)an AE2 $(item)Singularity$() or a $(item)Vibranium Ingot$() becomes the $(l)Synthesized Element$();$(li)Antarchy $(item)Antimetal$() becomes four $(l)Pym Particles$().",
+      "title": "Firing It"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Mis-aimed, it scorches the wall. If the ring is broken, sparks fly where it stops."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:accelerator_emitter",
+      "text": "Too big for a crafting table: a Create $(l)Mechanical Crafter$() grid builds it from precision mechanisms, electron tubes, a brass casing, a Mekanism laser and energy tablet, elite circuits and steel. JEI shows the layout."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:heroes/accelerator_conduit"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:heroes/beam_prism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:heroes/target_cradle"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "legends_superheroes:palladium_arc_reactor",
+      "text": "Carried, it charges everything you wear that holds power. It also poisons your blood: its readout shows the toxicity climb, dark veins show at your chest, and past the danger mark it saps you."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:arc_reactor",
+      "text": "Swap the palladium for the new element: ten times the charge, and it cleans your blood. The $(l)MekaSuit Bodyarmor$() is built around one, so a worn MekaSuit keeps itself charged. On the Malibu road the Stark Garage builds it too, and flying stops poisoning you for good."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "legends_superheroes:palladium_arc_reactor",
+      "text": "Assembled on a Create line, not crafted: a copper sheet, then Deployers set in the palladium core, two copper coils and a glass pane, and a Press seals it. Hold W on it for the build.",
+      "title": "The Arc Reactor"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:heroes/arc_reactor"
+    }
+  ],
+  "advancement": "mashup:path/act3"
+}

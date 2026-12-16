@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/build",
+  "display": {
+    "icon": {
+      "item": "minecraft:red_bed"
+    },
+    "title": "A Roof for JP",
+    "description": "Build JP a bed with a roof over it, near his home.",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+name = "TheSham-1.20.1-1.2.2-forge"
+filename = "TheSham-1.20.1-1.2.2-forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/d6VERVda/versions/G6xD5pCJ/TheSham-1.20.1-1.2.2-forge.jar"
+hash-format = "sha512"
+hash = "1971c68d5ea45deca140f5ff7a457f9a1b60398eed9ce9ffc03ee91f0420469b537b4529aee98e43cbf0bea71db6022da0457feffeadd953344be59258031c5c"

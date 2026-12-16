@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:path/act4",
+  "display": {
+    "icon": {
+      "item": "legends_superheroes:mjolnir_mcu"
+    },
+    "title": "Act V: Titan",
+    "description": "Scylla at the Acropolis, or Thanos himself. The Star Forge and the arc reactor are worth building now.",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "parent": "mashup:usurpers/root",
+  "display": {
+    "icon": {
+      "item": "cataclysm:void_eye"
+    },
+    "title": "The Ender Guardian",
+    "description": "Free the captive Night Fury and reclaim the Gift Voidstep (its key: Almanac > Weaver Gifts). Ruined Citadel in the End. Void Eye (needs a ruby from the World Below).",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "kill": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "cataclysm:ender_guardian"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "mashup:usurper/ender_guardian",
+    "experience": 250
+  }
+}

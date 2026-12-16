@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "sym_industries"
+    }
+  ],
+  "ingredients": [
+    {
+      "item": "mashup:synthesized_element"
+    }
+  ],
+  "result": {
+    "item": "sym_industries:synthetic_vibranium",
+    "count": 2
+  }
+}

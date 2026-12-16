@@ -1,0 +1,26 @@
+{
+  "name": "MineVegas Casino",
+  "icon": "roulettecasino:slot_machine",
+  "category": "patchouli:worlds",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Build a casino: roulette, blackjack, poker, slots, the fortune wheel, Plinko and the duck derby. Hire a croupier (a villager) to deal.$(br2)$(l)House rules:$() you can bet $(l)any amount of any single item$(): coins, diamonds, dragon scales, enchanted books, a stack of dirt.",
+      "title": "The Casino"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Things that hold other things can't be bet: shulker boxes, filled storage cells, machines carrying energy or fluid. A win copies the stake, and the house won't copy a warehouse.$(li)The Stones and the Gauntlet are never bets.$(li)The house always wins in the end.",
+      "title": "The Fine Print"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Play long enough and the man who owns every casino will notice you. See $(l)The Kingpin$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "roulettecasino:slot_machine"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Netherite Monstrosity",
+  "icon": "cataclysm:monstrous_eye",
+  "category": "patchouli:usurpers",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "cataclysm:monstrous_eye",
+      "text": "A walking furnace of netherite that guards the Deep Forge. A Gronckle is chained there, forced to smelt rock for it.",
+      "title": "Netherite Monstrosity"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Where:$() Soul Black Smith forge in the Nether. Monstrous Eye (needs Kaiju bone).$(br2)$(l)Captive:$() Gronckle$(br)$(l)Gift:$() Molten Hide (see Weaver Gifts)",
+      "title": "Lair"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A body as solid as a wall (you can't walk through it) that smashes, breathes jets of flame, and lobs lava bombs (the lava lingers) and flare bombs. Fire Resistance, room to back away, and Act II gear (diamond or titanium, Protection).",
+      "title": "The Fight"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "cataclysm:monstrous_eye",
+      "text": "The eye that finds this lair."
+    }
+  ],
+  "advancement": "mashup:path/act1"
+}

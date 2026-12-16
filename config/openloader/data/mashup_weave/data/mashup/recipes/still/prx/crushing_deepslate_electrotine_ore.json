@@ -1,0 +1,38 @@
+{
+  "type": "create:crushing",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "projectred_exploration"
+    }
+  ],
+  "ingredients": [
+    {
+      "item": "projectred_exploration:deepslate_electrotine_ore"
+    }
+  ],
+  "processingTime": 350,
+  "results": [
+    {
+      "item": "projectred_core:electrotine_dust",
+      "count": 6
+    },
+    {
+      "item": "projectred_core:electrotine_dust",
+      "count": 3,
+      "chance": 0.5
+    },
+    {
+      "item": "create:experience_nugget",
+      "chance": 0.75
+    },
+    {
+      "item": "minecraft:cobbled_deepslate",
+      "chance": 0.125
+    }
+  ]
+}

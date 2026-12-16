@@ -1,0 +1,28 @@
+{
+  "name": "Tools of the Weave",
+  "icon": "mashup:tempest_vane",
+  "category": "patchouli:weave",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:prospector_pan",
+      "text": "Right-click flowing water to pan it: nuggets, clay, coins, titanium, and once in a while a ruby washed up from Below. Still water pays out a quarter as often; rivers are luckiest."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:tempest_vane",
+      "text": "Right-click to read the wind, the coming rain and thunder (Skrill and Kaiju weather) and whether tonight is a thin night."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:ward_rug",
+      "text": "Lay it near (or tucked under) your bed. A Bedlam that wakes beside it catches soul fire, and the rug burns away."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:ward_rug_from_phantom",
+      "text": "A phantom's membrane will do in place of a nightmare scale."
+    }
+  ]
+}

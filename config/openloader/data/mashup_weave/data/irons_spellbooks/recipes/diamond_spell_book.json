@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DHH",
+    "TEP",
+    "DHH"
+  ],
+  "key": {
+    "D": {
+      "tag": "forge:gems/diamond"
+    },
+    "E": {
+      "item": "minecraft:enchanted_book"
+    },
+    "T": {
+      "item": "irons_spellbooks:magic_cloth"
+    },
+    "H": {
+      "item": "irons_spellbooks:hogskin"
+    },
+    "P": {
+      "item": "create:precision_mechanism"
+    }
+  },
+  "result": {
+    "item": "irons_spellbooks:diamond_spell_book",
+    "count": 1
+  }
+}

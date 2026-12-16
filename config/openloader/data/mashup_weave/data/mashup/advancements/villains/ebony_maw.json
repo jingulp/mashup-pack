@@ -1,0 +1,22 @@
+{
+  "parent": "mashup:villains/root",
+  "display": {
+    "icon": {
+      "item": "mashup:ebony_maw_spawn_egg"
+    },
+    "title": "Ebony Maw",
+    "description": "Defeat Ebony Maw of the Black Order.",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 200
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/make",
+  "display": {
+    "icon": {
+      "item": "prettypipes:pipe"
+    },
+    "title": "Sorted",
+    "description": "Make a Pretty Pipe.",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "civilizations:boss_anubis",
+      "required": false
+    },
+    {
+      "id": "civilizations:boss_artemis",
+      "required": false
+    },
+    {
+      "id": "civilizations:boss_loki",
+      "required": false
+    },
+    {
+      "id": "civilizations:boss_mercury",
+      "required": false
+    },
+    {
+      "id": "civilizations:boss_wukong",
+      "required": false
+    }
+  ]
+}

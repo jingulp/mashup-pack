@@ -1,0 +1,37 @@
+{
+  "name": "Power Plants",
+  "icon": "mekanismgenerators:heat_generator",
+  "category": "patchouli:loom",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Alternators on water wheels run a workshop. A base needs a power plant.$(li)$(item)Heat Generator$(): burns wood or coal, and draws more from lava around it.$(li)$(item)Solar$() and $(item)Wind Generators$(): free, slow; wind is better the higher it stands, and in a storm (twice in rain, two and a half times in thunder).",
+      "title": "Mekanism Generators"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(item)Bio-Generator$(): biofuel, crushed from plants, the farm's straw and scraps too.$(li)$(item)Gas-Burning Generator$(): burns fuel gases (JEI shows which).$(br2)Big work (the Star Forge, the accelerator, antimatter) needs a reactor."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lightning that strikes beside a block that stores power fills it: a strike is worth 120,000 FE, shared among up to four. Set a $(item)lightning rod$() over an $(item)Energy Cube$() or an $(item)Accumulator$() and every storm tops it up. Some heroes carry their own storm.",
+      "title": "Bottled Lightning"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "An $(item)Industrial Turbine$() wants dozens of $(item)Turbine Blades$(). Put them on a Create belt: a steel ingot, a deployer with a second ingot, one with $(item)Infused Alloy$(), a press, then a saw. Each blade costs two steel that way, not four.",
+      "title": "A Blade Line"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Craft first:$() A hollow box of $(item)Fission Reactor Casing$() (reactor glass to watch it), columns of $(item)Fission Fuel Assemblies$() with a $(item)Control Rod Assembly$() on top of each, and $(item)Fission Reactor Ports$() in the walls for fuel, coolant and waste.",
+      "title": "How to Start"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Powered by:$() Fissile fuel, made from Antarchy uranium in Mekanism's chemical machines, and coolant (water). Start it slowly and watch the heat: a reactor that overheats takes the base with it.$(br2)$(l)Makes:$() Heat, which boils the coolant into steam: an $(item)Industrial Turbine$() turns steam into electricity. Its $(item)Nuclear Waste$() goes into a $(item)Solar Neutron Activator$() for $(l)Polonium$()."
+    }
+  ],
+  "advancement": "mashup:way/open2"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Act I: The City Rulers",
+  "icon": "civilizations:rome_coin",
+  "category": "patchouli:foes",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Where:$() A city's ruler waits behind a locked door at the heart of the city. Earn its key: in Egypt finish the city's quests; in China and Rome gather the key fragments and put them together; in Greece the key is hidden in the Temple of Artemis. No key is recorded for the Norse king, Bjorn Ironside.",
+      "title": "The Five Rulers"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)The fight:$() A duel with a seasoned warrior. Iron armor and a shield, food in your off-hand and room to back off. Beating a ruler moves the world on, and among their things are pages of $(l)Fisk's ledger$().",
+      "title": "The Fight"
+    }
+  ]
+}

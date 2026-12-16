@@ -1,0 +1,21 @@
+{
+  "name": "Antling",
+  "icon": "antarchy:queen_scale",
+  "background": "minecraft:textures/block/podzol_top.png",
+  "abilities": {
+    "shrink": {
+      "type": "palladium:size",
+      "scale": 0.3,
+      "conditions": {
+        "enabling": [
+          {
+            "type": "palladium:toggle",
+            "cooldown": 20
+          }
+        ]
+      },
+      "icon": "mashup:textures/gui/ability/antling_shrink.png",
+      "title": "Antling: Shrink"
+    }
+  }
+}

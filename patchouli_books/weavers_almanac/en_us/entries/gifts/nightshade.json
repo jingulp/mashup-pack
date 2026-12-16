@@ -1,0 +1,15 @@
+{
+  "name": "Nightshade",
+  "icon": "antarchy:nightmare_scale",
+  "category": "patchouli:gifts",
+  "sortnum": 14,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "antarchy:nightmare_scale",
+      "text": "Toggle: fade into invisibility like a false bed in the dark.$(br2)$(l)Reclaimed from:$() Survive a Bedlam on a thin night and destroy it.",
+      "title": "Nightshade"
+    }
+  ],
+  "advancement": "mashup:path/act1"
+}

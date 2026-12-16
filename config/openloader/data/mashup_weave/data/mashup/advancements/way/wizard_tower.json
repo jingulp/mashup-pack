@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/explore_act2",
+  "display": {
+    "icon": {
+      "item": "irons_spellbooks:scroll"
+    },
+    "title": "A Wizard's Tower",
+    "description": "Stand inside a wizard's tower.",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

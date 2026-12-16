@@ -1,0 +1,113 @@
+{
+  "name": "Nanotech",
+  "icon": "mashup:nano_housing",
+  "background": "minecraft:textures/block/gold_block.png",
+  "abilities": {
+    "nanites": {
+      "type": "palladium:command",
+      "first_tick_commands": [
+        "starksuit nanites"
+      ],
+      "commands": [],
+      "last_tick_commands": [],
+      "icon": "mashup:textures/gui/ability/nanotech_nanites.png",
+      "title": "Nanites",
+      "conditions": {
+        "enabling": [
+          {
+            "type": "palladium:action",
+            "cooldown": 25
+          }
+        ]
+      }
+    },
+    "repulsor": {
+      "type": "palladium:projectile",
+      "entity_type": "mashup:repulsor",
+      "velocity": 2.0,
+      "inaccuracy": 0.0,
+      "icon": "mashup:textures/gui/ability/nanotech_repulsor.png",
+      "title": "Repulsor",
+      "conditions": {
+        "enabling": [
+          {
+            "type": "palladium:action",
+            "cooldown": 10
+          }
+        ],
+        "unlocking": [
+          {
+            "type": "palladium:has_tag",
+            "tag": "mashup_nano_suited"
+          }
+        ]
+      }
+    },
+    "unibeam": {
+      "type": "palladium:command",
+      "first_tick_commands": [
+        "starksuit unibeam"
+      ],
+      "commands": [],
+      "last_tick_commands": [],
+      "icon": "mashup:textures/gui/ability/nanotech_unibeam.png",
+      "title": "Unibeam",
+      "conditions": {
+        "enabling": [
+          {
+            "type": "palladium:action",
+            "cooldown": 160
+          }
+        ],
+        "unlocking": [
+          {
+            "type": "palladium:has_tag",
+            "tag": "mashup_nano_suited"
+          }
+        ]
+      }
+    },
+    "shield": {
+      "type": "palladium:command",
+      "first_tick_commands": [
+        "starksuit shield"
+      ],
+      "commands": [],
+      "last_tick_commands": [],
+      "icon": "mashup:textures/gui/ability/nanotech_shield.png",
+      "title": "Nano Shield",
+      "conditions": {
+        "enabling": [
+          {
+            "type": "palladium:action",
+            "cooldown": 20
+          }
+        ],
+        "unlocking": [
+          {
+            "type": "palladium:has_tag",
+            "tag": "mashup_nano_suited"
+          }
+        ]
+      }
+    },
+    "flight": {
+      "type": "palladium:attribute_modifier",
+      "attribute": "palladium:flight_speed",
+      "amount": 0.4,
+      "operation": 0,
+      "uuid": "4d0a8c7e-45a1-4c8e-9b8e-6a5f2f1c9e45",
+      "hidden_in_bar": true,
+      "icon": "mashup:nano_boots",
+      "title": "Flight",
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "palladium:has_tag",
+            "tag": "mashup_nano_suited"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+name = "arrzenhanced-3.0.3"
+filename = "arrzenhanced-3.0.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/y7FjajXw/versions/lNpuXSiF/arrzenhanced-3.0.3.jar"
+hash-format = "sha512"
+hash = "fd824ed4da03c30e2a31a2f9ada9d6699dd22158eb7a7140bfb2d20fcb1ed4a6c4827dc2e0d5aec881e821aa3c8b811634d25678c355b314a9ededd1ad3e1f67"

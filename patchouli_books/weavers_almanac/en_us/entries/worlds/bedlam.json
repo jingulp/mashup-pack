@@ -1,0 +1,30 @@
+{
+  "name": "The Bedlam",
+  "icon": "antarchy:nightmare_scale",
+  "category": "patchouli:worlds",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "On a full moon or a new moon, there's a chance your bed is not a bed. The $(l)Bedlam$() wears its shape. Sleeping speeds the night up instead of skipping it, so there's time for it to strike.",
+      "title": "The Bedlam"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Destroy it for $(item)Phantom Membrane$() and the gift $(l)Nightshade$(). From the third act on it sheds $(item)Nightmare Scales$() too (they go into the Cursed Eye)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Light up your bedroom.$(li)A $(l)Ward Rug$() near the bed sets a waking Bedlam on fire.$(li)The $(item)Tempest Vane$() warns you on thin nights.$(li)No nightmare scale yet? A phantom's membrane will do in place of one.",
+      "title": "Staying Safe"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:ward_rug"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:ward_rug_from_phantom"
+    }
+  ]
+}

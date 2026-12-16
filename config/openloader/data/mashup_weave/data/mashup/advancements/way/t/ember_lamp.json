@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "ember_lamp": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mashup:ember_lamp"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "ember_lamp"
+    ]
+  ]
+}

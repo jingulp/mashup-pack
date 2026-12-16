@@ -1,0 +1,37 @@
+{
+  "name": "The Kingpin",
+  "icon": "mashup:kingpin_spawn_egg",
+  "category": "patchouli:villains",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:kingpin_spawn_egg",
+      "text": "$(l)Lord of the Underworld$()$(br)Act 1: Iron  (200 health)$(br2)A disintegrator cane (shoot it while it charges), a bear hug, sleeping gas, and Enforcers when he's hurt.",
+      "title": "The Kingpin"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "He owns every casino in the world, and he notices big gamblers. Build or find a $(l)MineVegas casino$() and play: after enough bets, two of his Collectors come to have a word. One of them carries a $(l)map to Fisk Tower$(), his skyscraper (the Vault Club casino is on the ground floor; he waits in the white penthouse at the top).",
+      "title": "Finding Him"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Or beat the leader of any Civilizations city: they keep $(l)Fisk's ledger pages$(), with the tower on the back."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Lair:$() Fisk Tower$(br2)$(l)Bring:$() an iron sword (6-7 damage) and iron armor.$(br2)$(l)Prize:$() the Time Stone.",
+      "title": "The Lair"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Before the fight he offers you a deal in an envelope, $(item)Fisk's Offer$(). Use it and you're paid, but you can't touch him for the rest of the fight; drop it to refuse. Don't touch his painting unless you want him furious: faster and stronger, but wide open. He lifts his own furniture over his head to throw it: hit him hard then and it comes down on him.",
+      "title": "How to Win"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Stay out of reach when he crouches (the cane sweep), sidestep the bull rush, and when the bell rings at the stair, his men are coming up."
+    }
+  ]
+}

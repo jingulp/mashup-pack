@@ -1,0 +1,7 @@
+
+["Configs for Legends Mod"]
+	#Use the classic five-second duration and shorter cooldown. Both modes use a local slow-motion field.
+	"Heightened Perception Classic Mode" = false
+	#Max damage that a player can take over 4 seconds.
+	"Damage Cap" = 150.0
+

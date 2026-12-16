@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/explore_act4",
+  "display": {
+    "icon": {
+      "item": "minecraft:netherite_boots"
+    },
+    "title": "Ten Thousand Blocks",
+    "description": "Travel ten thousand blocks from spawn.",
+    "frame": "goal",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

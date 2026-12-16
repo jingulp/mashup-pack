@@ -1,0 +1,8 @@
+name = "dampened-v1.2.0"
+filename = "dampened-v1.2.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/B2QvfvaH/versions/UchvGtkf/dampened-v1.2.0.jar"
+hash-format = "sha512"
+hash = "e7d6865ba6014451ddba1cd677199bc0b8565cf49d14d7c1e9175c58ed252c443ec015027a2e97ae661e21a4db4681850f83fa24a4badb9fdd0582a6440483ae"

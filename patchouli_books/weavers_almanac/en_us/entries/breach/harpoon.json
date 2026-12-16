@@ -1,0 +1,21 @@
+{
+  "name": "The Kaiju Harpoon",
+  "icon": "mashup:kaiju_harpoon",
+  "category": "patchouli:breach",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The Shatterdomes' shore gun. It has no engine: turn it with a Create $(item)shaft$() at 64 RPM or more (a water wheel or windmill, geared up) and feed it $(item)chains$(), by hand or by hopper, chute or funnel, so a belt can keep it loaded.",
+      "title": "The Kaiju Harpoon"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "It harpoons any Kaiju it can see within 48 blocks and the chain holds it back. 64 RPM fires every 3 seconds, 128 every 1.5, 256 every second. Kaiju only: it never fires at people."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:kaiju_harpoon"
+    }
+  ]
+}

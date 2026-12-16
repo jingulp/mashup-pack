@@ -1,0 +1,28 @@
+{
+  "name": "Lucky Blocks",
+  "icon": "lucky:lucky_block",
+  "category": "patchouli:worlds",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "lucky:lucky_block",
+      "text": "Knots in the Weave: crafted from gold, ancient coins and a dropper."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Knots hold a bit of everything: titanium, rubies, Jaeger plating, roost maps, coins, Loomworks parts... and sometimes a Kaiju. Never Mending or repair gear.",
+      "title": "What's Inside"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "On a $(l)thin night$() (full moon or new moon) the Weave wears thin enough for a knot to surface on its own, somewhere out on open ground. Listen for the chime and look for the column of light. Get there before dawn: by morning it has sunk back.",
+      "title": "Thin Nights"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Craft a knot together with something precious and it comes out luckier: gems of any kind, a Bloop's heart, a Kaiju's tooth, a city's coin, a fortune coin. Craft it with something foul (a zombie's heart, a nightmare's scale) and it turns on you.",
+      "title": "Luckier Knots"
+    }
+  ]
+}

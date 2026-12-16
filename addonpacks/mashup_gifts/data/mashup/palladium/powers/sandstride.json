@@ -1,0 +1,23 @@
+{
+  "name": "Sandstride",
+  "icon": "minecraft:sand",
+  "background": "minecraft:textures/block/sandstone.png",
+  "abilities": {
+    "speed": {
+      "type": "palladium:attribute_modifier",
+      "attribute": "minecraft:generic.movement_speed",
+      "amount": 0.12,
+      "operation": 1,
+      "icon": "mashup:textures/gui/ability/sandstride_speed.png",
+      "title": "Sandstride: Speed"
+    },
+    "leap": {
+      "type": "palladium:attribute_modifier",
+      "attribute": "palladium:jump_power",
+      "amount": 0.25,
+      "operation": 1,
+      "icon": "mashup:textures/gui/ability/sandstride_leap.png",
+      "title": "Sandstride: Leap"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "type": "create:mechanical_crafting",
+  "acceptMirrored": false,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "pattern": [
+    " PLP ",
+    "SCTCS",
+    "SEBES",
+    " SRS "
+  ],
+  "key": {
+    "P": {
+      "item": "create:precision_mechanism"
+    },
+    "L": {
+      "item": "mekanism:laser"
+    },
+    "S": {
+      "tag": "forge:ingots/steel"
+    },
+    "C": {
+      "tag": "forge:circuits/elite"
+    },
+    "T": {
+      "item": "mekanism:energy_tablet"
+    },
+    "E": {
+      "item": "create:electron_tube"
+    },
+    "B": {
+      "item": "create:brass_casing"
+    },
+    "R": {
+      "item": "projectred_core:copper_coil"
+    }
+  },
+  "result": {
+    "item": "mashup:accelerator_emitter"
+  }
+}

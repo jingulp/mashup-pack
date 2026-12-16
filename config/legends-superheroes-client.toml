@@ -1,0 +1,15 @@
+
+[webSwing]
+	#Shorten and tension the web near the ground and approaching roofs; soften glancing wall scrapes and align deliberate swing kicks with nearby glass openings. Does not lift standing players or prevent head-on impacts.
+	#When disabled, web traversal uses downward impact speed for fall damage: catching and slowing your fall helps, while a slack web or late release does not grant immunity. This preference is sent to the server.
+	groundAssist = true
+	#Show a small translucent circle at the predicted Web Zip target, or a gold circle over an available ceiling-perch takedown target.
+	zipIndicator = true
+	#Show the edge-leap hint for two seconds when starting a wall run.
+	edgeLeapHint = true
+
+[speedForce]
+	#Show rotating energy rings around a simplified 3D preview of the exit terrain in both Speed Force dimensions.
+	#Off by default. Uses cached surface snapshots with one asynchronous exit-chunk load per second at most. Does not render another world or live entities.
+	gyroscopePreview = false
+

@@ -1,0 +1,11 @@
+{
+  "type": "reliquary:inject_loot",
+  "conditions": [
+    {
+      "condition": "forge:loot_table_id",
+      "loot_table_id": "cataclysm:entities/endermaptera_has_jaws"
+    }
+  ],
+  "loot_table": "mashup:inject/reliquary_heart",
+  "loot_table_to_inject_into": "cataclysm:entities/endermaptera_has_jaws"
+}

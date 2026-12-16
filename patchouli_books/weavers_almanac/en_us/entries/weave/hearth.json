@@ -1,0 +1,211 @@
+{
+  "name": "The Hearth",
+  "icon": "mashup:hearth",
+  "category": "patchouli:weave",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:hearth",
+      "text": "A bell over a campfire, set in stone. Light it where you want your town: it becomes everyone's spawn. Only one burns in a world.",
+      "title": "The Hearth"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Traders move in near the fire, one a morning, once the world is ready for them. Each needs a house of their own within fifty blocks of the Hearth.$(li)The $(l)Shipwright$() comes once someone has taken a boat out.$(li)The $(l)Tinker$() once JP's water wheel turns.$(li)The $(l)Cook$() once his kitchen is built.",
+      "title": "Moving In"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)The $(l)Bookmaker$() once someone has played at a casino.$(li)The $(l)Prospector$() once someone has dug down into the deepslate.$(li)The $(l)Angler$() once someone has caught a few fish."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:house_deed",
+      "text": "A house is a closed room with a door, a light, a bed nobody else sleeps in, something to sit on and a table. Use a $(item)House Deed$() inside one: it says whether the room will do, or everything it lacks. Use it on a trader (or JP), then in a room, and they move in. JP has a deed for you.",
+      "title": "Houses"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Someone ready to come with no room free waits by the fire till dark. Finish a room before dusk and they take it."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Later on, others come looking for a town like yours:$(li)the $(l)Engineer$(), once someone carries steel;$(li)the $(l)Dragon Keeper$(), once a dragon of your own flies near;$(li)the $(l)Quartermaster$(), once someone holds a piece of a Kaiju.$(br2)Each needs a house of their own, like the rest.",
+      "title": "Later Arrivals"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Once someone carries a $(item)Sling Ring$(), $(l)Wong$() steps through from Kamar-Taj to keep your books. He trades enchanted books for a book and emeralds, and buys paper, ink and lapis. A bookshelf, a lectern or an enchanting table near his bed makes it home.",
+      "title": "Wong",
+      "advancement": "mashup:way/open3"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Kamar-Taj's sanctums keep one library between them. Wong sells its shelves: an $(item)Ender Chest$() and a pouch that opens the same shelf from anywhere. He keeps Kamar-Taj's restricted section too: an $(item)Eldritch Manuscript$() now and then, and he takes scrolls back.",
+      "advancement": "mashup:way/open3"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A waystone takes one traveler at a time. Warp with a $(item)Sling Ring$() on you and a ring of sparks stays open where you stood for ten seconds: friends who step in come out beside you. Then the ring rests for a minute.",
+      "title": "Strange's Portal",
+      "advancement": "mashup:way/open3"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Once someone carries the metal of one of $(l)Cataclysm$()'s great foes (ancient metal, witherite, ignitium), the $(l)Forgemaster$() comes. He sells the $(item)eyes$() that fly toward their lairs, each in its own time, and buys their metal and parts. Any Cataclysm block near his bed (its anvil best) makes it home.",
+      "title": "The Forgemaster",
+      "advancement": "mashup:way/open2"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Once someone writes a spell into a book, or casts one, the $(l)Acolyte$() comes from Kamar-Taj to see who. They sell ink, arcane essence, the Inscription Table, a copper spell book and three scrolls of the day, and buy paper, ink sacs, lapis and scrolls. An inscription table, scroll forge, cauldron or anvil of the Mystic Arts near their bed makes it home.",
+      "title": "The Acolyte",
+      "advancement": "mashup:way/open1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Once someone has stood in $(l)the World Below$(), the $(l)Voyager$() follows their torches up. She sells the two oldest records, a $(item)recovery compass$(), lanterns and torches, and buys rubies, paper and cooked pork. A jukebox near her bed makes it home.",
+      "title": "The Voyager",
+      "advancement": "mashup:way/open1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Once someone carries a relic, or a part of one, the $(l)Relic Hunter$() follows the smell. He sells what relics are made of (hearts, ribs, wings, fangs, glands, cores) and buys what a mob farm piles up: rotten flesh, bones, spider eyes, gunpowder. A pedestal or mortar near his bed makes it home.",
+      "title": "The Relic Hunter",
+      "advancement": "mashup:way/open2"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Once someone carries a piece of a $(l)fallen star$(), a $(l)Ravager$() follows it down. He sells rockets, a spyglass, $(item)Star Charts$(), sky stone and shulker shells, and buys diamonds, netherite scrap and gold. Starglass or ringmetal near his bunk makes it home.",
+      "title": "The Ravager",
+      "advancement": "mashup:way/open4"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "When Doom has fallen, $(l)Free Latveria$() sends its $(l)Envoy$() to the town that freed it. He sells Latverian Steel and salvaged Doombot Cores, bells and banners, and buys iron and wheat to rebuild. A bell near his bed makes it home: in Doomstadt they ring them now just to hear them.",
+      "title": "The Envoy",
+      "advancement": "mashup:villains/doom"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A house is one thing, a home another. Put a piece of a trader's own trade near their bed and they sell a fifth cheaper: a dock for the Shipwright, turning cogs for the Tinker, a stove for the Cook, a table for the Bookmaker, a machine for the Engineer, marble or a gem block for the Prospector, a pond for the Angler.",
+      "title": "Feeling at Home"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The others will tell you what they miss, if you listen."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The $(l)Angler$() wants one catch a day, the same for everyone, and says what when you talk to him: a fish, a fin, a shell, once even the Bloop in a bucket. Hold it out to him. Each of you can bring one a day, for emeralds and a little extra, and gear for the water as the catches add up.",
+      "title": "The Catch of the Day"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Set a $(l)feast$() from Farmer's Delight near the Hearth (a roast chicken, a honey-glazed ham, a stuffed pumpkin). At dusk the town gathers round it, and when night falls they share one serving of it. Whoever ate is healed and mends all night long, which helps on the nights the raiders come.",
+      "title": "Supper"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A Pretty Pipes $(item)Item Terminal$() beside the fire or the plate orders the next feast through your pipes once the last is eaten. A chest or an AE2 ME Interface beside them holding a feast does it too."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:hearth_ward",
+      "text": "Set it near a bed or the Hearth. When a Kaiju, a boss or a villain comes, it remembers the homes around it; once the fight is over, it stitches back what they broke.",
+      "title": "The Hearth Ward"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A Ward mends only what the story broke: walls knocked down, fires, spilled water, debris. What you dig, build or blow up yourself stays as you left it. A chest comes back empty: its things are on the ground where it fell.$(br2)Use it with an empty hand to let it sleep.",
+      "title": "What It Mends"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Put a comparator against the Hearth: it gives a full signal while a raid is on, and none once it is over. Run it to iron doors and they shut as the bell rings; to lamps and the streets light up.$(br2)Hang a Create $(item)Cuckoo Clock$() near the fire: on a night raiders are coming, it rings at sunset.",
+      "title": "Wired to the Fire"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A Project Red $(item)bundled cable$() on the Hearth carries the town, a color each:$(br)$(l)White:$() the fire is lit.$(br)$(l)Light blue:$() raiders come tonight.$(br)$(l)Red:$() a raid is on.$(br)$(l)Orange:$() a Kaiju is near.$(br)$(l)Yellow:$() supper is set.",
+      "title": "The Fire's Colors"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The Hearth burns like any Create catalyst. Blow an $(item)Encased Fan$() through it and the food on the far side comes out smoked, by the stack. Set a $(item)Fluid Tank$() on it and it warms a small boiler, enough for one slow steam engine.",
+      "title": "Town's Smokehouse"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A road's bench standing within fifty blocks of the Hearth joins the fight when raiders come, each in its own road's way. Build more than one road's bench near the fire and they all answer. Turn a bench with a Create shaft at 64 RPM or more and it strikes twice as often. It hits harder as its road's heroes rise.",
+      "title": "Every Road Defends"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "When raiders come, heroes of two or more Marvel roads standing by the fire fight harder together (Strength, Resistance), and heroes of two or more DC roads move faster and mend (Speed, Regeneration). Pick different roads and stand together.",
+      "title": "Assemble"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Tesla Coils and barbed wire hurt anything that comes near, but never the townsfolk: they know where not to stand. Set a coil by each door, power it from the Hearth's comparator, and the raid meets a wall of sparks. Barbed wire around the walls slows whatever climbs them.",
+      "title": "Coils and Wire",
+      "advancement": "mashup:way/open1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A $(l)diesel engine$() running within reach of the Hearth works the town's floodlights. On a raid night, any raider that comes within 32 blocks of it is caught in a beam and stays lit wherever it goes, even one that drank itself invisible. Keep it fuelled.",
+      "title": "Floodlights",
+      "advancement": "mashup:way/open1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A Diesel Generators $(item)Chemical Turret$() by the fire, given an $(item)Entity Filter$() set to hostile, sprays every raider that comes near and leaves the townsfolk be. Fuel and a lighter make it burn: keep it off wooden roofs. The Prospector sells an $(item)Oil Scanner$() for the fuel.",
+      "title": "A Turret at the Fire",
+      "advancement": "mashup:way/open1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "In the Goblin's act, a raid brings him overhead: a streak of green fire and a cackle. When a whistle comes down at you, step aside, or keep a roof over your head: he never lands.",
+      "title": "Something Overhead",
+      "advancement": "mashup:way/open1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A trained dragon told to stay near the Hearth guards the town. When raiders, a Bedlam or a Kaiju come it rises and fights, and when it's quiet again it flies back to its spot and settles. A Kaiju is a hard fight even for a dragon.",
+      "title": "The Town's Dragons",
+      "advancement": "mashup:way/open1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Set a Reliquary $(item)Interdiction Torch$() beside the Hearth and raiders can't come near the fire to put it out, though they still shoot from where they stand. It holds Mysterio's drones off. Doom's machines walk straight through it, and no villain or Kaiju cares for it.",
+      "title": "A Torch for the Fire",
+      "advancement": "mashup:way/open2"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Put a computer beside the Hearth and it becomes a peripheral:$(li)getTown(): lit, raid, day, act, and every trader: living here, at home, lost, or ready to come$(li)isRaid()$(li)getCatch(): the Angler's catch of the day$(li)ring(): the bell, as an alarm",
+      "title": "Hearth and Computers",
+      "advancement": "mashup:way/open2"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A raid starting or ending sends the event hearth_raid.",
+      "advancement": "mashup:way/open2"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Shut the doors when a raid comes:$(br2)local h = peripheral.find(\"hearth\")$(br)while true do$(br)  local _, on = os.pullEvent(\"hearth_raid\")$(br)  redstone.setOutput(\"back\", on)$(br)  if on then h.ring() end$(br)end",
+      "advancement": "mashup:way/open2"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "They sell what starts their trade and buy what it makes, for emeralds, and restock at dawn.$(br2)Look after them. If one dies, it's a long while before another of their trade will come. Some nights someone comes for the fire: the bell will ring. A door they can't open keeps a trader alive.",
+      "title": "Keeping Them"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Crouch-use the Hearth with a $(item)Warp Stone$() to move it. Break it and it goes out, and the bell is lost."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "The Harbinger",
+  "icon": "cataclysm:mech_eye",
+  "category": "patchouli:usurpers",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "cataclysm:mech_eye",
+      "text": "The last machine of a mechanical army that decided it no longer needed its makers. It stripped a Deadly Nadder's spines to arm its turrets.",
+      "title": "The Harbinger"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Where:$() Ancient Factory underground. Mech Eye (needs a Jaeger control circuit).$(br2)$(l)Captive:$() Deadly Nadder$(br)$(l)Gift:$() Spine Volley (see Weaver Gifts)",
+      "title": "Lair"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "It fires wither missiles and lasers and a death laser; it charges, and it heals itself (and from the damage it deals). Break its line of sight behind cover, and don't let a fight drag on. Act III gear (netherite or steel, Protection III).",
+      "title": "The Fight"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "cataclysm:mech_eye",
+      "text": "The eye that finds this lair."
+    }
+  ],
+  "advancement": "mashup:path/act2"
+}

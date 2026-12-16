@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "bloopmod:heart",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/explore",
+  "display": {
+    "icon": {
+      "item": "minecraft:compass"
+    },
+    "title": "Explorers: Act III",
+    "description": "What explorers do once the world opens Act III.",
+    "frame": "goal",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

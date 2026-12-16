@@ -1,0 +1,29 @@
+{
+  "name": "Treasure",
+  "icon": "artifacts:snorkel",
+  "category": "patchouli:worlds",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Now and then an old chest holds something that isn't gold or iron: a snorkel, a pair of claws, a cloud in a bottle. $(l)Artifacts$() are worn, not wielded. Each one does one small, strange thing.$(br2)Look in dungeons, mineshafts, temples, shipwrecks and village houses, and brush suspicious sand.",
+      "title": "Artifacts"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Underground, look for $(l)campsites$(): a bedroll, a lantern, a barrel and a chest. If the chest has teeth, it's a mimic. Hit it until it stops.$(li)Wear an artifact in its slot: press $(l)I$() for the Curios slots.$(li)Old chests start turning these up after the first few days.",
+      "title": "Where and How"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Two of the same is one too many. Blow a spare through $(l)soul fire$() with a Create $(item)encased fan$() and it comes out reworked: the next artifact for the same slot, hat for hat, boots for boots. Keep going round until it's the one you want. A Crystal Heart, a Power Glove and the everlasting meats can't be made this way.",
+      "title": "Reworking a Spare"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "cataclysm:azure_seastone_mural_sea",
+      "text": "The sunken city's walls tell its gods' stories in carved $(item)Azure Seastone$(). Eight stone round a Lacrima make the stone; three make blank panels. Put a $(l)chisel$() to a blank and carve any of the ten scenes: Scylla's storm, the Clawdian, the harvest, the smithy.",
+      "advancement": "mashup:way/open4"
+    }
+  ]
+}

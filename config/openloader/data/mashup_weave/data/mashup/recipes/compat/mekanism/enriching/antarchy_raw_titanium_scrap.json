@@ -1,0 +1,18 @@
+{
+  "type": "mekanism:enriching",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ],
+  "input": {
+    "ingredient": {
+      "item": "antarchy:raw_titanium_scrap"
+    }
+  },
+  "output": {
+    "item": "antarchy:raw_titanium",
+    "count": 1
+  }
+}

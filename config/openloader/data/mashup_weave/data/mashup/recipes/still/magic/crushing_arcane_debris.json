@@ -1,0 +1,28 @@
+{
+  "type": "create:crushing",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "irons_spellbooks"
+    }
+  ],
+  "processingTime": 400,
+  "ingredients": [
+    {
+      "item": "irons_spellbooks:arcane_debris"
+    }
+  ],
+  "results": [
+    {
+      "item": "irons_spellbooks:arcane_salvage"
+    },
+    {
+      "item": "irons_spellbooks:arcane_essence",
+      "chance": 0.5
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/mine_act2",
+  "display": {
+    "icon": {
+      "item": "createdieselgenerators:crude_oil_bucket"
+    },
+    "title": "Black Gold",
+    "description": "Fill a bucket with crude oil.",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "mekanism:combining",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ],
+  "mainInput": {
+    "ingredient": {
+      "item": "bookofdragons:gronckle_iron"
+    }
+  },
+  "extraInput": {
+    "ingredient": {
+      "item": "minecraft:coal"
+    }
+  },
+  "output": {
+    "item": "mekanism:ingot_steel",
+    "count": 3
+  }
+}

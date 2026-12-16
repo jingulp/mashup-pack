@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#forge:ingots/steel",
+      "required": false
+    },
+    {
+      "id": "create:iron_sheet",
+      "required": false
+    }
+  ]
+}

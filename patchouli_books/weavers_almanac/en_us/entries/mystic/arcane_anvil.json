@@ -1,0 +1,21 @@
+{
+  "name": "The Arcane Anvil",
+  "icon": "irons_spellbooks:arcane_anvil",
+  "category": "patchouli:mystic",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:arcane_anvil",
+      "text": "Raise a scroll a level with ink of the next rarity. Upgrade robes and spell books with orbs. Imbue a weapon with a spell.",
+      "title": "The Anvil"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:raw_mithril",
+      "text": "Mithril lies below y=-38, never touching air, and wants a netherite pickaxe. It and the Ancient Knights' cinder essence make the upgrade orbs.",
+      "title": "Mithril"
+    }
+  ],
+  "advancement": "mashup:way/open2"
+}

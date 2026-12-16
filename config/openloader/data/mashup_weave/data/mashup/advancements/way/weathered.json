@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/build_act2",
+  "display": {
+    "icon": {
+      "item": "minecraft:trident"
+    },
+    "title": "Weathered It",
+    "description": "Be there when a Kaiju comes ashore uncalled, and see it gone.",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

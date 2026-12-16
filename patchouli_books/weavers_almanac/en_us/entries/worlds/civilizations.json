@@ -1,0 +1,38 @@
+{
+  "name": "The Five Civilizations",
+  "icon": "civilizations:rome_coin",
+  "category": "patchouli:worlds",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Egypt, Rome, Greece, China and the Norse are the Weavers' descendants. Their cities sit on the roads. Trade with them, finish their quests, and you may earn a god core.$(br2)$(l)Coins$() are the world's common currency.",
+      "title": "Peoples"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Lucky Blocks are crafted from gold, coins and a dropper.$(li)Warp Stones cost a coin, like a road toll.$(li)The Desert Eye needs an Egyptian coin.$(li)Defeat a god to reclaim $(l)Godspark$().",
+      "title": "Coins"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Every city has an elder: a Scribe, a Tribune, an Oracle, a Magistrate or a Skald. They never leave their city, but they always have a job: something to bring, something to hunt. One job at a time; crouch and ask to drop it.$(br2)They pay in emeralds and their city's coins, and now and then a key.",
+      "title": "City Elders"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Use an elder with their city's coin in your hand and their market stall opens: Egypt's scribes sell paper, lapis and sapphires; Rome, marble and Create parts; Greece, amethyst and Waystones scrolls; China, rice, dumplings and a cooking pot; the Nordic hall takes emeralds for rope, fish and a dragon whistle.",
+      "title": "The Market Stall"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A town that lost a trader can find another in the cities. Each city has its own chance of having one of each trade passing through. Ask, and they'll be at your Hearth by morning, if a bed is free.",
+      "title": "Passing Through"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Egypt builds in $(l)limestone$(). Bring some home: a stonecutter cuts it into all of Create's limestone blocks, and Create's own limestone cuts back into Egypt's.",
+      "title": "Egypt's Stone"
+    }
+  ]
+}

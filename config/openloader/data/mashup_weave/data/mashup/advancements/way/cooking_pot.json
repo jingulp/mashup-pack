@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/make",
+  "display": {
+    "icon": {
+      "item": "farmersdelight:cooking_pot"
+    },
+    "title": "Something on the Stove",
+    "description": "Make a cooking pot.",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

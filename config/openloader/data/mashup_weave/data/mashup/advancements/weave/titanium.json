@@ -1,0 +1,28 @@
+{
+  "parent": "mashup:weave/root",
+  "display": {
+    "icon": {
+      "item": "antarchy:titanium_ingot"
+    },
+    "title": "Impossible Metal",
+    "description": "Mine Antarchy titanium. Restoration Stands, the Quarry and Ultimate gear all want it.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "t": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "antarchy:titanium_ingot"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

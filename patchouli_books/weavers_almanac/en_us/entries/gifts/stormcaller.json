@@ -1,0 +1,15 @@
+{
+  "name": "Stormcaller",
+  "icon": "minecraft:lightning_rod",
+  "category": "patchouli:gifts",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:lightning_rod",
+      "text": "Call lightning ten blocks in front of you; lightning can't hurt you. Ability key, 20 s cooldown.$(br2)$(l)Reclaimed from:$() Scylla, the Storm Thief",
+      "title": "Stormcaller"
+    }
+  ],
+  "advancement": "mashup:path/act1"
+}

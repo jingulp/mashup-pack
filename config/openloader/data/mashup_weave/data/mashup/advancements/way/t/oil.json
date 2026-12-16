@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "crude_oil_bucket": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "createdieselgenerators:crude_oil_bucket"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "crude_oil_bucket"
+    ]
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " G ",
+    "GDG",
+    " S "
+  ],
+  "key": {
+    "G": {
+      "item": "create:polished_rose_quartz"
+    },
+    "D": {
+      "item": "ae2:fluix_crystal"
+    },
+    "S": {
+      "tag": "forge:ingots/steel"
+    }
+  },
+  "result": {
+    "item": "mashup:beam_prism",
+    "count": 1
+  }
+}

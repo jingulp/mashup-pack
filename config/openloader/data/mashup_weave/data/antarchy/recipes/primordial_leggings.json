@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "SSS",
+    "SWS",
+    "S S"
+  ],
+  "key": {
+    "S": {
+      "item": "antarchy:primordial_scute"
+    },
+    "W": {
+      "tag": "mashup:loom/alloy"
+    }
+  },
+  "result": {
+    "item": "antarchy:primordial_leggings"
+  }
+}

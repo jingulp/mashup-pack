@@ -1,0 +1,19 @@
+{
+  "criteria": {
+    "meteorite": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "ae2:meteorite"
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "meteorite"
+    ]
+  ]
+}

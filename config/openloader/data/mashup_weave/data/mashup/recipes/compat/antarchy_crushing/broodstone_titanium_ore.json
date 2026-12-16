@@ -1,0 +1,37 @@
+{
+  "type": "create:crushing",
+  "processingTime": 250,
+  "results": [
+    {
+      "item": "antarchy:raw_titanium",
+      "count": 1
+    },
+    {
+      "chance": 0.75,
+      "item": "antarchy:raw_titanium"
+    },
+    {
+      "chance": 0.75,
+      "item": "create:experience_nugget"
+    },
+    {
+      "chance": 0.125,
+      "item": "antarchy:broodstone"
+    }
+  ],
+  "ingredients": [
+    {
+      "item": "antarchy:broodstone_titanium_ore"
+    }
+  ],
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "antarchy"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "parent": "mashup:villains/six_stones",
+  "display": {
+    "icon": {
+      "item": "mashup:thanos_spawn_egg"
+    },
+    "title": "Inevitable? No.",
+    "description": "Defeat Thanos in his Sanctuary.",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "function": "mashup:villain/thanos",
+    "experience": 900,
+    "loot": [
+      "mashup:rewards/crate_thanos"
+    ]
+  }
+}

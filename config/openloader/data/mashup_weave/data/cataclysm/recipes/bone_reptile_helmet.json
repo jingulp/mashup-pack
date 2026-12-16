@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "i": {
+      "item": "cataclysm:kobolediator_skull"
+    },
+    "R": {
+      "item": "cataclysm:ancient_metal_ingot"
+    },
+    "n": {
+      "item": "cataclysm:koboleton_bone"
+    },
+    "W": {
+      "tag": "mashup:loom/alloy"
+    }
+  },
+  "pattern": [
+    "RWR",
+    "nin",
+    "   "
+  ],
+  "result": {
+    "item": "cataclysm:bone_reptile_helmet"
+  }
+}

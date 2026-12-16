@@ -1,0 +1,8 @@
+name = "FSang18's Heroes v12.5.7"
+filename = "FSang18's Heroes v12.5.7.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/nwqZcj5e/versions/fF2aMb9x/FSang18%27s%20Heroes%20v12.5.7.jar"
+hash-format = "sha512"
+hash = "4950b0889eebf14e73e96b6c9b15558cb32ddf4d8623644611acc1ed4bd07ded3e978a1da284a7b6a649de283c8a4478968290a421af45389678a3c1de3cf148"

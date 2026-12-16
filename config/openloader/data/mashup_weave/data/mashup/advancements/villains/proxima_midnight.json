@@ -1,0 +1,22 @@
+{
+  "parent": "mashup:villains/root",
+  "display": {
+    "icon": {
+      "item": "mashup:proxima_midnight_spawn_egg"
+    },
+    "title": "Proxima Midnight",
+    "description": "Defeat Proxima Midnight of the Black Order.",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 200
+  }
+}

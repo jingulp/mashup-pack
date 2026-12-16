@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/build_act2",
+  "display": {
+    "icon": {
+      "item": "minecraft:oak_planks"
+    },
+    "title": "Over the Water",
+    "description": "Bridge the stream in JP's town with Macaw's bridges.",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

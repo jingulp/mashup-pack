@@ -1,0 +1,63 @@
+{
+  "criteria": {
+    "egypt": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "civilizations:egypt"
+          }
+        }
+      }
+    },
+    "rome": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "civilizations:rome"
+          }
+        }
+      }
+    },
+    "greece": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "civilizations:greece"
+          }
+        }
+      }
+    },
+    "china": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "civilizations:china"
+          }
+        }
+      }
+    },
+    "nordic": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "civilizations:nordic"
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "egypt",
+      "rome",
+      "greece",
+      "china",
+      "nordic"
+    ]
+  ]
+}

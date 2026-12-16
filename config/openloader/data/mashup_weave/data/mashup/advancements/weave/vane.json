@@ -1,0 +1,28 @@
+{
+  "parent": "mashup:weave/pan",
+  "display": {
+    "icon": {
+      "item": "mashup:tempest_vane"
+    },
+    "title": "Read the Sky",
+    "description": "Craft a Tempest Vane: it reads the wind, forecasts storms and warns of thin nights.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "v": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mashup:tempest_vane"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

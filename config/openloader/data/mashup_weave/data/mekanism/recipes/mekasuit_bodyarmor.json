@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "#": {
+      "item": "minecraft:netherite_chestplate"
+    },
+    "A": {
+      "item": "mekanism:pellet_polonium"
+    },
+    "C": {
+      "tag": "forge:circuits/ultimate"
+    },
+    "E": {
+      "item": "mashup:arc_reactor"
+    },
+    "P": {
+      "item": "mekanism:hdpe_sheet"
+    },
+    "U": {
+      "tag": "mashup:ultimate_plating"
+    }
+  },
+  "pattern": [
+    "PCP",
+    "U#U",
+    "AEA"
+  ],
+  "result": {
+    "item": "mekanism:mekasuit_bodyarmor"
+  }
+}

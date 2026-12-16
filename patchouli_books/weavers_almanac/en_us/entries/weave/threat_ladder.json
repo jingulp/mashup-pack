@@ -1,0 +1,56 @@
+{
+  "name": "The Threat Ladder",
+  "icon": "minecraft:iron_sword",
+  "category": "patchouli:weave",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Every boss in this world has a place on the $(l)Threat Ladder$(). Its health and the weight of its hits are set for the gear you'd usually have when you meet it. Fight above your act and it's a brawl; below it, a slaughter.$(br2)Mini-bosses hit a bit softer and have less health.",
+      "title": "The Threat Ladder"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Bring:$() an iron sword (6-7 damage) and iron armor.$(br2)$(l)Bosses:$() $(l)The Kingpin$(), Pharaoh Khufu, Julius Caesar, Alexander, Qin Shi Huang, Bjorn Ironside$(br)$(l)Mini:$() Amethyst Crab, Kobolediator, Mantis",
+      "title": "Act 1: Iron"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Bring:$() a diamond or titanium sword (8-10) and diamond armor with some Protection.",
+      "title": "Act 2: Diamond"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Bosses:$() $(l)The Green Goblin$(), Ancient Remnant, Netherite Monstrosity, Basilisk$(br)$(l)Mini:$() Elder Guardians, Wadjet, Emperor Scorpion, Alpha Mantis, Hercules Beetle, Pyromancer, Necromancer, Cryomancer, Archevoker, Cultist, Magehunter Vindicator, Ice Spider, Citadel Keeper, Kingpin, Vulture, Shocker, Prowler, Scorpion, Bullseye, Speed Demon"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Bring:$() netherite or steel weapons (10-13) and netherite armor, Protection II-III.",
+      "title": "Act 3: Netherite"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Bosses:$() $(l)Mysterio$(), Ignis, the Harbinger, Ender Guardian, Kraken, Nightmare, Toreterror, the Ender Dragon, Anubis, Artemis, Loki, Mercury, Wukong, Dead King$(br)$(l)Mini:$() Ender Golem, Ignited Revenant, Ignited Berserker, the Prowler, The Watcher, Manticore, Molevore, Stratoshark, Brutalfly"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Bring:$() Cataclysm or Antarchy weapons (14-19), Protection IV and Restoration Stands.",
+      "title": "Act 4: Ancient"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Bosses:$() $(l)Ultron$(), the Leviathan, Maledictus, the Queen, the Wither, Fire Boss$(br)$(l)Mini:$() Aptrgangr, Clawdian, Coralssus, Coral Golem, Elite Draugr, Royal Draugr, Skulking Fright, Prince, Princess, Cull Obsidian, Proxima Midnight, Corvus Glaive, Ebony Maw, Supergiant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Bring:$() Ultimate gear or the MekaSuit (19-22 damage).$(br2)$(l)Bosses:$() $(l)Thanos$(), Scylla, the King$(br)$(l)Mini:$() Cindaria",
+      "title": "Act 5: Titan"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Bring:$() everything: capped weapons (22), full MekaSuit or Ultimate armor, and a dragon.$(br2)$(l)Bosses:$() $(l)Doctor Doom$()$(br)$(l)Mini:$() Viltrumite Male, Viltrumite Female",
+      "title": "Act 6: Doom"
+    }
+  ],
+  "advancement": "mashup:path/act1"
+}

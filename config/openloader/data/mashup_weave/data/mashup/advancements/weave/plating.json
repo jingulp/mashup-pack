@@ -1,0 +1,28 @@
+{
+  "parent": "mashup:weave/uranium",
+  "display": {
+    "icon": {
+      "item": "rim:hull_plating"
+    },
+    "title": "Plate by Plate",
+    "description": "Craft Jaeger hull plating. Kaiju are coming.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "p": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "rim:hull_plating"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

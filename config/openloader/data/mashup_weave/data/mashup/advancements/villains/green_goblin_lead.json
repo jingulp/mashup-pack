@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:villains/kingpin",
+  "display": {
+    "icon": {
+      "item": "minecraft:compass"
+    },
+    "title": "Cackle on the Wind",
+    "description": "Hear the Goblin with a Tempest Vane during a thunderstorm.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

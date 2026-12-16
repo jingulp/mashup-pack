@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "item": "fsang:invincible_chestplate"
+    },
+    "title": {
+      "text": "FSang18's Heroes"
+    },
+    "description": {
+      "text": "Welcome, Hero! Thank you for playing the FSang18 Heroes' Addon!"
+    },
+    "frame": "goal",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "background": "minecraft:textures/gui/advancements/backgrounds/adventure.png"
+  },
+  "criteria": {
+    "tick": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

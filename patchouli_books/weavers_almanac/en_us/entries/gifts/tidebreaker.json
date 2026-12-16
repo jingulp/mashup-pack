@@ -1,0 +1,15 @@
+{
+  "name": "Tidebreaker",
+  "icon": "minecraft:heart_of_the_sea",
+  "category": "patchouli:gifts",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:heart_of_the_sea",
+      "text": "Breathe underwater and swim like a dolphin. (passive)$(br2)$(l)Reclaimed from:$() The Leviathan, Devourer of Tides",
+      "title": "Tidebreaker"
+    }
+  ],
+  "advancement": "mashup:path/act1"
+}

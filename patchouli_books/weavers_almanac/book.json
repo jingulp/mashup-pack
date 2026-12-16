@@ -1,0 +1,10 @@
+{
+  "name": "The Weaver's Almanac",
+  "landing_text": "Left behind by the last of the Weavers. It knows the roads, the dragons, the Usurpers and the Breach.$(br2)Start with $(l)Still Minecraft$(). The book fills in as the world opens up: beat an act's boss and new chapters appear.$(br2)Crouch and use the book for the $(l)Weave Map$(): every mod at a glance, what to try, and what it connects to.",
+  "version": 1,
+  "model": "patchouli:book_brown",
+  "show_progress": false,
+  "i18n": false,
+  "creative_tab": "minecraft:tools_and_utilities",
+  "advancements_tab": "mashup:usurpers/root"
+}

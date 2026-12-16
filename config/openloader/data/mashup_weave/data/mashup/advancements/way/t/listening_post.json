@@ -1,0 +1,19 @@
+{
+  "criteria": {
+    "listening_post": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mashup:listening_post"
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "listening_post"
+    ]
+  ]
+}

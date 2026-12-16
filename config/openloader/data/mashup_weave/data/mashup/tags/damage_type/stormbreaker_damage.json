@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "legends_superheroes:stormbreaker",
+      "required": false
+    },
+    {
+      "id": "legends_superheroes:stormbreaker_aoe",
+      "required": false
+    },
+    {
+      "id": "legends_superheroes:stormbreaker_projectile",
+      "required": false
+    }
+  ]
+}

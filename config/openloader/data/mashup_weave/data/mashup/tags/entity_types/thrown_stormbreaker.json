@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "legends_superheroes:stormbreaker_thrown",
+      "required": false
+    },
+    {
+      "id": "legends_superheroes:stormbreaker_thrown_lit",
+      "required": false
+    },
+    {
+      "id": "legends_superheroes:stormbreaker_thrown_ultimate",
+      "required": false
+    },
+    {
+      "id": "mashup:thrown_hammer",
+      "required": false
+    }
+  ]
+}

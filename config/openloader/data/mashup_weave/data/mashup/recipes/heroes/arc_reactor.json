@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "mashup:palladium_arc_reactors"
+    },
+    {
+      "item": "mashup:synthesized_element"
+    },
+    {
+      "tag": "forge:circuits/ultimate"
+    }
+  ],
+  "result": {
+    "item": "mashup:arc_reactor",
+    "count": 1
+  }
+}

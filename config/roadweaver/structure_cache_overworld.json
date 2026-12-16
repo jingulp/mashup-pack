@@ -1,0 +1,1004 @@
+{
+  "structures": [
+    {
+      "id": "minecraft:ancient_city",
+      "displayName": "Ancient City",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:buried_treasure",
+      "displayName": "Buried Treasure",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:desert_pyramid",
+      "displayName": "Desert Pyramid",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:igloo",
+      "displayName": "Igloo",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:jungle_pyramid",
+      "displayName": "Jungle Pyramid",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:mansion",
+      "displayName": "Mansion",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:mineshaft",
+      "displayName": "Mineshaft",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:mineshaft_mesa",
+      "displayName": "Mineshaft Mesa",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:monument",
+      "displayName": "Monument",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:ocean_ruin_cold",
+      "displayName": "Ocean Ruin Cold",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:ocean_ruin_warm",
+      "displayName": "Ocean Ruin Warm",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:pillager_outpost",
+      "displayName": "Pillager Outpost",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:ruined_portal",
+      "displayName": "Ruined Portal",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:ruined_portal_desert",
+      "displayName": "Ruined Portal Desert",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:ruined_portal_jungle",
+      "displayName": "Ruined Portal Jungle",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:ruined_portal_mountain",
+      "displayName": "Ruined Portal Mountain",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:ruined_portal_ocean",
+      "displayName": "Ruined Portal Ocean",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:ruined_portal_swamp",
+      "displayName": "Ruined Portal Swamp",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:shipwreck",
+      "displayName": "Shipwreck",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:shipwreck_beached",
+      "displayName": "Shipwreck Beached",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:stronghold",
+      "displayName": "Stronghold",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:swamp_hut",
+      "displayName": "Swamp Hut",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:trail_ruins",
+      "displayName": "Trail Ruins",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:village_desert",
+      "displayName": "Village Desert",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:village_plains",
+      "displayName": "Village Plains",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:village_savanna",
+      "displayName": "Village Savanna",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:village_snowy",
+      "displayName": "Village Snowy",
+      "isVanilla": true
+    },
+    {
+      "id": "minecraft:village_taiga",
+      "displayName": "Village Taiga",
+      "isVanilla": true
+    },
+    {
+      "id": "ae2:meteorite",
+      "displayName": "Meteorite",
+      "isVanilla": false
+    },
+    {
+      "id": "antarchy:apple_cow_orchard",
+      "displayName": "Apple Cow Orchard",
+      "isVanilla": false
+    },
+    {
+      "id": "arrzenhanced:apokoliptian_ruins",
+      "displayName": "Apokoliptian Ruins",
+      "isVanilla": false
+    },
+    {
+      "id": "arrzenhanced:downed_satellite",
+      "displayName": "Downed Satellite",
+      "isVanilla": false
+    },
+    {
+      "id": "arrzenhanced:morag_temple",
+      "displayName": "Morag Temple",
+      "isVanilla": false
+    },
+    {
+      "id": "arrzenhanced:obelisk",
+      "displayName": "Obelisk",
+      "isVanilla": false
+    },
+    {
+      "id": "arrzenhanced:stormbreaker_hill",
+      "displayName": "Stormbreaker Hill",
+      "isVanilla": false
+    },
+    {
+      "id": "arrzenhanced:vormir_mountain",
+      "displayName": "Vormir Mountain",
+      "isVanilla": false
+    },
+    {
+      "id": "betterdungeons:skeleton_dungeon",
+      "displayName": "Skeleton Dungeon",
+      "isVanilla": false
+    },
+    {
+      "id": "betterdungeons:small_dungeon",
+      "displayName": "Small Dungeon",
+      "isVanilla": false
+    },
+    {
+      "id": "betterdungeons:spider_dungeon",
+      "displayName": "Spider Dungeon",
+      "isVanilla": false
+    },
+    {
+      "id": "betterdungeons:zombie_dungeon",
+      "displayName": "Zombie Dungeon",
+      "isVanilla": false
+    },
+    {
+      "id": "bettermineshafts:mineshaft_acacia",
+      "displayName": "Mineshaft Acacia",
+      "isVanilla": false
+    },
+    {
+      "id": "bettermineshafts:mineshaft_desert",
+      "displayName": "Mineshaft Desert",
+      "isVanilla": false
+    },
+    {
+      "id": "bettermineshafts:mineshaft_dripstone",
+      "displayName": "Mineshaft Dripstone",
+      "isVanilla": false
+    },
+    {
+      "id": "bettermineshafts:mineshaft_ice",
+      "displayName": "Mineshaft Ice",
+      "isVanilla": false
+    },
+    {
+      "id": "bettermineshafts:mineshaft_jungle",
+      "displayName": "Mineshaft Jungle",
+      "isVanilla": false
+    },
+    {
+      "id": "bettermineshafts:mineshaft_lush",
+      "displayName": "Mineshaft Lush",
+      "isVanilla": false
+    },
+    {
+      "id": "bettermineshafts:mineshaft_mesa",
+      "displayName": "Mineshaft Mesa",
+      "isVanilla": false
+    },
+    {
+      "id": "bettermineshafts:mineshaft_mushroom",
+      "displayName": "Mineshaft Mushroom",
+      "isVanilla": false
+    },
+    {
+      "id": "bettermineshafts:mineshaft_oak",
+      "displayName": "Mineshaft Oak",
+      "isVanilla": false
+    },
+    {
+      "id": "bettermineshafts:mineshaft_overgrown",
+      "displayName": "Mineshaft Overgrown",
+      "isVanilla": false
+    },
+    {
+      "id": "bettermineshafts:mineshaft_red_desert",
+      "displayName": "Mineshaft Red Desert",
+      "isVanilla": false
+    },
+    {
+      "id": "bettermineshafts:mineshaft_spruce",
+      "displayName": "Mineshaft Spruce",
+      "isVanilla": false
+    },
+    {
+      "id": "bettermineshafts:mineshaft_spruce_snowy",
+      "displayName": "Mineshaft Spruce Snowy",
+      "isVanilla": false
+    },
+    {
+      "id": "betterstrongholds:stronghold",
+      "displayName": "Stronghold",
+      "isVanilla": false
+    },
+    {
+      "id": "bookofdragons:roost_barrens",
+      "displayName": "Roost Barrens",
+      "isVanilla": false
+    },
+    {
+      "id": "bookofdragons:roost_cave",
+      "displayName": "Roost Cave",
+      "isVanilla": false
+    },
+    {
+      "id": "bookofdragons:roost_cliff",
+      "displayName": "Roost Cliff",
+      "isVanilla": false
+    },
+    {
+      "id": "bookofdragons:roost_glade",
+      "displayName": "Roost Glade",
+      "isVanilla": false
+    },
+    {
+      "id": "bookofdragons:roost_wetland",
+      "displayName": "Roost Wetland",
+      "isVanilla": false
+    },
+    {
+      "id": "cataclysm:abandoned_spire",
+      "displayName": "Abandoned Spire",
+      "isVanilla": false
+    },
+    {
+      "id": "cataclysm:abandoned_temple",
+      "displayName": "Abandoned Temple",
+      "isVanilla": false
+    },
+    {
+      "id": "cataclysm:abandoned_village",
+      "displayName": "Abandoned Village",
+      "isVanilla": false
+    },
+    {
+      "id": "cataclysm:acropolis",
+      "displayName": "Acropolis",
+      "isVanilla": false
+    },
+    {
+      "id": "cataclysm:amethyst_nest",
+      "displayName": "Amethyst Nest",
+      "isVanilla": false
+    },
+    {
+      "id": "cataclysm:ancient_factory",
+      "displayName": "Ancient Factory",
+      "isVanilla": false
+    },
+    {
+      "id": "cataclysm:cursed_pyramid",
+      "displayName": "Cursed Pyramid",
+      "isVanilla": false
+    },
+    {
+      "id": "cataclysm:desert_occupied_village",
+      "displayName": "Desert Occupied Village",
+      "isVanilla": false
+    },
+    {
+      "id": "cataclysm:desert_site",
+      "displayName": "Desert Site",
+      "isVanilla": false
+    },
+    {
+      "id": "cataclysm:frosted_prison",
+      "displayName": "Frosted Prison",
+      "isVanilla": false
+    },
+    {
+      "id": "cataclysm:sunken_city",
+      "displayName": "Sunken City",
+      "isVanilla": false
+    },
+    {
+      "id": "civilizations:china",
+      "displayName": "China",
+      "isVanilla": false
+    },
+    {
+      "id": "civilizations:egypt",
+      "displayName": "Egypt",
+      "isVanilla": false
+    },
+    {
+      "id": "civilizations:greece",
+      "displayName": "Greece",
+      "isVanilla": false
+    },
+    {
+      "id": "civilizations:nordic",
+      "displayName": "Nordic",
+      "isVanilla": false
+    },
+    {
+      "id": "civilizations:rome",
+      "displayName": "Rome",
+      "isVanilla": false
+    },
+    {
+      "id": "fsang:meteor_symbiote",
+      "displayName": "Meteor Symbiote",
+      "isVanilla": false
+    },
+    {
+      "id": "fsang:radiant_black_hole",
+      "displayName": "Radiant Black Hole",
+      "isVanilla": false
+    },
+    {
+      "id": "fsang:radioactive_lake",
+      "displayName": "Radioactive Lake",
+      "isVanilla": false
+    },
+    {
+      "id": "irons_spellbooks:catacombs",
+      "displayName": "Catacombs",
+      "isVanilla": false
+    },
+    {
+      "id": "irons_spellbooks:evoker_fort",
+      "displayName": "Evoker Fort",
+      "isVanilla": false
+    },
+    {
+      "id": "irons_spellbooks:ice_spider_den",
+      "displayName": "Ice Spider Den",
+      "isVanilla": false
+    },
+    {
+      "id": "irons_spellbooks:impaled_icebreaker",
+      "displayName": "Impaled Icebreaker",
+      "isVanilla": false
+    },
+    {
+      "id": "irons_spellbooks:mangrove_hut",
+      "displayName": "Mangrove Hut",
+      "isVanilla": false
+    },
+    {
+      "id": "irons_spellbooks:mountain_tower",
+      "displayName": "Mountain Tower",
+      "isVanilla": false
+    },
+    {
+      "id": "irons_spellbooks:pyromancer_tower",
+      "displayName": "Pyromancer Tower",
+      "isVanilla": false
+    },
+    {
+      "id": "mashup:listening_post",
+      "displayName": "Listening Post",
+      "isVanilla": false
+    },
+    {
+      "id": "mashup:old_works",
+      "displayName": "Old Works",
+      "isVanilla": false
+    },
+    {
+      "id": "mashup:survey_camp",
+      "displayName": "Survey Camp",
+      "isVanilla": false
+    },
+    {
+      "id": "palladium:ruined_multiverse_portal",
+      "displayName": "Ruined Multiverse Portal",
+      "isVanilla": false
+    },
+    {
+      "id": "pantheonsent:dig_site_desert",
+      "displayName": "Dig Site Desert",
+      "isVanilla": false
+    },
+    {
+      "id": "pantheonsent:khonshu_temple",
+      "displayName": "Khonshu Temple",
+      "isVanilla": false
+    },
+    {
+      "id": "rim:shatterdome",
+      "displayName": "Shatterdome",
+      "isVanilla": false
+    },
+    {
+      "id": "roadweaver:bridge_bridge_0",
+      "displayName": "Bridge Bridge 0",
+      "isVanilla": false
+    },
+    {
+      "id": "roadweaver:bridge_bridge_1",
+      "displayName": "Bridge Bridge 1",
+      "isVanilla": false
+    },
+    {
+      "id": "roadweaver:roadside_bench",
+      "displayName": "Roadside Bench",
+      "isVanilla": false
+    },
+    {
+      "id": "roadweaver:roadside_campfire",
+      "displayName": "Roadside Campfire",
+      "isVanilla": false
+    },
+    {
+      "id": "roadweaver:roadside_campsite_1",
+      "displayName": "Roadside Campsite 1",
+      "isVanilla": false
+    },
+    {
+      "id": "roadweaver:roadside_campsite_2",
+      "displayName": "Roadside Campsite 2",
+      "isVanilla": false
+    },
+    {
+      "id": "roadweaver:roadside_campsite_3",
+      "displayName": "Roadside Campsite 3",
+      "isVanilla": false
+    },
+    {
+      "id": "roadweaver:roadside_grave_easter_egg",
+      "displayName": "Roadside Grave Easter Egg",
+      "isVanilla": false
+    },
+    {
+      "id": "roadweaver:roadside_grave_fogg05",
+      "displayName": "Roadside Grave Fogg05",
+      "isVanilla": false
+    },
+    {
+      "id": "roadweaver:roadside_grave_magic_muggle",
+      "displayName": "Roadside Grave Magic Muggle",
+      "isVanilla": false
+    },
+    {
+      "id": "roadweaver:roadside_grave_notch",
+      "displayName": "Roadside Grave Notch",
+      "isVanilla": false
+    },
+    {
+      "id": "roadweaver:roadside_grave_technoblade",
+      "displayName": "Roadside Grave Technoblade",
+      "isVanilla": false
+    },
+    {
+      "id": "roadweaver:roadside_maid_house",
+      "displayName": "Roadside Maid House",
+      "isVanilla": false
+    },
+    {
+      "id": "roadweaver:roadside_sakura_coffee_house",
+      "displayName": "Roadside Sakura Coffee House",
+      "isVanilla": false
+    },
+    {
+      "id": "roadweaver:roadside_village",
+      "displayName": "Roadside Village",
+      "isVanilla": false
+    },
+    {
+      "id": "roadweaver:spawn_cabin",
+      "displayName": "Spawn Cabin",
+      "isVanilla": false
+    },
+    {
+      "id": "roadweaver:stone_bridge_shiqiao",
+      "displayName": "Stone Bridge Shiqiao",
+      "isVanilla": false
+    },
+    {
+      "id": "roadweaver:wood_bridge_jinhehuan",
+      "displayName": "Wood Bridge Jinhehuan",
+      "isVanilla": false
+    },
+    {
+      "id": "roadweaver:wood_bridge_shensexiangmu",
+      "displayName": "Wood Bridge Shensexiangmu",
+      "isVanilla": false
+    },
+    {
+      "id": "roadweaver:wood_bridge_yinghuamu",
+      "displayName": "Wood Bridge Yinghuamu",
+      "isVanilla": false
+    },
+    {
+      "id": "roadweaver:wood_bridge_zhuzi",
+      "displayName": "Wood Bridge Zhuzi",
+      "isVanilla": false
+    },
+    {
+      "id": "sym_industries:arcreactor",
+      "displayName": "Arcreactor",
+      "isVanilla": false
+    },
+    {
+      "id": "sym_industries:makluan_temple",
+      "displayName": "Makluan Temple",
+      "isVanilla": false
+    },
+    {
+      "id": "sym_industries:makluan_temple_caves",
+      "displayName": "Makluan Temple Caves",
+      "isVanilla": false
+    },
+    {
+      "id": "sym_industries:makluan_temple_sand",
+      "displayName": "Makluan Temple Sand",
+      "isVanilla": false
+    },
+    {
+      "id": "sym_industries:makluan_temple_sand_surface",
+      "displayName": "Makluan Temple Sand Surface",
+      "isVanilla": false
+    },
+    {
+      "id": "sym_industries:makluan_temple_surface",
+      "displayName": "Makluan Temple Surface",
+      "isVanilla": false
+    },
+    {
+      "id": "sym_industries:makluan_temple_underwater",
+      "displayName": "Makluan Temple Underwater",
+      "isVanilla": false
+    },
+    {
+      "id": "sym_industries:starkoutpost",
+      "displayName": "Starkoutpost",
+      "isVanilla": false
+    }
+  ],
+  "tags": [
+    {
+      "tagId": "minecraft:cats_spawn_as_black",
+      "displayName": "#Cats Spawn As Black",
+      "structureIds": [
+        "minecraft:swamp_hut"
+      ]
+    },
+    {
+      "tagId": "minecraft:cats_spawn_in",
+      "displayName": "#Cats Spawn In",
+      "structureIds": [
+        "minecraft:swamp_hut"
+      ]
+    },
+    {
+      "tagId": "minecraft:dolphin_located",
+      "displayName": "#Dolphin Located",
+      "structureIds": [
+        "minecraft:ocean_ruin_cold",
+        "minecraft:ocean_ruin_warm",
+        "minecraft:shipwreck",
+        "minecraft:shipwreck_beached"
+      ]
+    },
+    {
+      "tagId": "minecraft:eye_of_ender_located",
+      "displayName": "#Eye Of Ender Located",
+      "structureIds": [
+        "minecraft:stronghold",
+        "betterstrongholds:stronghold"
+      ]
+    },
+    {
+      "tagId": "minecraft:mineshaft",
+      "displayName": "#Mineshaft",
+      "structureIds": [
+        "minecraft:mineshaft",
+        "minecraft:mineshaft_mesa",
+        "bettermineshafts:mineshaft_acacia",
+        "bettermineshafts:mineshaft_desert",
+        "bettermineshafts:mineshaft_dripstone",
+        "bettermineshafts:mineshaft_ice",
+        "bettermineshafts:mineshaft_jungle",
+        "bettermineshafts:mineshaft_lush",
+        "bettermineshafts:mineshaft_mesa",
+        "bettermineshafts:mineshaft_mushroom",
+        "bettermineshafts:mineshaft_oak",
+        "bettermineshafts:mineshaft_overgrown",
+        "bettermineshafts:mineshaft_red_desert",
+        "bettermineshafts:mineshaft_spruce",
+        "bettermineshafts:mineshaft_spruce_snowy"
+      ]
+    },
+    {
+      "tagId": "minecraft:ocean_ruin",
+      "displayName": "#Ocean Ruin",
+      "structureIds": [
+        "minecraft:ocean_ruin_cold",
+        "minecraft:ocean_ruin_warm"
+      ]
+    },
+    {
+      "tagId": "minecraft:on_ocean_explorer_maps",
+      "displayName": "#On Ocean Explorer Maps",
+      "structureIds": [
+        "minecraft:monument"
+      ]
+    },
+    {
+      "tagId": "minecraft:on_treasure_maps",
+      "displayName": "#On Treasure Maps",
+      "structureIds": [
+        "minecraft:buried_treasure"
+      ]
+    },
+    {
+      "tagId": "minecraft:on_woodland_explorer_maps",
+      "displayName": "#On Woodland Explorer Maps",
+      "structureIds": [
+        "minecraft:mansion"
+      ]
+    },
+    {
+      "tagId": "minecraft:ruined_portal",
+      "displayName": "#Ruined Portal",
+      "structureIds": [
+        "minecraft:ruined_portal",
+        "minecraft:ruined_portal_desert",
+        "minecraft:ruined_portal_jungle",
+        "minecraft:ruined_portal_mountain",
+        "minecraft:ruined_portal_ocean",
+        "minecraft:ruined_portal_swamp"
+      ]
+    },
+    {
+      "tagId": "minecraft:shipwreck",
+      "displayName": "#Shipwreck",
+      "structureIds": [
+        "minecraft:shipwreck",
+        "minecraft:shipwreck_beached"
+      ]
+    },
+    {
+      "tagId": "minecraft:village",
+      "displayName": "#Village",
+      "structureIds": [
+        "minecraft:village_desert",
+        "minecraft:village_plains",
+        "minecraft:village_savanna",
+        "minecraft:village_snowy",
+        "minecraft:village_taiga"
+      ]
+    },
+    {
+      "tagId": "mashup:asgard",
+      "displayName": "#Asgard",
+      "structureIds": [
+        "civilizations:nordic"
+      ]
+    },
+    {
+      "tagId": "betterdungeons:better_dungeons",
+      "displayName": "#Better Dungeons",
+      "structureIds": [
+        "betterdungeons:skeleton_dungeon",
+        "betterdungeons:small_dungeon",
+        "betterdungeons:spider_dungeon",
+        "betterdungeons:zombie_dungeon"
+      ]
+    },
+    {
+      "tagId": "bettermineshafts:better_mineshafts",
+      "displayName": "#Better Mineshafts",
+      "structureIds": [
+        "bettermineshafts:mineshaft_acacia",
+        "bettermineshafts:mineshaft_desert",
+        "bettermineshafts:mineshaft_dripstone",
+        "bettermineshafts:mineshaft_ice",
+        "bettermineshafts:mineshaft_jungle",
+        "bettermineshafts:mineshaft_lush",
+        "bettermineshafts:mineshaft_mesa",
+        "bettermineshafts:mineshaft_mushroom",
+        "bettermineshafts:mineshaft_oak",
+        "bettermineshafts:mineshaft_overgrown",
+        "bettermineshafts:mineshaft_red_desert",
+        "bettermineshafts:mineshaft_spruce",
+        "bettermineshafts:mineshaft_spruce_snowy"
+      ]
+    },
+    {
+      "tagId": "betterstrongholds:better_strongholds",
+      "displayName": "#Better Strongholds",
+      "structureIds": [
+        "betterstrongholds:stronghold"
+      ]
+    },
+    {
+      "tagId": "cataclysm:blocked_geode",
+      "displayName": "#Blocked Geode",
+      "structureIds": [
+        "cataclysm:ancient_factory",
+        "cataclysm:cursed_pyramid",
+        "cataclysm:sunken_city"
+      ]
+    },
+    {
+      "tagId": "cataclysm:blocked_lake",
+      "displayName": "#Blocked Lake",
+      "structureIds": [
+        "cataclysm:ancient_factory",
+        "cataclysm:cursed_pyramid",
+        "cataclysm:sunken_city"
+      ]
+    },
+    {
+      "tagId": "cataclysm:blocked_magma_block",
+      "displayName": "#Blocked Magma Block",
+      "structureIds": [
+        "cataclysm:sunken_city"
+      ]
+    },
+    {
+      "tagId": "cataclysm:blocked_multiface",
+      "displayName": "#Blocked Multiface",
+      "structureIds": [
+        "cataclysm:sunken_city"
+      ]
+    },
+    {
+      "tagId": "cataclysm:blocked_ore",
+      "displayName": "#Blocked Ore",
+      "structureIds": [
+        "cataclysm:ancient_factory",
+        "cataclysm:cursed_pyramid",
+        "cataclysm:sunken_city"
+      ]
+    },
+    {
+      "tagId": "cataclysm:eye_of_abyss_located",
+      "displayName": "#Eye Of Abyss Located",
+      "structureIds": [
+        "cataclysm:sunken_city"
+      ]
+    },
+    {
+      "tagId": "cataclysm:eye_of_curse_located",
+      "displayName": "#Eye Of Curse Located",
+      "structureIds": [
+        "cataclysm:frosted_prison"
+      ]
+    },
+    {
+      "tagId": "cataclysm:eye_of_desert_located",
+      "displayName": "#Eye Of Desert Located",
+      "structureIds": [
+        "cataclysm:cursed_pyramid"
+      ]
+    },
+    {
+      "tagId": "cataclysm:eye_of_mech_located",
+      "displayName": "#Eye Of Mech Located",
+      "structureIds": [
+        "cataclysm:ancient_factory"
+      ]
+    },
+    {
+      "tagId": "cataclysm:eye_of_storm_located",
+      "displayName": "#Eye Of Storm Located",
+      "structureIds": [
+        "cataclysm:acropolis"
+      ]
+    },
+    {
+      "tagId": "civilizations:on_china_maps",
+      "displayName": "#On China Maps",
+      "structureIds": [
+        "civilizations:china"
+      ]
+    },
+    {
+      "tagId": "civilizations:on_egypt_maps",
+      "displayName": "#On Egypt Maps",
+      "structureIds": [
+        "civilizations:egypt"
+      ]
+    },
+    {
+      "tagId": "civilizations:on_greece_maps",
+      "displayName": "#On Greece Maps",
+      "structureIds": [
+        "civilizations:greece"
+      ]
+    },
+    {
+      "tagId": "morevillagers:on_mineshaft_explorer_maps",
+      "displayName": "#On Mineshaft Explorer Maps",
+      "structureIds": [
+        "bettermineshafts:mineshaft_acacia",
+        "bettermineshafts:mineshaft_desert",
+        "bettermineshafts:mineshaft_dripstone",
+        "bettermineshafts:mineshaft_ice",
+        "bettermineshafts:mineshaft_jungle",
+        "bettermineshafts:mineshaft_lush",
+        "bettermineshafts:mineshaft_mesa",
+        "bettermineshafts:mineshaft_mushroom",
+        "bettermineshafts:mineshaft_oak",
+        "bettermineshafts:mineshaft_overgrown",
+        "bettermineshafts:mineshaft_red_desert",
+        "bettermineshafts:mineshaft_spruce",
+        "bettermineshafts:mineshaft_spruce_snowy"
+      ]
+    },
+    {
+      "tagId": "civilizations:on_nordic_maps",
+      "displayName": "#On Nordic Maps",
+      "structureIds": [
+        "civilizations:nordic"
+      ]
+    },
+    {
+      "tagId": "civilizations:on_rome_maps",
+      "displayName": "#On Rome Maps",
+      "structureIds": [
+        "civilizations:rome"
+      ]
+    },
+    {
+      "tagId": "bookofdragons:on_roost_maps",
+      "displayName": "#On Roost Maps",
+      "structureIds": [
+        "bookofdragons:roost_barrens",
+        "bookofdragons:roost_cave",
+        "bookofdragons:roost_cliff",
+        "bookofdragons:roost_glade",
+        "bookofdragons:roost_wetland"
+      ]
+    },
+    {
+      "tagId": "mashup:path_act1",
+      "displayName": "#Path Act1",
+      "structureIds": [
+        "civilizations:china",
+        "civilizations:egypt",
+        "civilizations:greece",
+        "civilizations:nordic",
+        "civilizations:rome"
+      ]
+    },
+    {
+      "tagId": "mashup:path_act2",
+      "displayName": "#Path Act2",
+      "structureIds": [
+        "cataclysm:cursed_pyramid"
+      ]
+    },
+    {
+      "tagId": "mashup:path_act3",
+      "displayName": "#Path Act3",
+      "structureIds": [
+        "cataclysm:ancient_factory"
+      ]
+    },
+    {
+      "tagId": "mashup:path_act4",
+      "displayName": "#Path Act4",
+      "structureIds": [
+        "cataclysm:frosted_prison",
+        "cataclysm:sunken_city"
+      ]
+    },
+    {
+      "tagId": "mashup:path_act5",
+      "displayName": "#Path Act5",
+      "structureIds": [
+        "cataclysm:acropolis"
+      ]
+    },
+    {
+      "tagId": "mashup:path_act6",
+      "displayName": "#Path Act6",
+      "structureIds": [
+        "rim:shatterdome"
+      ]
+    },
+    {
+      "tagId": "bookofdragons:roost_barrens",
+      "displayName": "#Roost Barrens",
+      "structureIds": [
+        "bookofdragons:roost_barrens"
+      ]
+    },
+    {
+      "tagId": "bookofdragons:roost_cave",
+      "displayName": "#Roost Cave",
+      "structureIds": [
+        "bookofdragons:roost_cave"
+      ]
+    },
+    {
+      "tagId": "bookofdragons:roost_cliff",
+      "displayName": "#Roost Cliff",
+      "structureIds": [
+        "bookofdragons:roost_cliff"
+      ]
+    },
+    {
+      "tagId": "bookofdragons:roost_glade",
+      "displayName": "#Roost Glade",
+      "structureIds": [
+        "bookofdragons:roost_glade"
+      ]
+    },
+    {
+      "tagId": "bookofdragons:roost_wetland",
+      "displayName": "#Roost Wetland",
+      "structureIds": [
+        "bookofdragons:roost_wetland"
+      ]
+    },
+    {
+      "tagId": "rim:shatterdome",
+      "displayName": "#Shatterdome",
+      "structureIds": [
+        "rim:shatterdome"
+      ]
+    },
+    {
+      "tagId": "irons_spellbooks:wayward_compass_locator",
+      "displayName": "#Wayward Compass Locator",
+      "structureIds": [
+        "irons_spellbooks:catacombs"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Scylla",
+  "icon": "cataclysm:storm_eye",
+  "category": "patchouli:usurpers",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "cataclysm:storm_eye",
+      "text": "She stole the storm itself. A Skrill, the lightning dragon, is bound to her as a living battery.",
+      "title": "Scylla, the Storm Thief"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Where:$() Acropolis at sea. Storm Eye (needs a Skrill scale).$(br2)$(l)Captive:$() Skrill$(br)$(l)Gift:$() Stormcaller (see Weaver Gifts)",
+      "title": "Lair"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "She brings the storm (she changes the weather) and calls lightning across the ground; she fights with a spear and an anchor, spins, and sends snakes. Keep moving across the Acropolis and carry a shield. Act V gear (Ultimate armor or the MekaSuit).",
+      "title": "The Fight"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "cataclysm:storm_eye",
+      "text": "The eye that finds this lair."
+    }
+  ],
+  "advancement": "mashup:path/act4"
+}

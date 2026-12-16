@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/build_act3",
+  "display": {
+    "icon": {
+      "item": "minecraft:polished_blackstone_bricks"
+    },
+    "title": "Every Stone Has a Place",
+    "description": "Build with two hundred and sixty kinds of block.",
+    "frame": "goal",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Why Spells Fizzle",
+  "icon": "minecraft:firework_star",
+  "category": "patchouli:mystic",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A spell is as strong as its rarity: common, uncommon, rare, epic, legendary. The Weave holds one rarity more each act: common and uncommon spells from Act II, rare in Act III, epic in IV, legendary in V.$(br2)Cast past it and the spell fizzles: smoke, a hum, no mana spent. Keep the scroll. Its time comes.",
+      "title": "Weave Holds So Much"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A few spells wait longer, for what they'd undo too soon:$(li)wings and the launch into the sky, until Act III;$(li)Portal and the pocket dimension, until Act IV, when Kamar-Taj takes notice.$(br2)A spell that can't be cast yet says so on its scroll.",
+      "title": "Spells That Wait"
+    }
+  ],
+  "advancement": "mashup:way/open1"
+}

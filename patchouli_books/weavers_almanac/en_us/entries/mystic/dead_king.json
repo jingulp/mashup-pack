@@ -1,0 +1,19 @@
+{
+  "name": "The Dead King",
+  "icon": "minecraft:wither_skeleton_skull",
+  "category": "patchouli:mystic",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Where:$() The $(l)Catacombs$(), under the overworld's hills, forests and plains. A $(item)Wayward Compass$() (arcane essence, iron and a soul lantern) points the way. A dead king sits on his throne there, and he wakes.",
+      "title": "The Dead King"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)The fight:$() He is a necromancer: he raises the dead, calls vexes, throws wither skulls, slashes with blood and steps through it, and roots you to the floor. Kill what he raises before it surrounds you, keep moving, and bring healing. Fire and holy magic are welcome.",
+      "title": "The Fight"
+    }
+  ],
+  "advancement": "mashup:way/open2"
+}

@@ -1,0 +1,32 @@
+{
+  "type": "create:filling",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "createdieselgenerators"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "legendsmod"
+    }
+  ],
+  "ingredients": [
+    {
+      "item": "create:iron_sheet"
+    },
+    {
+      "fluid": "createdieselgenerators:crude_oil",
+      "amount": 250,
+      "nbt": {}
+    }
+  ],
+  "results": [
+    {
+      "item": "legendsmod:crude_oil"
+    }
+  ]
+}

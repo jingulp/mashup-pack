@@ -1,0 +1,8 @@
+name = "bookofdragons-1.4.1-1.20.1"
+filename = "bookofdragons-1.4.1-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/fJee0CPJ/versions/j609106D/bookofdragons-1.4.1-1.20.1.jar"
+hash-format = "sha512"
+hash = "0d27dd863c03ef6e28cf57ba86d8c81a875f28d21a433d8ffda9c9e9c9cc288c92c8af60cf93ad4313817ba8e83b42605fa623b7a7c1281f0c545ec1e8a963d0"

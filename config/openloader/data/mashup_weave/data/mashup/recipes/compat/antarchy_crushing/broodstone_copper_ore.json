@@ -1,0 +1,37 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "antarchy:broodstone_copper_ore"
+    }
+  ],
+  "processingTime": 250,
+  "results": [
+    {
+      "count": 5,
+      "item": "create:crushed_raw_copper"
+    },
+    {
+      "chance": 0.25,
+      "item": "create:crushed_raw_copper"
+    },
+    {
+      "chance": 0.75,
+      "item": "create:experience_nugget"
+    },
+    {
+      "chance": 0.125,
+      "item": "antarchy:broodstone"
+    }
+  ],
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "antarchy"
+    }
+  ]
+}

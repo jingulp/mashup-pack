@@ -1,0 +1,34 @@
+{
+  "name": "Hobgobbler",
+  "icon": "bookofdragons:hobgobbler_scales",
+  "category": "patchouli:dragons",
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "bookofdragons:hobgobbler_scales",
+      "text": "$(l)Class:$() Mystery$(br)$(l)Active:$() day$(br2)Lives alone in savannas, plains, meadows, forests and birch forests.",
+      "title": "Hobgobbler"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Favorite food:$() cooked chicken$(br)$(l)Special treat:$() raw cod$(br)$(l)Won't eat:$() pufferfish$(br)$(br)Likes grooming AND live prey. Too small to ride.",
+      "title": "Likes"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)1. pet it (use an empty hand)$(li)2. play tag: let it chase you, then follow it$(li)3. share a meal (its favorite food)$(li)4. bring it live prey (lead an animal to it)$(li)5. rest near it while it settles$(li)6. walk beside it when it sets off$(li)7. hunt alongside it",
+      "title": "Trust Ladder"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "This dragon can't be ridden."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A Hobgobbler is held captive by $(l)The Queen, Exile of Elythia$(), caged or chained within sight of its lair. Defeat it and the Hobgobbler breaks free.",
+      "title": "Captive"
+    }
+  ],
+  "advancement": "mashup:way/open1"
+}

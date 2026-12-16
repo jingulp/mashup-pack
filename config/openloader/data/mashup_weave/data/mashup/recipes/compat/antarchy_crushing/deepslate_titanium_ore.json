@@ -1,0 +1,37 @@
+{
+  "type": "create:crushing",
+  "processingTime": 350,
+  "results": [
+    {
+      "item": "antarchy:raw_titanium",
+      "count": 2
+    },
+    {
+      "chance": 0.25,
+      "item": "antarchy:raw_titanium"
+    },
+    {
+      "chance": 0.75,
+      "item": "create:experience_nugget"
+    },
+    {
+      "chance": 0.125,
+      "item": "minecraft:cobbled_deepslate"
+    }
+  ],
+  "ingredients": [
+    {
+      "item": "antarchy:deepslate_titanium_ore"
+    }
+  ],
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "antarchy"
+    }
+  ]
+}

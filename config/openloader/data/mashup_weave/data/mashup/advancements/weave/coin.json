@@ -1,0 +1,26 @@
+{
+  "parent": "mashup:weave/road",
+  "display": {
+    "icon": {
+      "item": "civilizations:rome_coin"
+    },
+    "title": "Old Coin",
+    "description": "Earn an ancient coin by trading or questing in a city.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "c": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "tag": "mashup:ancient_coins"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Keys at a Glance",
+  "icon": "minecraft:tripwire_hook",
+  "category": "patchouli:weave",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)M$() map  $(l)B$() new waypoint  $(l)U$() waypoints  $(l)+/-$() zoom$(br)$(l)H$() road map (RoadWeaver)$(br)$(l)`$() Chest Tracker search  $(l)Y$() find an item nearby$(br)$(l)I$() Curios slots  $(l)G$() dragon inventory$(br)$(l)F7$() light overlay (where mobs can spawn)$(br)$(l)R$() / $(l)U$() in JEI: recipe / uses",
+      "title": "Exploring"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)V Z C Y ,$() the ability bar: your road's powers and gifts$(br)$(l)Z$() lock on (riding)  $(l)C$() dragon's second attack$(br)$(l)R$() dismount a dragon$(br2)Wearing or holding a mod's gear (Mekanism, Cataclysm, the heroes) unlocks its own keys: V, C, G, N, B. Check Controls if two things fire at once.",
+      "title": "Fighting and Riding"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)G$() cast the selected spell (hold for the long ones)$(br)$(l)R$() hold for the spell wheel$(br)$(l)Left Alt$() + scroll: the next spell$(br)$(l)I$() Curios: the spell book's slot$(br2)Only with a spell book worn. See $(l)The Mystic Arts$().",
+      "title": "Magic"
+    }
+  ]
+}

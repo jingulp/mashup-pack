@@ -1,0 +1,8 @@
+name = "mashup"
+filename = "mashup.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/jingulp/mashup-pack/main/jars/mashup.jar"
+hash-format = "sha256"
+hash = "339127f1b2e3688886a519aaaff5796ba445d0d41179d3f6beba54ac18bdc69e"

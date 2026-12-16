@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CMC",
+    "RSR",
+    "CKC"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:copper_block"
+    },
+    "M": {
+      "type": "forge:partial_nbt",
+      "item": "minecraft:enchanted_book",
+      "nbt": "{StoredEnchantments:[{id:\"minecraft:mending\"}]}"
+    },
+    "R": {
+      "item": "rim:hull_plating"
+    },
+    "S": {
+      "item": "advancedstands:tool_stand_wood"
+    },
+    "K": {
+      "item": "minecraft:anvil"
+    }
+  },
+  "result": {
+    "item": "advancedstands:tool_stand_copper",
+    "count": 1
+  }
+}

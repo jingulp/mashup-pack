@@ -1,0 +1,29 @@
+{
+  "type": "mekanism:enriching",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanism"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "projectred_core"
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:ores/ruby"
+      }
+    }
+  ],
+  "input": {
+    "ingredient": {
+      "tag": "forge:ores/ruby"
+    }
+  },
+  "output": {
+    "item": "projectred_core:ruby",
+    "count": 2
+  }
+}

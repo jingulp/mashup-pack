@@ -1,0 +1,36 @@
+{
+  "name": "First Builds",
+  "icon": "create:millstone",
+  "category": "patchouli:loom",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Create shows you how, block by block. Hover over any Create block in your inventory or in JEI and $(l)hold W$(): its $(l)Ponder$() scene plays the machine being built, with notes. Press $(l)Esc$(), click the $(l)goggles$() beside Give Feedback, then $(l)Ponder Index$() to browse them all.",
+      "title": "Watch First"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "create:millstone",
+      "text": "Your first build: a $(l)water wheel$() in flowing water, a shaft, a gearbox, a $(l)millstone$(). Raw ore in, crushed ore out, sometimes two. Hold W on the millstone: $(l)Your First Build$() is the first scene.",
+      "title": "1. A Mill"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "create:encased_fan",
+      "text": "2. Wash it: an $(l)encased fan$() blowing through water turns crushed ore into nuggets, more iron than the furnace gives. 3. A $(l)mechanical press$() over a depot makes $(l)iron sheets$(). Both have a First Build scene.",
+      "title": "2. A Fan, 3. A Press"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "create:brass_ingot",
+      "text": "4. A $(l)blaze burner$() under a $(l)basin$() under a $(l)mechanical mixer$(): copper and zinc become $(l)brass$(), the door to Act II. Wear $(l)goggles$() to see how fast things turn and how much load your wheels can carry.",
+      "title": "4. Brass"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Too slow, or it stopped? Goggles on: a red number is overstress. Add another wheel, or slow the shaft with a big cogwheel. The heroes' own builds have scenes too: a bench's $(l)How?$() button plays them.",
+      "title": "When It Stops"
+    }
+  ]
+}

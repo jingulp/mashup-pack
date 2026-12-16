@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/mine_act3",
+  "display": {
+    "icon": {
+      "item": "ae2:charged_certus_quartz_crystal"
+    },
+    "title": "Charged",
+    "description": "Charge a certus quartz crystal.",
+    "frame": "goal",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

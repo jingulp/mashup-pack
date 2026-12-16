@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "TPT",
+    "FNV",
+    "TXT"
+  ],
+  "key": {
+    "T": {
+      "item": "minecraft:tnt"
+    },
+    "P": {
+      "item": "rim:hull_plating"
+    },
+    "F": {
+      "item": "rim:kaiju_brain_fragment"
+    },
+    "N": {
+      "item": "rim:nuclear_vortex_turbine"
+    },
+    "V": {
+      "item": "rim:kaiju_blue_vial"
+    },
+    "X": {
+      "item": "cataclysm:void_core"
+    }
+  },
+  "result": {
+    "item": "rim:breach_charge",
+    "count": 1
+  }
+}

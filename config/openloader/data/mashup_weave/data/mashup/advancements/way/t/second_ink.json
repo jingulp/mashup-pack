@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "uncommon_ink": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "irons_spellbooks:uncommon_ink"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "uncommon_ink"
+    ]
+  ]
+}

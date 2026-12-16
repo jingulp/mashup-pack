@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/build_act4",
+  "display": {
+    "icon": {
+      "item": "mffs:projector"
+    },
+    "title": "Hidden in Plain Sight",
+    "description": "Dress a force field up as something else.",
+    "frame": "goal",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

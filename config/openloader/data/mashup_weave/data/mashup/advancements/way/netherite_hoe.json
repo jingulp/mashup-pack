@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/mine_act4",
+  "display": {
+    "icon": {
+      "item": "minecraft:netherite_hoe"
+    },
+    "title": "Serious Dedication",
+    "description": "Make a netherite hoe. Somebody had to.",
+    "frame": "goal",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

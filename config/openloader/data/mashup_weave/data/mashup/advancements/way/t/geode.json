@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "thread_shard": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mashup:thread_shard"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "thread_shard"
+    ]
+  ]
+}

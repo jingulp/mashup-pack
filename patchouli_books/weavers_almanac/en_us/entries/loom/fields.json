@@ -1,0 +1,23 @@
+{
+  "name": "Force Fields vs Kaiju",
+  "icon": "mffs:projector",
+  "category": "patchouli:loom",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Craft first:$() A $(item)Coercion Deriver$(), a $(item)Force Field Projector$() and a shape for it ($(item)Cube Mode$(), $(item)Sphere Mode$(), Tube, Pyramid...). Scale Modules make the field bigger; a $(item)Fortron Capacitor$() spreads the energy to more projectors.",
+      "title": "How to Start"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Powered by:$() Electricity (FE) into the Coercion Deriver, which turns it into $(l)Fortron$(), the field's own energy.$(br2)$(l)Makes:$() A wall of force round whatever you love. Nothing walks through it; Kaiju tear through it, slowly."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "MFFS projectors raise walls of light. They stop arrows, mobs and weather, but a Kaiju tears through them. A field buys you time and drains Fortron; it never makes a city safe.$(br2)$(item)Kaiju Blue$() and certus quartz burn as Fortron fuel. Interdiction matrices are tuned on Kaiju bone, but they can't hurt bosses or Kaiju.",
+      "title": "Fields"
+    }
+  ],
+  "advancement": "mashup:way/open3"
+}

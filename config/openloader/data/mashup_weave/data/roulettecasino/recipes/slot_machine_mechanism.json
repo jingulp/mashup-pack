@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "TTT",
+    " P ",
+    " R "
+  ],
+  "key": {
+    "T": {
+      "item": "roulettecasino:slot_machine_reel"
+    },
+    "P": {
+      "item": "mekanism:basic_control_circuit"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "result": {
+    "count": 1,
+    "item": "roulettecasino:slot_machine_mechanism"
+  }
+}

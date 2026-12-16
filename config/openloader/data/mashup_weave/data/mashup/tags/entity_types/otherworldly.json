@@ -1,0 +1,49 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "mashup:thanos",
+      "required": false
+    },
+    {
+      "id": "mashup:outrider",
+      "required": false
+    },
+    {
+      "id": "mashup:cull_obsidian",
+      "required": false
+    },
+    {
+      "id": "mashup:proxima_midnight",
+      "required": false
+    },
+    {
+      "id": "mashup:corvus_glaive",
+      "required": false
+    },
+    {
+      "id": "mashup:ebony_maw",
+      "required": false
+    },
+    {
+      "id": "mashup:supergiant",
+      "required": false
+    },
+    {
+      "id": "minecraft:enderman",
+      "required": false
+    },
+    {
+      "id": "minecraft:endermite",
+      "required": false
+    },
+    {
+      "id": "minecraft:shulker",
+      "required": false
+    },
+    {
+      "id": "minecraft:ender_dragon",
+      "required": false
+    }
+  ]
+}

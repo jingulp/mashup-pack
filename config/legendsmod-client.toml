@@ -1,0 +1,69 @@
+
+["Configs for Legends Mod"]
+	#Texture style for suits [DEFAULT, PLAYER]
+	"Skin Type" = "DEFAULT"
+	#Player skin hat/hair layer while wearing a Legends helmet. Does not change the suit helmet itself.
+	#DEFAULT: show only with PLAYER skin type and Toggle Helmet active (helmet hidden).
+	#HELMET_OFF: show only with the helmet hidden. HELMET_ON: show only with the helmet visible.
+	#BOTH: show in either state. NONE: hide in either state. Overrides work with either skin type.
+	#Respects Minecraft's Hat skin-customization option. Change with /legendsmod helmetlayer.
+	#Allowed Values: DEFAULT, HELMET_OFF, HELMET_ON, BOTH, NONE
+	"Helmet Layer" = "DEFAULT"
+	#Show shared battle damage on worn suits and modeled parts below 50% health, with heavier damage below 25%. Visual only; clears as health recovers.
+	"Battle Damage" = true
+	#Show stealth concealment fading and hiding on your own player. Change with /legendsmod stealth on|off.
+	#Local appearance only; other players' concealment, stealth gameplay and independent invisibility effects are always respected.
+	"Stealth Visuals Self" = true
+	#Play a local heartbeat that becomes faster and louder as stealth exposure rises. Uses the Players volume slider.
+	"Stealth Exposure Sounds" = true
+	#Show a short starburst when a Mythic Shiny suit is equipped or its wearer first comes into view. Equipment reveals have a 5-second cooldown; repeat sightings require 5 seconds out of view and a 30-second cooldown.
+	"Shiny Reveals" = true
+	#Play a short positional chime with shiny reveals. Respects the Players sound volume; no sounds play through walls.
+	"Shiny Reveal Sounds" = true
+	#Render mode for suits [DEFAULT, FAST, MEDIUM]
+	"Suit Render Type" = "DEFAULT"
+	#Hand render type [DEFAULT, VANILLA]
+	"Hand Renderer" = "DEFAULT"
+	#Mod IDs to add to custom legends renders (separated by commas)
+	"Mod IDs for Renders" = ""
+	#Play extended soundboard clips, including theme songs. Disable to mute all extended clips locally, including your own, without muting short clips or other game sounds.
+	"Play Extended Sound Clip Ability Sounds" = true
+	#Maximum client render distance for display stands in blocks. Set to 0 for unlimited.
+	#Range: 0 ~ 256
+	"Display Stand Render Distance" = 48
+	#Use dark panels and light text in display stand menus. Also adjustable from the menu.
+	"Display Stand Dark Mode" = false
+
+["Enhanced Senses"]
+	#Outline enclosed spaces through nearby walls while X-Ray Vision is active.
+	"X-Ray Passages" = true
+	#Loaded-block passage scan radius. Scans are spread over client ticks; larger values take longer.
+	#Range: 8 ~ 32
+	"X-Ray Passage Range" = 24
+	#X-Ray fullscreen blur, from 0 (clear) to 1 (original blur).
+	#Range: 0.0 ~ 1.0
+	"X-Ray Blur" = 0.0
+	#Filter your own identified sound sources and nearby footsteps from Super Hearing.
+	"Hearing Ignore Self" = true
+	"Hear Movement" = true
+	"Hear Combat" = true
+	"Hear Creatures" = true
+	"Hear Mechanisms" = true
+	#Tinnitus blur and camera motion; 0 disables these visuals.
+	#Range: 0.0 ~ 1.0
+	"Tinnitus Intensity" = 0.6
+	#Local ringing volume when Tinnitus begins; 0 mutes it.
+	#Range: 0.0 ~ 1.0
+	"Tinnitus Volume" = 0.5
+
+[Dismemberment]
+	#Show missing limbs and detached pieces. Does not change server gameplay.
+	Visuals = true
+	#Show blood spray, wound drips and flesh on detached parts, when allowed by the server.
+	Gore = true
+	#Play a quiet impact when a detached part lands.
+	"Landing Sounds" = true
+	#Maximum detached pieces rendered at once.
+	#Range: 0 ~ 192
+	"Part Limit" = 64
+

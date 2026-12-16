@@ -1,0 +1,140 @@
+{
+  "type": "minecraft:advancement_reward",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:blue_shulker_box",
+          "functions": [
+            {
+              "function": "minecraft:set_name",
+              "name": {
+                "text": "Sanctuary II: Builder's Crate",
+                "italic": false,
+                "color": "gold"
+              }
+            },
+            {
+              "function": "minecraft:set_lore",
+              "lore": [
+                {
+                  "text": "What the lair was built from. Build something better.",
+                  "italic": true,
+                  "color": "gray"
+                }
+              ]
+            },
+            {
+              "function": "minecraft:set_contents",
+              "type": "minecraft:shulker_box",
+              "entries": [
+                {
+                  "type": "minecraft:item",
+                  "name": "minecraft:blackstone",
+                  "functions": [
+                    {
+                      "function": "minecraft:set_count",
+                      "count": 64
+                    }
+                  ]
+                },
+                {
+                  "type": "minecraft:item",
+                  "name": "minecraft:blackstone",
+                  "functions": [
+                    {
+                      "function": "minecraft:set_count",
+                      "count": 64
+                    }
+                  ]
+                },
+                {
+                  "type": "minecraft:item",
+                  "name": "minecraft:polished_deepslate",
+                  "functions": [
+                    {
+                      "function": "minecraft:set_count",
+                      "count": 64
+                    }
+                  ]
+                },
+                {
+                  "type": "minecraft:item",
+                  "name": "minecraft:polished_deepslate",
+                  "functions": [
+                    {
+                      "function": "minecraft:set_count",
+                      "count": 64
+                    }
+                  ]
+                },
+                {
+                  "type": "minecraft:item",
+                  "name": "minecraft:polished_blackstone",
+                  "functions": [
+                    {
+                      "function": "minecraft:set_count",
+                      "count": 64
+                    }
+                  ]
+                },
+                {
+                  "type": "minecraft:item",
+                  "name": "minecraft:polished_blackstone",
+                  "functions": [
+                    {
+                      "function": "minecraft:set_count",
+                      "count": 64
+                    }
+                  ]
+                },
+                {
+                  "type": "minecraft:item",
+                  "name": "minecraft:polished_blackstone_bricks",
+                  "functions": [
+                    {
+                      "function": "minecraft:set_count",
+                      "count": 64
+                    }
+                  ]
+                },
+                {
+                  "type": "minecraft:item",
+                  "name": "minecraft:polished_blackstone_bricks",
+                  "functions": [
+                    {
+                      "function": "minecraft:set_count",
+                      "count": 64
+                    }
+                  ]
+                },
+                {
+                  "type": "minecraft:item",
+                  "name": "minecraft:deepslate_tiles",
+                  "functions": [
+                    {
+                      "function": "minecraft:set_count",
+                      "count": 64
+                    }
+                  ]
+                },
+                {
+                  "type": "minecraft:item",
+                  "name": "minecraft:deepslate_tiles",
+                  "functions": [
+                    {
+                      "function": "minecraft:set_count",
+                      "count": 64
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

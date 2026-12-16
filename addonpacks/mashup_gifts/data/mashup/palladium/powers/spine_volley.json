@@ -1,0 +1,23 @@
+{
+  "name": "Spine Volley",
+  "icon": "minecraft:spectral_arrow",
+  "background": "minecraft:textures/block/iron_block.png",
+  "abilities": {
+    "spine": {
+      "type": "palladium:projectile",
+      "entity_type": "minecraft:spectral_arrow",
+      "velocity": 3.0,
+      "inaccuracy": 0.0,
+      "conditions": {
+        "enabling": [
+          {
+            "type": "palladium:action",
+            "cooldown": 30
+          }
+        ]
+      },
+      "icon": "mashup:textures/gui/ability/spine_volley_spine.png",
+      "title": "Spine Volley: Spine"
+    }
+  }
+}

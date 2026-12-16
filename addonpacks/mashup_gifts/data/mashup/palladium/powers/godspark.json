@@ -1,0 +1,15 @@
+{
+  "name": "Godspark",
+  "icon": "minecraft:gold_ingot",
+  "background": "minecraft:textures/block/gold_block.png",
+  "abilities": {
+    "strike": {
+      "type": "palladium:attribute_modifier",
+      "attribute": "palladium:punch_damage",
+      "amount": 3,
+      "operation": 0,
+      "icon": "mashup:textures/gui/ability/godspark_strike.png",
+      "title": "Godspark: Strike"
+    }
+  }
+}

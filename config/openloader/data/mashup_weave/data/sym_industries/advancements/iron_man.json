@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "item": "sym_industries:mark_3_helmet"
+    },
+    "title": {
+      "translate": "§f§lI am §c§lIron §6§lMan",
+      "bold": true
+    },
+    "description": {
+      "translate": "§bThe Best Iron Man Experience on Minecraft",
+      "bold": false
+    },
+    "background": "sym_industries:textures/gui/background.png",
+    "frame": "challenge",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "impossible": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

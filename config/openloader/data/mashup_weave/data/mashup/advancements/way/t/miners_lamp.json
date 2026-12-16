@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "miners_lamp": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mashup:miners_lamp"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "miners_lamp"
+    ]
+  ]
+}

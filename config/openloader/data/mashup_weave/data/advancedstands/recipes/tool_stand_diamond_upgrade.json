@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CMC",
+    "RSR",
+    "CKC"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:diamond_block"
+    },
+    "M": {
+      "type": "forge:partial_nbt",
+      "item": "minecraft:enchanted_book",
+      "nbt": "{StoredEnchantments:[{id:\"minecraft:mending\"}]}"
+    },
+    "R": {
+      "item": "cataclysm:ancient_metal_ingot"
+    },
+    "S": {
+      "item": "advancedstands:tool_stand_gold"
+    },
+    "K": {
+      "tag": "mashup:leviathan_hearts"
+    }
+  },
+  "result": {
+    "item": "advancedstands:tool_stand_diamond",
+    "count": 1
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "When Worlds Meet",
+  "icon": "bookofdragons:skrill_scales",
+  "category": "patchouli:workshops",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(li)A $(l)Skrill$() struck by lightning drinks it: it crackles with power and fights stronger for a minute. Mjolnir's lightning counts.$(li)$(l)Giant-Man$() is Kaiju-sized: his blows land twice as hard on Kaiju.$(li)$(l)Loki$() knows his brother's hammer: Mjolnir and Stormbreaker hit him harder, and he takes it personally.",
+      "title": "Crossovers"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Thanos raising the full Gauntlet? Throw $(l)Stormbreaker$() into his chest: the Snap breaks."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Dragons you've tamed fight beside you. When a boss is near, your dragons (unless told to sit) steel themselves and go for it: stronger and tougher for as long as the fight lasts. Bring them to every act.",
+      "title": "Bonded Dragons"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lucky Blocks have learned new tricks: Pym Particles, palladium cores and accelerator conduit if you're lucky; a Doombot, a pack of Outriders or an Ultron sentry if you're not.",
+      "title": "Lucky Blocks"
+    }
+  ],
+  "advancement": "mashup:path/act2"
+}

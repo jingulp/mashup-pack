@@ -1,0 +1,63 @@
+{
+  "criteria": {
+    "skeleton_dungeon": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "betterdungeons:skeleton_dungeon"
+          }
+        }
+      }
+    },
+    "small_dungeon": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "betterdungeons:small_dungeon"
+          }
+        }
+      }
+    },
+    "spider_dungeon": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "betterdungeons:spider_dungeon"
+          }
+        }
+      }
+    },
+    "zombie_dungeon": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "betterdungeons:zombie_dungeon"
+          }
+        }
+      }
+    },
+    "small_nether_dungeon": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "betterdungeons:small_nether_dungeon"
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "skeleton_dungeon",
+      "small_dungeon",
+      "spider_dungeon",
+      "zombie_dungeon",
+      "small_nether_dungeon"
+    ]
+  ]
+}

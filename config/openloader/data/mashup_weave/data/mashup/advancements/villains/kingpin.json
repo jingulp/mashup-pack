@@ -1,0 +1,26 @@
+{
+  "parent": "mashup:villains/kingpin_lead",
+  "display": {
+    "icon": {
+      "item": "mashup:kingpin_spawn_egg"
+    },
+    "title": "Closing Time",
+    "description": "Defeat the Kingpin in his penthouse atop Fisk Tower.",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "function": "mashup:villain/kingpin",
+    "experience": 300,
+    "loot": [
+      "mashup:rewards/crate_kingpin"
+    ]
+  }
+}

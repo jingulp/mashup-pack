@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/make_act3",
+  "display": {
+    "icon": {
+      "item": "mekanism:basic_smelting_factory"
+    },
+    "title": "Factory",
+    "description": "Build a Mekanism factory.",
+    "frame": "goal",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

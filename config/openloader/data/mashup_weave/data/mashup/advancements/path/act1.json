@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:path/root",
+  "display": {
+    "icon": {
+      "item": "minecraft:iron_sword"
+    },
+    "title": "Act I: Iron",
+    "description": "Beat the leader of a Civilizations city (the Weaver's Compass knows the way). Their coins and keys buy Lucky Blocks, trades and casino stakes.",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

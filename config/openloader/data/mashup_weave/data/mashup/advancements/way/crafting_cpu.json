@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/make_act3",
+  "display": {
+    "icon": {
+      "item": "ae2:1k_crafting_storage"
+    },
+    "title": "It Crafts Itself",
+    "description": "Build a crafting CPU.",
+    "frame": "goal",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

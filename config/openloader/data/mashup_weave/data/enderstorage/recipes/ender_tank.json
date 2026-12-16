@@ -1,0 +1,31 @@
+{
+  "type": "enderstorage:create_recipe",
+  "result": {
+    "item": "enderstorage:ender_tank"
+  },
+  "pattern": [
+    "BWB",
+    "OCO",
+    "EPE"
+  ],
+  "key": {
+    "P": {
+      "tag": "forge:ender_pearls"
+    },
+    "O": {
+      "tag": "forge:obsidian"
+    },
+    "C": {
+      "item": "minecraft:cauldron"
+    },
+    "B": {
+      "item": "minecraft:blaze_rod"
+    },
+    "W": {
+      "tag": "forge:wool"
+    },
+    "E": {
+      "item": "create:fluid_pipe"
+    }
+  }
+}

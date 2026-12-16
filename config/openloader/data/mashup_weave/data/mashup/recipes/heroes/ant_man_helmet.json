@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "RJR",
+    "CHC",
+    " P "
+  ],
+  "key": {
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "J": {
+      "item": "minecraft:honey_bottle"
+    },
+    "C": {
+      "tag": "forge:circuits/basic"
+    },
+    "H": {
+      "item": "minecraft:iron_helmet"
+    },
+    "P": {
+      "item": "mashup:pym_particles"
+    }
+  },
+  "result": {
+    "item": "mashup:ant_man_helmet",
+    "count": 1
+  }
+}

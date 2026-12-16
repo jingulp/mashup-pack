@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/mine",
+  "display": {
+    "icon": {
+      "item": "minecraft:deepslate"
+    },
+    "title": "Below the Line",
+    "description": "Go below y -32.",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:advancement_reward",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "lucky:lucky_block",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{title:\"The Weave Holds\",author:\"The Last Weaver\",pages:[\"{\\\"text\\\": \\\"The Breach is sealed. The roads still run between the cities, the rivers still find the sea, and the wind has gone quiet for the first time in an age.\\\"}\",\"{\\\"text\\\": \\\"Every thread you mended is still in your hands: the dragons you freed, the gifts you took back from the Usurpers, the stands that remember how to heal steel.\\\"}\",\"{\\\"text\\\": \\\"The Weavers did not leave because their work was done. They left because they trusted someone would come and keep it. Thank you for keeping it.\\\"}\"]}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

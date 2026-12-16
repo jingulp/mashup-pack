@@ -1,0 +1,74 @@
+{
+  "name": "The Metropolis Road",
+  "icon": "minecraft:sunflower",
+  "category": "patchouli:roads",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The sun's power. A solar charge (the slim gold bar by your hotbar) fills under open daylight and feeds everything. Dark nights and kryptonite take it away.$(br2)Bench: $(l)Fortress Crystal$().",
+      "title": "Metropolis"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Sunstone$(): In daylight you jump higher and land softer. Your solar charge (0-100) fills under open sky.$(br)$(li)Sun-Fed: Charged and in daylight, you barely get hungry.",
+      "title": "Step 0"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Solar Battery$(): While charged: stronger blows (+1.5) and quicker digging.$(br)$(li)X-Ray Vision: A road key: everything alive within 24 blocks shows through walls for 10 seconds.",
+      "title": "Step I"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Sunstone Crystal: A heated Mixer: two amethyst shards, two glowstone dust, a polished rose quartz. Anyone can make it. (Made on Create's machines: the bench's How? plays the build.)$(br)$(l)Superboy$(): Super Leap (a road key): a bound of 20 blocks the way you look. Charged in daylight, no fall hurts you. Not flight. Not yet.",
+      "title": "Step II",
+      "advancement": "mashup:path/act1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Heat Vision: A road key: a beam from the eyes, 5 damage and fire. Draws on the sun.",
+      "advancement": "mashup:path/act1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)The Sun's Lift$(): Flight (jump twice). Slow at first, and the wind pushes you about; it grows with every step. Flying drains your charge; daylight fills it.",
+      "title": "Step III",
+      "advancement": "mashup:path/act2"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Kryptonian Skin$(): Charged and in daylight: Resistance, and no fall ever hurts.$(br)$(li)Super Breath: A road key: a freezing gale. Throws foes back, slows them, puts out fires.",
+      "title": "Step IV",
+      "advancement": "mashup:path/act3"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)House of El$(): Heat Vision burns half again as hot, and blows land half again as hard while charged (+2.5).$(br)$(li)Yellow Sun Battery: Charge fills twice as fast, and flying drains it half as fast.",
+      "title": "Step V",
+      "advancement": "mashup:path/act4"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Solar Flare$(): A road key (needs 80 charge): everything you have in one blast, 14 damage around you. Then a minute with no powers.",
+      "title": "Step VI",
+      "advancement": "mashup:path/act5"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Phantom Zone Projector: Three charges. A creature in its beam is sent to the Zone; a boss only reels. Assembled on a Create line round an end crystal: sunstone, crying obsidian, an elite circuit, pressed shut. (Made on Create's machines: the bench's How? plays the build.)",
+      "advancement": "mashup:path/act5"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Sunstone Crystal$(): a heated mixer: two amethyst shards, two glowstone dust, a polished rose quartz.$(br2)$(li)$(l)Solar Matrix$(): for steps IV and V. Mechanical Crafters: a sunstone crystal, solar panels, a beacon, quartz, a steel block.",
+      "title": "Parts and Add-ons",
+      "advancement": "mashup:path/act1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Set an add-on within 4 blocks of your bench. Benches and add-ons are big: with no room they stay packed in a crate.",
+      "advancement": "mashup:path/act1"
+    }
+  ]
+}

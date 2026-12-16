@@ -1,0 +1,8 @@
+name = "pantheonsent-1.1.1+1.20.1-forge"
+filename = "pantheonsent-1.1.1+1.20.1-forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/SIKMQqt0/versions/p2gTYHA9/pantheonsent-1.1.1%2B1.20.1-forge.jar"
+hash-format = "sha512"
+hash = "4f01ff71a255bedf62db8783dc566d8550298e5360a300ba62de032ae59bb22b9139dee9e93dcfbe01bb50fd46383971e9097d7bbb02df7b4c38b986984c58c8"

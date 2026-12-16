@@ -1,0 +1,23 @@
+{
+  "type": "create:haunting",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "artifacts"
+    }
+  ],
+  "ingredients": [
+    {
+      "item": "artifacts:charm_of_sinking"
+    }
+  ],
+  "results": [
+    {
+      "item": "artifacts:scarf_of_invisibility"
+    }
+  ]
+}

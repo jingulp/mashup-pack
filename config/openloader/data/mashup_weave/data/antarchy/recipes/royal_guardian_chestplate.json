@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "SWS",
+    "SUS",
+    "SSS"
+  ],
+  "key": {
+    "S": {
+      "item": "antarchy:king_scale"
+    },
+    "U": {
+      "item": "antarchy:ultimate_chestplate"
+    },
+    "W": {
+      "item": "mekanism:alloy_atomic"
+    }
+  },
+  "result": {
+    "item": "antarchy:royal_guardian_chestplate"
+  }
+}

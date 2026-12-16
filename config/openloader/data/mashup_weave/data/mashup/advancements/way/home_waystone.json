@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/build",
+  "display": {
+    "icon": {
+      "item": "waystones:waystone"
+    },
+    "title": "One Step From Home",
+    "description": "Raise a waystone near JP's home.",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

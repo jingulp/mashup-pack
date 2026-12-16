@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "mashup:stormbreaker",
+      "required": false
+    },
+    {
+      "id": "legends_superheroes:stormbreaker",
+      "required": false
+    },
+    {
+      "id": "legends_superheroes:stormbreaker_lit",
+      "required": false
+    }
+  ]
+}

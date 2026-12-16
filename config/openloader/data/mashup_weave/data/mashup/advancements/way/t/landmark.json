@@ -1,0 +1,96 @@
+{
+  "criteria": {
+    "fallen_kingdom_castle": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "antarchy:fallen_kingdom_castle"
+          }
+        }
+      }
+    },
+    "magical_castle": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "antarchy:magical_castle"
+          }
+        }
+      }
+    },
+    "glimmering_falls_castle": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "antarchy:glimmering_falls_castle"
+          }
+        }
+      }
+    },
+    "greenhouse": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "antarchy:greenhouse"
+          }
+        }
+      }
+    },
+    "apple_cow_orchard": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "antarchy:apple_cow_orchard"
+          }
+        }
+      }
+    },
+    "stampys_house": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "antarchy:stampys_house"
+          }
+        }
+      }
+    },
+    "trayaurus_lab": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "antarchy:trayaurus_lab"
+          }
+        }
+      }
+    },
+    "temple_of_technoblade": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "antarchy:temple_of_technoblade"
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "fallen_kingdom_castle",
+      "magical_castle",
+      "glimmering_falls_castle",
+      "greenhouse",
+      "apple_cow_orchard",
+      "stampys_house",
+      "trayaurus_lab",
+      "temple_of_technoblade"
+    ]
+  ]
+}

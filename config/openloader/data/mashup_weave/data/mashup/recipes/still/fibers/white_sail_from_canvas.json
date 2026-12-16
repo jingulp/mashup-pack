@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "farmersdelight"
+    }
+  ],
+  "category": "misc",
+  "pattern": [
+    "WS",
+    "SA"
+  ],
+  "key": {
+    "W": {
+      "item": "farmersdelight:canvas"
+    },
+    "S": {
+      "tag": "forge:rods/wooden"
+    },
+    "A": {
+      "item": "create:andesite_alloy"
+    }
+  },
+  "result": {
+    "item": "create:white_sail",
+    "count": 2
+  }
+}

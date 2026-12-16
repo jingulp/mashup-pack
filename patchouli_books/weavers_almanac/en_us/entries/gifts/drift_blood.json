@@ -1,0 +1,15 @@
+{
+  "name": "Drift Blood",
+  "icon": "rim:kaiju_blue_vial",
+  "category": "patchouli:gifts",
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "rim:kaiju_blue_vial",
+      "text": "Kaiju blood in your veins: you slowly regenerate. (passive)$(br2)$(l)Reclaimed from:$() Kill any Kaiju that comes out of the Breach.",
+      "title": "Drift Blood"
+    }
+  ],
+  "advancement": "mashup:path/act1"
+}

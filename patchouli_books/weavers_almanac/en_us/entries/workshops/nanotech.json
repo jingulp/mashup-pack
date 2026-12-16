@@ -1,0 +1,29 @@
+{
+  "name": "Nanotech",
+  "icon": "mashup:nano_housing",
+  "category": "patchouli:workshops",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Stark's last suits lived in a housing on the chest, full of nanites. The $(item)Nanotech Housing$() is Uru, vibranium, the $(l)Synthesized Element$(), a clean $(l)arc reactor$() and Arrzee's $(item)Nanotech Circuit$(): the housing is a reactor too.$(br2)Wear it in the Curios $(l)body$() slot or your chest slot, or just use it: it fastens itself on.",
+      "title": "The Housing"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ability 1: the nanites pour out of the housing and spread over you: the $(item)Nanotech Chestplate$(), $(item)Nanotech Leggings$(), $(item)Nanotech Boots$() and $(item)Nanotech Helmet$(), red and gold. Again: they flow back in.$(br2)The suit is the housing's. It can't be taken off, dropped or put in a chest; die and it goes back into the housing.",
+      "title": "Nanites"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Flight$(), like the other Palladium heroes.$(li)$(l)Repulsor$(): Ability 2.$(li)$(l)Unibeam$(): Ability 3, from the chest.$(li)$(l)Nano Shield$(): Ability 4. A disc of plates in front of you takes most of a blow, for a few seconds, then needs as long again.",
+      "title": "The Suit"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Only a Stark bench makes it, at Malibu's fifth step: an arc reactor, synthesized element, netherite, nanites, a nanotech circuit and vibranium.",
+      "title": "Making It"
+    }
+  ],
+  "advancement": "mashup:path/act4"
+}

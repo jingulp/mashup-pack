@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "item": "fsang:symbiote_venom_dna"
+    },
+    "title": {
+      "text": "FSang18's Secondaries"
+    },
+    "description": {
+      "text": "Enhance your power with the addition of a secondary power!"
+    },
+    "frame": "goal",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "background": "minecraft:textures/gui/advancements/backgrounds/nether.png"
+  },
+  "criteria": {
+    "tick": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

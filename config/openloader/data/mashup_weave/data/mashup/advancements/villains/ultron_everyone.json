@@ -1,0 +1,23 @@
+{
+  "parent": "mashup:villains/ultron",
+  "display": {
+    "icon": {
+      "item": "minecraft:bell"
+    },
+    "title": "Not One Left Behind",
+    "description": "Get every Sokovian off Novi Grad and lose no one, then beat Ultron.",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "function": "mashup:villain/ultron_everyone",
+    "experience": 500
+  }
+}

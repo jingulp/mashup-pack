@@ -1,0 +1,19 @@
+{
+  "criteria": {
+    "ancient_city": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "minecraft:ancient_city"
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "ancient_city"
+    ]
+  ]
+}

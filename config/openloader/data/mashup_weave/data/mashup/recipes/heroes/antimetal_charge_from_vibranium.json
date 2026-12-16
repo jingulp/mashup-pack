@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "palladium:vibranium_ingot"
+    },
+    {
+      "item": "minecraft:gunpowder"
+    },
+    {
+      "tag": "forge:circuits/basic"
+    }
+  ],
+  "result": {
+    "item": "mashup:antimetal_charge",
+    "count": 6
+  }
+}

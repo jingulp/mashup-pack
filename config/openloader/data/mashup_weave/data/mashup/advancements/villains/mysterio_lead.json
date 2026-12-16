@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:villains/green_goblin",
+  "display": {
+    "icon": {
+      "item": "minecraft:compass"
+    },
+    "title": "Admit One",
+    "description": "Dream of a stage and wake with a ticket.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

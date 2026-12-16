@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "LDL",
+    "STS",
+    "LDL"
+  ],
+  "key": {
+    "L": {
+      "item": "mashup:latverian_steel"
+    },
+    "D": {
+      "item": "mashup:doombot_core"
+    },
+    "S": {
+      "tag": "forge:ingots/steel"
+    },
+    "T": {
+      "item": "mekanism:teleportation_core"
+    }
+  },
+  "result": {
+    "item": "mashup:time_platform",
+    "count": 1
+  }
+}

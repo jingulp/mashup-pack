@@ -1,0 +1,28 @@
+{
+  "parent": "mashup:usurpers/root",
+  "display": {
+    "icon": {
+      "item": "cataclysm:mech_eye"
+    },
+    "title": "The Harbinger",
+    "description": "Free the captive Deadly Nadder and reclaim the Gift Spine Volley (its key: Almanac > Weaver Gifts). Ancient Factory underground. Mech Eye (needs a Jaeger control circuit).",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "kill": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "cataclysm:the_harbinger"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "mashup:usurper/harbinger",
+    "experience": 250
+  }
+}

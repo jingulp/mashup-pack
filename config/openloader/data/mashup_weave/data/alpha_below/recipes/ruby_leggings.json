@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "aaa",
+    "aWa",
+    "a a"
+  ],
+  "key": {
+    "a": {
+      "item": "alpha_below:ruby"
+    },
+    "W": {
+      "tag": "mashup:loom/plate"
+    }
+  },
+  "result": {
+    "item": "alpha_below:ruby_leggings",
+    "count": 1
+  }
+}

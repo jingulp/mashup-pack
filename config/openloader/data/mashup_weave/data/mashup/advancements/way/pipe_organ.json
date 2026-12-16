@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/build_act4",
+  "display": {
+    "icon": {
+      "item": "create:steam_whistle"
+    },
+    "title": "The Whole Town Hears It",
+    "description": "Build a pipe organ of steam whistles.",
+    "frame": "goal",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

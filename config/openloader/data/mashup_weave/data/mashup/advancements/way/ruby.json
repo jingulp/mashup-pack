@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/mine_act2",
+  "display": {
+    "icon": {
+      "item": "alpha_below:ruby"
+    },
+    "title": "Old-World Ruby",
+    "description": "Bring back a ruby from the World Below.",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

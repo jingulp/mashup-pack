@@ -1,0 +1,31 @@
+{
+  "name": "Molten Hide",
+  "icon": "minecraft:netherite_scrap",
+  "background": "minecraft:textures/block/ancient_debris_side.png",
+  "abilities": {
+    "armor": {
+      "type": "palladium:attribute_modifier",
+      "attribute": "minecraft:generic.armor",
+      "amount": 4,
+      "operation": 0,
+      "icon": "mashup:textures/gui/ability/molten_hide_armor.png",
+      "title": "Molten Hide: Armor"
+    },
+    "toughness": {
+      "type": "palladium:attribute_modifier",
+      "attribute": "minecraft:generic.armor_toughness",
+      "amount": 2,
+      "operation": 0,
+      "icon": "mashup:textures/gui/ability/molten_hide_toughness.png",
+      "title": "Molten Hide: Toughness"
+    },
+    "steady": {
+      "type": "palladium:attribute_modifier",
+      "attribute": "minecraft:generic.knockback_resistance",
+      "amount": 0.3,
+      "operation": 0,
+      "icon": "mashup:textures/gui/ability/molten_hide_steady.png",
+      "title": "Molten Hide: Steady"
+    }
+  }
+}

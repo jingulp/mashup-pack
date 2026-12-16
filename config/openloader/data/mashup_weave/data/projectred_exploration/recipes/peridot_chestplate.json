@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "M": {
+      "tag": "forge:gems/peridot"
+    },
+    "W": {
+      "tag": "mashup:loom/plate"
+    }
+  },
+  "pattern": [
+    "MWM",
+    "MMM",
+    "MMM"
+  ],
+  "result": {
+    "item": "projectred_exploration:peridot_chestplate",
+    "nbt": "{Damage:0}"
+  }
+}

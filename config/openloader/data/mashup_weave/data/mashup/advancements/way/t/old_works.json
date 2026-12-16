@@ -1,0 +1,19 @@
+{
+  "criteria": {
+    "old_works": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mashup:old_works"
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "old_works"
+    ]
+  ]
+}

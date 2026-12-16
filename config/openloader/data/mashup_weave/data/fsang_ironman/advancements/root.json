@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "item": "fsang:iron_man_model_37_chestplate"
+    },
+    "title": {
+      "text": "FSang18's Iron Legion"
+    },
+    "description": {
+      "text": "Arm yourself with Iron Man armor."
+    },
+    "frame": "goal",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "background": "fsang:textures/gui/advancements/backgrounds/beacon.png"
+  },
+  "criteria": {
+    "tick": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

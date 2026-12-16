@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:carved_pumpkin"
+    },
+    {
+      "item": "minecraft:gunpowder"
+    },
+    {
+      "item": "minecraft:gunpowder"
+    },
+    {
+      "item": "createdieselgenerators:gasoline_bucket"
+    }
+  ],
+  "result": {
+    "item": "mashup:pumpkin_bomb",
+    "count": 4
+  }
+}

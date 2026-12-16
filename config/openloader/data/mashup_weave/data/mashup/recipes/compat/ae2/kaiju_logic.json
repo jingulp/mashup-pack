@@ -1,0 +1,22 @@
+{
+  "type": "ae2:inscriber",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "ae2"
+    }
+  ],
+  "mode": "inscribe",
+  "ingredients": {
+    "top": {
+      "item": "ae2:logic_processor_press"
+    },
+    "middle": {
+      "item": "rim:kaiju_brain_fragment"
+    }
+  },
+  "result": {
+    "item": "ae2:printed_logic_processor",
+    "count": 4
+  }
+}

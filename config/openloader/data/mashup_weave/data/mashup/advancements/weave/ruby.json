@@ -1,0 +1,28 @@
+{
+  "parent": "mashup:weave/below",
+  "display": {
+    "icon": {
+      "item": "alpha_below:ruby"
+    },
+    "title": "Heart of the Loom",
+    "description": "Bring back a ruby. The Void Eye and gold stands need one.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "r": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "alpha_below:ruby"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Using Gifts",
+  "icon": "minecraft:nether_star",
+  "category": "patchouli:gifts",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Gifts are superpowers (Palladium). Passive gifts are always on. Gifts with an ability show up on the bar at the right of your screen.$(br2)$(li)$(l)V$() uses the ability shown.$(li)$(l)X$() switches to your next gift.$(br2)You can rebind them under Controls > Abilities.",
+      "title": "Weaver Gifts"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Gifts are deliberately modest. You'll collect many, each from a different corner of the world, and together they make you a Paragon. No single gift outshines a good sword or a loyal dragon.",
+      "title": "Balance"
+    }
+  ],
+  "advancement": "mashup:path/act1"
+}

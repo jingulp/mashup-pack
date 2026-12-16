@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/build",
+  "display": {
+    "icon": {
+      "item": "minecraft:bricks"
+    },
+    "title": "Builders: Act III",
+    "description": "What builders do once the world opens Act III.",
+    "frame": "goal",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

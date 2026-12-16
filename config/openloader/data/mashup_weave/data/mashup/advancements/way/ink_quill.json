@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/make_act2",
+  "display": {
+    "icon": {
+      "item": "irons_spellbooks:inscription_table"
+    },
+    "title": "Ink and Quill",
+    "description": "Make an Inscription Table.",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

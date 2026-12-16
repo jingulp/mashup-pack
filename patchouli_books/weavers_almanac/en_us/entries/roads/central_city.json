@@ -1,0 +1,69 @@
+{
+  "name": "The Central City Road",
+  "icon": "minecraft:sugar",
+  "category": "patchouli:roads",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Speed. Most of it is felt while you sprint. Hunger is the fuel: carry food. A proper meal's Nourishment halves it.$(br2)Bench: $(l)S.T.A.R. Labs Speed Lab$().",
+      "title": "Central City"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Speed Force Spark$(): Sprinting is a fifth faster. You get hungrier too.$(br)$(li)Speedster Bars: Made for a speedster's appetite: quick to eat, very filling.",
+      "title": "Step 0"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Quick Feet$(): Sprinting: Haste, and you run up whole blocks.$(br)$(li)Speed Vortex: A road key: run circles around yourself. Foes within 4 are thrown back (2 damage).",
+      "title": "Step I"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Tachyon Cell: A capacitor charged under a Tesla Coil until it hums (50,000 FE). Anyone can make it. (Made on Create's machines: the bench's How? plays the build.)$(br)$(l)Lightning Dash$(): Dash (a road key): 12 blocks in a blink, 4 damage to everything on the way. Costs food.",
+      "title": "Step II",
+      "advancement": "mashup:path/act1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Lightning Toss: A road key: a bolt off the fingertips, 20 blocks, 5 damage. Costs food.",
+      "advancement": "mashup:path/act1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Tachyon Soles$(): Sprint across water. Sprinting is now two fifths faster.$(br)$(li)Blur: Sprinting, one blow in five finds only an afterimage.",
+      "title": "Step III",
+      "advancement": "mashup:path/act2"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Time Slow$(): Time Slow (a road key): every foe within 16 blocks crawls for 5 seconds while you run.$(br)$(li)Chain Lightning: Lightning Toss jumps on to two more foes near the first.",
+      "title": "Step IV",
+      "advancement": "mashup:path/act3"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Infinite Mass$(): Sprint for three seconds and your next blow lands with the weight of a star (+10, and a long throw).$(br)$(li)Vibrate: Crouch and Dash: you vibrate through a wall up to 3 blocks thick.",
+      "title": "Step V",
+      "advancement": "mashup:path/act4"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)The Speed Force$(): Speed Force Run (a road key): home to your Speed Lab from anywhere, once every 10 minutes.$(br)$(li)Living Conduit: Sprinting is now three fifths faster, and speed costs you half the food.",
+      "title": "Step VI",
+      "advancement": "mashup:path/act5"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Tachyon Cell$(): a capacitor (Create Crafts & Additions) charged on a Tesla coil with 50,000 FE.$(br2)$(li)$(l)Cosmic Treadmill$(): for steps IV and V. Mechanical Crafters: capacitors, a tachyon cell, belts, a precision mechanism, sturdy sheets.",
+      "title": "Parts and Add-ons",
+      "advancement": "mashup:path/act1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Set an add-on within 4 blocks of your bench. Benches and add-ons are big: with no room they stay packed in a crate.",
+      "advancement": "mashup:path/act1"
+    }
+  ]
+}

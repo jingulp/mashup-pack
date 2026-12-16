@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "littlelogistics:vessel_charger"
+    },
+    "$": {
+      "item": "minecraft:iron_ingot"
+    },
+    "_": {
+      "item": "create:propeller"
+    }
+  },
+  "pattern": [
+    " $ ",
+    "_#_",
+    "$$$"
+  ],
+  "result": {
+    "item": "littlelogistics:energy_tug"
+  },
+  "show_notification": true
+}

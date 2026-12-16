@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/mine_act2",
+  "display": {
+    "icon": {
+      "item": "minecraft:ancient_debris"
+    },
+    "title": "Hidden in the Depths",
+    "description": "Find ancient debris.",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Jaegers",
+  "icon": "rim:neural_interface",
+  "category": "patchouli:breach",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "rim:nuclear_vortex_turbine",
+      "text": "Every Jaeger heart burns Antarchy uranium."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "rim:neural_interface",
+      "text": "The Drift runs on Applied Energistics logic."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:compat/hull_plating_from_steel",
+      "text": "Industry makes plating faster: steel and copper around iron."
+    }
+  ],
+  "advancement": "mashup:path/act3"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Antarchy",
+  "icon": "antarchy:titanium_ingot",
+  "category": "patchouli:worlds",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A spill of wild things from neighboring worlds: giant bugs, the Queen and King, the Nightmare, the Kraken, ants that are doorways to other dimensions, and impossible weapons (shrink rays, gravity guns).$(br2)$(l)Titanium$() and $(l)uranium$() ore are its gifts to everyone.",
+      "title": "Antarchy"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Uranium powers Jaeger turbines and Mekanism fission (Mekanism's own uranium ore is gone).$(li)Titanium goes into iron Restoration Stands and, later, the big mining machines.$(li)$(l)Ultimate$() gear needs Cataclysm alloys (ignitium, witherite or cursium) where titanium used to go.",
+      "title": "Its Threads"
+    }
+  ]
+}

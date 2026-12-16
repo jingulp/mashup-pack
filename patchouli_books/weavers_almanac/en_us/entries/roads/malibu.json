@@ -1,0 +1,116 @@
+{
+  "name": "The Malibu Road",
+  "icon": "mashup:repulsor_gauntlet",
+  "category": "patchouli:roads",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Suits you build: a gauntlet, Sym's Mark I, flight in a suit, and Stark's satellites: a Hulkbuster and an Iron Legion waiting in orbit. The first suits run on palladium, and it poisons you the longer you fly, until you make a new element.$(br2)Bench: $(l)The Stark Garage$().",
+      "title": "Malibu"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Repulsor Gauntlet$(): Wear it in the hands slot and fire it with the Repulsor key (or hold it and use it). A blast from the palm, 16 blocks: 4 damage and a shove. Each shot burns a redstone dust.$(br)$(li)Countermeasure Flares: Thrown: a burst of smoke and flares. Whatever was after you loses you.",
+      "title": "Step 0"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Boot Jets$(): Thrusters (a road key): a burst the way you look. Landings don't hurt.$(br)$(li)J.A.R.V.I.S.: A road key: foes within 32 blocks outlined and counted, and the suit watched. Carry F.R.I.D.A.Y. or E.D.I.T.H. to hear her.",
+      "title": "Step I"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Repulsor Coil: A copper sheet down a Create line: a copper spool, an electron tube, a press. Anyone can make it. (Made on Create's machines: the bench's How? plays the build.)$(br)$(l)Mark I: Chestplate$(): Built in a cave, with a box of scraps. (Sym's Mark I: make all four pieces.) (Needs the Cave Workshop within 4 blocks: How? shows it.)",
+      "title": "Step II",
+      "advancement": "mashup:path/act1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Mark I: Helmet: $(br)$(li)Mark I: Leggings: $(br)$(li)Mark I: Boots: $(br)$(li)Palladium Arc Reactor: Assembled on a Create line: a copper sheet, then a Deployer each for the palladium core, copper coils and a glass pane, then a Press. It powers the suit, and its palladium poisons the blood the longer you fly. (Made on Create's machines: the bench's How? plays the build.)",
+      "advancement": "mashup:path/act1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Targeting System: The Repulsor Gauntlet hits harder (6) and reaches 24 blocks.",
+      "advancement": "mashup:path/act1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Flight Stabilizers$(): Flight (jump twice) while you wear a chestplate. Slow at first, and the wind pushes you about; it grows with every step.",
+      "title": "Step III",
+      "advancement": "mashup:path/act2"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)The New Element$(): Howard's element, made on Stark's particle accelerator, in a new reactor. Flying stops poisoning you, the old poison drains away, and the wind pushes you about less.",
+      "title": "Step IV",
+      "advancement": "mashup:path/act3"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Stark Arc Generator: Stark Tower's reactor in a block, for the whole base: 80 FE a tick, day and night, into whatever touches it (Mekanism, Create Crafts & Additions).$(br)$(li)Veronica Uplink: Veronica's ground station. It charges her from Forge Energy (Create Crafts & Additions, Mekanism) or redstone blocks; in orbit the sun tops her up slowly.",
+      "advancement": "mashup:path/act3"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Stark Rocket: One launch, a bay of four. Hulkbuster pieces and Legion drones ride it to orbit; from there they come when called.$(br)$(li)Mark V Suitcase: Monaco's suit in a case. Set it down and step in, an arc reactor on your chest; it folds back down after.$(br)$(li)Hulkbuster Chestplate: Launch all four to orbit, then call it down (a road key) when the odds aren't even.$(br)$(li)Hulkbuster Helmet: $(br)$(li)Hulkbuster Leggings: ",
+      "advancement": "mashup:path/act3"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Hulkbuster Boots: ",
+      "advancement": "mashup:path/act3"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Nanotech Housing$(): The suit that lives in the reactor housing (§45).$(br)$(li)Iron Legion Drone: An empty suit for the Legion. Launch it to orbit from a Stark Launch Pad (up to six).$(br)$(li)Iron Legion: A road key: your drones in orbit (up to four) come down and fight beside you for 45 seconds, then fly home. 2,500 FE each.",
+      "title": "Step V",
+      "advancement": "mashup:path/act4"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Micro-Missiles: A road key: three missiles from the shoulders, 8 damage each where they land. Each volley burns a redstone block.",
+      "advancement": "mashup:path/act4"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Veronica Barrage$(): Barrage (a road key): Veronica spends a drop's charge on five strikes around the spot you look at.$(br)$(li)House Party Protocol: Veronica holds five drops instead of three, and each costs half.",
+      "title": "Step VI",
+      "advancement": "mashup:path/act5"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Put a $(l)Repulsor Gauntlet$() in a Create $(item)Deployer$() set to use: it becomes a sentry. Whenever it fires, it picks the nearest hostile creature in front of it, within 16 blocks and in sight, and hits it for 4. Players, animals and townsfolk are never targets, and it leaves the big ones (bosses, Kaiju, villains) to you.",
+      "title": "Sentries"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Set a $(l)Stark Launch Pad$() under open sky and stand a $(l)Stark Rocket$() on it. Use Hulkbuster pieces or Iron Legion drones on the pad to load its bay (four at most), then crouch-use it with an empty hand: a countdown, and the rocket climbs out of sight. What it carried is in orbit, and comes when called, anywhere under open sky.",
+      "title": "Stark's Satellites",
+      "advancement": "mashup:path/act3"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Veronica runs on charge: the $(l)Veronica Uplink$() takes Forge Energy (Create Crafts & Additions, Mekanism) or redstone blocks, and in orbit the sun tops her up slowly. A drop costs 40,000 FE.",
+      "title": "Veronica and Legion",
+      "advancement": "mashup:path/act3"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Call Veronica$(): the Hulkbuster comes down around you; again, and it goes home.$(br)$(l)Iron Legion$(): up to four drones fight beside you for 45 seconds (2,500 FE each). A drone shot down is lost.",
+      "advancement": "mashup:path/act3"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Repulsor Coil$(): a Create copper sheet on the assembly line: a copper spool, an electron tube, a press. Or Mekanism's Combiner: a copper spool on infused alloy.",
+      "title": "Parts and Add-ons",
+      "advancement": "mashup:path/act1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Suit Gantry$(): for the Hulkbuster, the Legion and the nanotech housing. Mechanical Crafters: sturdy sheets, a mechanical arm, repulsor coils, an elite circuit.$(br2)Set an add-on within 4 blocks of your bench. Benches and add-ons are big: with no room they stay packed in a crate.",
+      "advancement": "mashup:path/act1"
+    }
+  ]
+}

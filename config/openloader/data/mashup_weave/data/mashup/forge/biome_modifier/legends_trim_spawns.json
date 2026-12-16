@@ -1,0 +1,15 @@
+{
+  "type": "forge:remove_spawns",
+  "biomes": {
+    "type": "forge:any"
+  },
+  "entity_types": [
+    "legendsmod:fractured_echo",
+    "legendsmod:killer_whale",
+    "legendsmod:megalodon",
+    "legendsmod:piranha",
+    "legendsmod:rift_wisp",
+    "legendsmod:shadow_eidolon",
+    "legendsmod:shark"
+  ]
+}

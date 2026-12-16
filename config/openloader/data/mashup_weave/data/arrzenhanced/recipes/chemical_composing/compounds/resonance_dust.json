@@ -1,0 +1,24 @@
+{
+  "type": "arrzenhanced:chemical_composing",
+  "catalyst": {
+    "item": "minecraft:echo_shard"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:echo_shard"
+    },
+    {
+      "item": "cataclysm:amethyst_crab_shell"
+    },
+    {
+      "item": "minecraft:amethyst_shard"
+    },
+    {
+      "item": "minecraft:sculk"
+    }
+  ],
+  "output": {
+    "item": "arrzenhanced:resonance_dust",
+    "count": 1
+  }
+}

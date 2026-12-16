@@ -1,0 +1,19 @@
+{
+  "name": "The World Below",
+  "icon": "alpha_below:ruby",
+  "category": "patchouli:worlds",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Deep underground, past the deepslate, lies $(l)Petrified Cobblestone$(). Break through it and you fall into the original world: blocky, quiet and strange. It has $(l)rubies$(), Voyager shrines with good loot, and houses that are almost normal.$(br2)Waystones can't take you out; you must climb.",
+      "title": "Below"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Rubies are wanted everywhere: the Void Eye, gold Restoration Stands, Mekanism's teleportation core, and Project Red's ruby tools (a Below ruby crafts into a Project Red ruby).",
+      "title": "Rubies"
+    }
+  ],
+  "advancement": "mashup:way/open1"
+}

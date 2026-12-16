@@ -1,0 +1,23 @@
+{
+  "type": "mekanism:combining",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ],
+  "mainInput": {
+    "ingredient": {
+      "item": "mashup:titan_alloy"
+    }
+  },
+  "extraInput": {
+    "ingredient": {
+      "item": "mekanism:alloy_reinforced"
+    }
+  },
+  "output": {
+    "item": "mekanism:alloy_atomic",
+    "count": 2
+  }
+}

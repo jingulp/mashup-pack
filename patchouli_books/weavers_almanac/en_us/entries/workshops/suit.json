@@ -1,0 +1,28 @@
+{
+  "name": "The MekaSuit",
+  "icon": "mekanism:mekasuit_helmet",
+  "category": "patchouli:workshops",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Mekanism's $(l)MekaSuit$() is a work suit, not an Iron Man suit: fit its modules for mining, building and exploring.$(li)Its heart is an $(item)Arc Reactor$(), which keeps the suit charged while you wear it.$(li)Repulsors and the Unibeam belong to the Malibu road.",
+      "title": "A Work Suit"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Lightning charges a MekaSuit instead of hurting it, so a friend with Mjolnir is a power station.$(li)An arc reactor wrapped in hull plating stands in for a Jaeger's nuclear vortex turbine.$(li)Doom has been studying Stark: Latveria's laboratory sometimes holds a Singularity or a palladium core.",
+      "title": "Crossovers"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A trinket from a chest can become a module: set it on a module base with the module's alloy round it, and no polonium.$(li)Night-vision goggles: vision$(li)Snorkel: breathing$(li)Bunny hoppers: jumping$(li)Universal attractor: magnet$(li)Snowshoes: frost walker$(li)Running shoes: speed",
+      "title": "Trinkets Into Modules"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Eternal steak: feeding"
+    }
+  ],
+  "advancement": "mashup:path/act3"
+}

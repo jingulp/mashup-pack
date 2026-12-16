@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "legendsmod"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "projectred_exploration"
+    }
+  ],
+  "ingredients": [
+    {
+      "item": "projectred_exploration:silver_ingot"
+    }
+  ],
+  "result": {
+    "item": "legendsmod:silver_ingot"
+  }
+}

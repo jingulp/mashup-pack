@@ -1,0 +1,29 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "minecraft:drowned",
+      "required": false
+    },
+    {
+      "id": "minecraft:guardian",
+      "required": false
+    },
+    {
+      "id": "cataclysm:lionfish",
+      "required": false
+    },
+    {
+      "id": "legendsmod:shark",
+      "required": false
+    },
+    {
+      "id": "legendsmod:piranha",
+      "required": false
+    },
+    {
+      "id": "antarchy:stratoshark",
+      "required": false
+    }
+  ]
+}

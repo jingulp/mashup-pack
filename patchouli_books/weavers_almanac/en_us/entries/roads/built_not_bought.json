@@ -1,0 +1,25 @@
+{
+  "name": "Built, Not Bought",
+  "icon": "create:mechanical_press",
+  "category": "patchouli:roads",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A bench shows what it can make, but the big things are built in the world. A row marked $(l)How?$() plays the build in Create's Ponder. A $(l)Lightning Bottle$() is the Mystic Arts' part of the work.",
+      "title": "Built, Not Bought"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "create:blaze_burner",
+      "text": "Uru: a basin over a $(l)superheated$() burner, under a press, makes a billet; a line of press, spout and deployer hammers it into two ingots. The $(l)palladium arc reactor$() and the $(l)Phantom Projector$() are assembled on lines too.",
+      "title": "Forged"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The $(l)Batwing$() needs a hangar beside the Batcomputer: a turning turntable on a black pad, a tank of fuel, a mechanical arm. The $(l)Mark I$() needs a cave workshop: blast furnace, anvil, a hand-cranked press, a barrel. The $(l)accelerator$() runs only while Create spins its emitter at 64 RPM.",
+      "title": "Hangars and Caves"
+    }
+  ],
+  "advancement": "mashup:path/act1"
+}

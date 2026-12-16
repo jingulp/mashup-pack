@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "tug": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "littlelogistics:tug"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "tug"
+    ]
+  ]
+}

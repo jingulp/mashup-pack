@@ -1,0 +1,37 @@
+{
+  "name": "The Weather Station",
+  "icon": "mashup:weather_station",
+  "category": "patchouli:loom",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:weather_station",
+      "text": "A Tempest Vane wired into a ComputerCraft network."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Put it next to a computer and it becomes a peripheral:",
+      "title": "Peripheral"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)getWind(): speed, direction, bearing$(li)getForecast(): rain and thunder timers$(li)isStormComing(): Kaiju and Skrill weather$(li)isThinNight(), getMoonPhase()$(li)getKaiju(): every Kaiju within 256 blocks, with distance and direction$(li)getWorldTier(): the world's act on the Path"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A Kaiju alarm:$(br2)local ws = peripheral.find(\"weather_station\")$(br)while true do$(br)  redstone.setOutput(\"back\", #ws.getKaiju() > 0)$(br)  sleep(5)$(br)end",
+      "title": "Kaiju Alarm"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Wire it to the sirens and the force-field projectors: the field is up before the Kaiju makes landfall."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A storm siren:$(br2)local ws = peripheral.find(\"weather_station\")$(br)while true do$(br)  redstone.setOutput(\"back\", ws.isStormComing())$(br)  sleep(10)$(br)end$(br2)Run the wire to a Rim Warning Siren or an MFFS projector.",
+      "title": "Example"
+    }
+  ],
+  "advancement": "mashup:way/open2"
+}

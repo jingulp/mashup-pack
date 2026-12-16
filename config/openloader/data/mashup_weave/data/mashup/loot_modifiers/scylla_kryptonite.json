@@ -1,0 +1,11 @@
+{
+  "type": "reliquary:inject_loot",
+  "conditions": [
+    {
+      "condition": "forge:loot_table_id",
+      "loot_table_id": "cataclysm:entities/scylla"
+    }
+  ],
+  "loot_table": "mashup:inject/scylla_kryptonite",
+  "loot_table_to_inject_into": "cataclysm:entities/scylla"
+}

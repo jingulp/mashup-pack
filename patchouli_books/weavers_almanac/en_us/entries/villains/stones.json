@@ -1,0 +1,28 @@
+{
+  "name": "The Six Stones",
+  "icon": "mashup:space_stone",
+  "category": "patchouli:villains",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Time Stone$(): The Kingpin keeps it in his vault.$(li)$(l)Mind Stone$(): The Green Goblin wears it on his glider.$(li)$(l)Reality Stone$(): Mysterio's illusions run on it.$(li)$(l)Space Stone$(): Ultron built his drone gates around it.$(li)$(l)Power Stone$(): It fell into the Breach: once the world reaches Act III, any Kaiju may carry it out.",
+      "title": "The Stones"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Soul Stone$(): Anubis, god of the Egyptian city, guards it among the dead."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "There is $(l)one of each Stone$() in the world, and it falls for whoever grabs it first. A Stone won't stay in a chest or a machine: leave it there for a minute and it finds its way back to the last person who carried it. On the ground it never despawns, and fire and the void can't take it.",
+      "title": "One of Each"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Bring all six together, carried by any of you standing side by side, and $(l)use the Space Stone$(). Everyone standing there goes through to Thanos. The tear stays open where you made it until Thanos falls: if you die in the Sanctuary, walk back into it.$(br2)The Stones can't be crafted, copied or bet at the casino.",
+      "title": "All Six"
+    }
+  ],
+  "advancement": "mashup:path/act1"
+}

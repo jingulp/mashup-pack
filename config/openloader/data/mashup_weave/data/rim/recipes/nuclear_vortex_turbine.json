@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CDC",
+    "RLR",
+    "CDC"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:copper_block"
+    },
+    "D": {
+      "item": "antarchy:uranium_ingot"
+    },
+    "R": {
+      "item": "mekanismgenerators:turbine_blade"
+    },
+    "L": {
+      "item": "minecraft:lava_bucket"
+    }
+  },
+  "result": {
+    "item": "rim:nuclear_vortex_turbine",
+    "count": 1
+  }
+}

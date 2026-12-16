@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "civilizations:egypt_coin",
+      "required": false
+    },
+    {
+      "id": "civilizations:rome_coin",
+      "required": false
+    },
+    {
+      "id": "civilizations:greece_coin",
+      "required": false
+    },
+    {
+      "id": "civilizations:china_coin",
+      "required": false
+    }
+  ]
+}

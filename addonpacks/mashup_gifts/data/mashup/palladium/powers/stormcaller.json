@@ -1,0 +1,33 @@
+{
+  "name": "Stormcaller",
+  "icon": "minecraft:lightning_rod",
+  "background": "minecraft:textures/block/oxidized_copper.png",
+  "abilities": {
+    "grounded": {
+      "type": "palladium:damage_immunity",
+      "damage_sources": [
+        "minecraft:is_lightning"
+      ],
+      "icon": "mashup:textures/gui/ability/stormcaller_grounded.png",
+      "title": "Stormcaller: Grounded"
+    },
+    "call_lightning": {
+      "type": "palladium:command",
+      "first_tick_commands": [
+        "execute at @s positioned ^ ^ ^10 run summon minecraft:lightning_bolt ~ ~ ~"
+      ],
+      "conditions": {
+        "enabling": [
+          {
+            "type": "palladium:action",
+            "cooldown": 400
+          }
+        ]
+      },
+      "icon": "mashup:textures/gui/ability/stormcaller_call_lightning.png",
+      "title": "Stormcaller: Call Lightning",
+      "commands": [],
+      "last_tick_commands": []
+    }
+  }
+}

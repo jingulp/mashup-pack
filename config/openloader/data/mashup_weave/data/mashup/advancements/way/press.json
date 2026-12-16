@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/make",
+  "display": {
+    "icon": {
+      "item": "create:mechanical_press"
+    },
+    "title": "Pressed",
+    "description": "Build a mechanical press.",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+name = "StreamsReflowing-1.20.1-forge-2.17.1"
+filename = "StreamsReflowing-1.20.1-forge-2.17.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/oLS8HdJ1/versions/YjXUMxAB/StreamsReflowing-1.20.1-forge-2.17.1.jar"
+hash-format = "sha512"
+hash = "65927192187afb35f9285a2a06c060e6c617992820631bf2f511bbcad7350126f0de57252b31e3cea3b28a4df218f0e50b7bf032534104dd878b76fb731b81aa"

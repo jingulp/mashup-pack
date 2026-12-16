@@ -1,0 +1,82 @@
+{
+  "name": "Nidavellir Star Forge",
+  "icon": "mashup:star_forge",
+  "category": "patchouli:workshops",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Craft first:$() The $(item)Star Forge$() block, Mekanism $(item)Steel Casing$() for the floor and pillars, a ring of $(item)Fusion Reactor Frames$() with four $(item)Lasers$(), and the $(item)Mjolnir$() or $(item)Stormbreaker$() mold.$(br2)$(l)Powered by:$() 50,000 FE every tick for a minute: a fission plant through a turbine, or a fusion reactor.",
+      "title": "How to Start"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Makes:$() Mjolnir from 6 Uru, Stormbreaker from 8 Uru and a Royal Log."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Craft first:$() A hollow cube of $(item)SPS Casing$() (reactor glass in the walls if you like to watch), $(item)SPS Ports$() in its walls and $(item)Supercharged Coils$() attached to the ports; then Mekanism's $(item)Antiprotonic Nucleosynthesizer$().",
+      "title": "How to Start"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Powered by:$() Polonium (from a fission reactor's waste, through a Solar Neutron Activator) and a great deal of electricity.$(br2)$(l)Makes:$() Antimatter. 2 mB of it and a netherite ingot in the Nucleosynthesizer make one $(item)Uru$() ingot."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Mjolnir and Stormbreaker were forged from $(l)Uru$() in the heart of a dying star. To forge them here, catch a star of your own: a ring of fusion-reactor frames and lasers around an anvil, fed a power plant's output.",
+      "title": "Forged in a Star"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Floor:$() a 7x7 square of Mekanism $(item)Steel Casing$(), with the $(item)Star Forge$() in the middle.$(br)$(l)Pillars:$() three more Steel Casings up from each corner.$(br)$(l)Ring:$() on top of the pillars, a 7x7 ring of $(item)Fusion Reactor Frames$(), with a $(item)Laser$() in the middle of each side.$(br)Keep the column over the anvil open.",
+      "title": "Building It"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Right-click the forge with an empty hand: every missing part is marked in the air."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Feed it $(l)50,000 FE every tick$() for a minute (a fission plant, or a fusion reactor) through any side. Short of that, the star gutters and the work waits.$(br2)Put in the Uru and a mold; for Stormbreaker, a $(item)Royal Log$() from Antarchy for the haft. Crouch with an empty hand to take everything back out. Pipes can feed it too.",
+      "title": "Running It"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "legends_superheroes:uru_ingot",
+      "text": "Uru: a netherite ingot remade with 2 mB of antimatter in Mekanism's $(l)Antiprotonic Nucleosynthesizer$(). Antimatter comes from the SPS, the SPS runs on polonium, and polonium comes from a fission reactor. That's the factory."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:heroes/star_forge"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:heroes/mjolnir_mould"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:heroes/stormbreaker_mould"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "legends_superheroes:mjolnir_mcu",
+      "text": "6 Uru and the Mjolnir mold.$(br2)Only the $(l)worthy$() can lift it: whoever forged it, whoever wears Thor's armor, and anyone who has beaten Thanos. Steve Rogers' suit, worn whole, lifts it too. The first time the worthy lift it, the storm dresses them as Thor. Left on the ground, it stands where it lies, and nobody else can move it."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Its own powers are Legends': hover over it, and hold Shift."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "legends_superheroes:stormbreaker",
+      "text": "8 Uru, the Stormbreaker mold and a Royal Log.$(br2)Eitri's axe, forged for the Infinity War: the worthy who first lift it are dressed for that war. It calls the $(l)Bifrost$(). Hover over it, and hold Shift, for its keys."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Lightning can't hurt you while you hold either one, or wear Thor's armor.$(li)A bolt that strikes someone in a $(l)MekaSuit$() charges the suit instead of burning them.$(li)A Stormbreaker thrown into the Snap breaks it.$(li)Neither can be bet or copied.",
+      "title": "Good to Know"
+    }
+  ],
+  "advancement": "mashup:path/act4"
+}

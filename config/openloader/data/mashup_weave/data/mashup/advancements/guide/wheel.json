@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:loom/root",
+  "display": {
+    "icon": {
+      "item": "create:water_wheel"
+    },
+    "title": "Make It Turn",
+    "description": "Build JP a water wheel. Shafts, cogs, belts and pumps run on it.",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "jp": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

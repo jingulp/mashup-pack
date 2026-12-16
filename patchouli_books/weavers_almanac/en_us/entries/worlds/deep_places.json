@@ -1,0 +1,166 @@
+{
+  "name": "Deep Places",
+  "icon": "mashup:thread_shard",
+  "category": "patchouli:worlds",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Below the deepslate line the stone hums. The Weave ran its threads deepest of all, and you can still hear them if you know how to listen.$(br2)Go down past minus thirty and keep going: the Long Way counts how deep you've been, and how many kinds of ore you've broken.",
+      "title": "Deep Places"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:dowsing_rod",
+      "text": "Hold a bit of a metal in your other hand (raw, ingot, nugget or dust) and use the rod. If that metal's ore lies within twenty blocks, a silver thread runs to it through the stone, and the chime rises the closer it is. It hears the Weave's metals: zinc, osmium, tin, titanium and the rest. Iron, gold and diamonds you find the old way."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:miners_lamp",
+      "text": "Wear it on your head, or carry it in your off hand. Under the ground you dig a little faster, and every ore within a few blocks of you glints in its light. It won't light a tunnel: bring torches."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:ember_lamp",
+      "text": "Take the lamp to a smithing table with a netherite ingot and an upgrade template. The Ember Lamp digs faster still, its glint reaches further, and it works in the Nether, where ancient debris smolders in its light."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Seam geodes$() sit deep, below about Y -12: a shell of tuff and basalt, calcite inside, with patches of ore in the walls and pale $(l)thread crystals$() growing into the hollow. Break a crystal for $(item)thread shards$() (Fortune helps; Silk Touch keeps the crystal).",
+      "title": "Seam Geodes"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Now and then, out in the open country, you'll come on an old $(l)surveyors' camp$(): a canvas tent, a cold fire, flags pegged out in a line. The crew are long gone, but their kit is still in the tent, and sometimes their survey of where they meant to dig.",
+      "title": "The Surveyors' Camp"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Somebody dug deeper than anyone, once, with Create's machines: the $(l)Old Works$(), far down in the deepslate. The miners didn't come back up; their rig, their cart and the foreman's log are still down there, and so is the face they were drilling.",
+      "title": "The Old Works"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Once your world has its industry, the Compass's silver thread can find it, and the town's Prospector sells a survey of it."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Smiths once worked the Nether's floor, down where ancient debris lies: the $(l)Cinder Forge$(). Their furnaces are cold now and the work was left half done. Their face still has debris in it, and their vault still has what they made. Look for it when your world turns to netherite; the Prospector has a chart.",
+      "title": "The Cinder Forge"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:old_works_map",
+      "text": "The Prospector's survey of the Old Works (from Act II). Open it in the Overworld and it becomes a map with the nearest one marked."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:cinder_forge_map",
+      "text": "The Prospector's chart of the Cinder Forge (from Act III). It only opens in the Nether, and marks the nearest forge."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:cinder_bricks",
+      "text": "The smiths built their forge from $(item)Cinder Bricks$(): one magma cream fires eight basalt in a Create mixer over a lit Blaze Burner. Stairs, slabs and a chiseled block with their anvil mark come from them (a stonecutter too); four round a blaze powder make $(item)Ember Cinder Bricks$(), their joints still glowing.",
+      "advancement": "mashup:way/open2"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:cinder_brick_stairs",
+      "advancement": "mashup:way/open2"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:cinder_brick_slab",
+      "advancement": "mashup:way/open2"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:chiseled_cinder_bricks",
+      "advancement": "mashup:way/open2"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:ember_cinder_bricks",
+      "advancement": "mashup:way/open2"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Someone dug down into the deep dark to listen to the sculk, and sealed themselves in: the $(l)Listening Post$(). Walk softly in the hall. The sculk broke through at the far end, and what grew there is still there for anyone with the pick to take it.",
+      "title": "The Listening Post",
+      "advancement": "mashup:way/open3"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:listening_post_map",
+      "text": "The Prospector's survey of the Listening Post (from Act IV). Open it in the Overworld and it marks the nearest post, deep in the dark.",
+      "advancement": "mashup:way/open3"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:hush_bricks",
+      "text": "Whoever kept the post floored their study in $(item)Hush Bricks$(): deepslate bricks laid in wool round an echo shard. Sculk doesn't hear a step on them, or a sound through them, just like wool, but they're stone. Stairs and slabs too.",
+      "advancement": "mashup:way/open3"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:hush_brick_stairs",
+      "advancement": "mashup:way/open3"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:hush_brick_slab",
+      "advancement": "mashup:way/open3"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "High over the End's outer islands floats a piece of a ring of dark metal: $(l)Nidavellir$(), where the dwarves forged at a star's heart until Thanos came. Its forge is cold. Look in the floor for what they made last, and in the chest beside it for what's left.",
+      "title": "The Broken Ring",
+      "advancement": "mashup:way/open4"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:broken_ring_map",
+      "text": "The Prospector's survey of the Broken Ring (from Act V). Open it in the End and it marks the nearest piece, high over the islands.",
+      "advancement": "mashup:way/open4"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:loomstone",
+      "text": "Thread shards and polished deepslate make $(l)Loomstone$(): Weaver's stone that lights a room without a torch. Four make bricks; the bricks make stairs, slabs and walls, at a stonecutter too."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:loomstone_bricks"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:loomstone_brick_stairs"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:loomstone_brick_slab"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:loomstone_brick_wall"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Loomstone dresses up too: four bricks make $(l)tiles$(), two brick slabs make $(l)chiseled Loomstone$() (the threads tied in a knot), two Loomstone make a $(l)pillar$() that lies the way you set it. A stonecutter makes any of them from plain Loomstone.",
+      "title": "Tiles, Knots, Pillars"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:loomstone_tiles"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:chiseled_loomstone"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:loomstone_pillar"
+    }
+  ]
+}

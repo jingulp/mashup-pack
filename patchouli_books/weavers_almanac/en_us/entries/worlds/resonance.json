@@ -1,0 +1,19 @@
+{
+  "name": "The Ancient Cities",
+  "icon": "mashup:resonant_pickaxe",
+  "category": "patchouli:worlds",
+  "sortnum": 9,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Deep under the mountains, in the dark, are cities older than anything: sculk over everything, and something listening. Tread softly. Their chests hold $(item)echo shards$(), found nowhere else.",
+      "title": "The Ancient Cities"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:resonant_pickaxe",
+      "text": "Tune a netherite pickaxe at the smithing table with an echo shard and a sculk catalyst and it rings through the stone: each stroke breaks a three-by-three face. Crouch to break one block. It leaves chests and machines alone, and won't punch through anything much harder than what you struck."
+    }
+  ],
+  "advancement": "mashup:way/open3"
+}

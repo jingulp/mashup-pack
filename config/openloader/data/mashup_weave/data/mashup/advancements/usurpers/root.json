@@ -1,0 +1,19 @@
+{
+  "display": {
+    "icon": {
+      "item": "cataclysm:flame_eye"
+    },
+    "title": "The Usurpers",
+    "description": "Corrupted wardens hold kidnapped dragons and stolen Weaver Gifts. Read the Almanac.",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false,
+    "background": "minecraft:textures/block/blackstone.png"
+  },
+  "criteria": {
+    "start": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

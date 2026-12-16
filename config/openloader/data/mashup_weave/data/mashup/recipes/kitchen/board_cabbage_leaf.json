@@ -1,0 +1,18 @@
+{
+  "type": "refurbished_furniture:cutting_board_slicing",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "farmersdelight"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "refurbished_furniture"
+    }
+  ],
+  "count": 2,
+  "ingredient": {
+    "item": "farmersdelight:cabbage"
+  },
+  "result": "farmersdelight:cabbage_leaf"
+}

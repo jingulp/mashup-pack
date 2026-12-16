@@ -1,0 +1,119 @@
+{
+  "name": "Becoming a Hero",
+  "icon": "legendsmod:nexus",
+  "category": "patchouli:workshops",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Craft first:$() $(item)Etherean$() from Etherean ore underground, then $(item)The Nexus$(). Your first Nexus brings a one-use Basic core; after that, crouch and use it to open its maintenance menu and fit a $(item)Nexus Core$() (Basic, Advanced, Ultimate).",
+      "title": "How to Start"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Powered by:$() Its core: every suit it makes uses one of the core's charges. Stronger suits need a better core.$(br2)$(l)Makes:$() Legends heroes: give it what the suit asks for (a hero's Etherean among it) and it makes the whole suit at once and puts it on you. Empty your armor slots first."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Craft first:$() The $(item)Stark Computer$(): Stark Circuits, titanium plates and a $(item)JARVIS Module$(). The module is found in $(l)Stark Outpost$() chests, with the $(item)Stark Access Key$(); look the rest up with R.$(br2)$(l)Powered by:$() The computer needs no fuel. The suits it builds do: an $(item)Arc Reactor$() worn in the Curios slot (Tier 1 for the Marks I to V).",
+      "title": "How to Start"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Makes:$() Every Iron Man Mark, one at a time, from the Mark I in the cave to the Mark V suitcase."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Most heroes come from $(l)Legends$(): you wear them. A suit is four pieces (head, suit, leggings, boots) and wakes up only when all four from the same suit are on. Each has its own abilities and a $(l)Character Mastery$() screen that levels it up.",
+      "title": "Wearing a Hero"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Build the $(l)Nexus$(), Legends' bench for heroes. Feed it the hero's $(item)Etherean$() (Etherean ore is underground) and a Nexus core; alternate looks (alts) are unlocked there too. The $(item)Book of Legends$() explains it in Legends' own words; JP keeps one for you.",
+      "title": "The Nexus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Iron Man comes from $(l)Sym's Armored Industries$(). Every Mark is built at the $(l)Stark Computer$(); $(l)Stark Outposts$() hold its JARVIS Module and a $(item)Stark Access Key$(). A suit won't move without power: wear an $(item)Arc Reactor$() in the Curios body slot (Tier 1 for Marks I-V, Tier 2 from the Mark VI).",
+      "title": "Iron Man"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Small arc-reactor sites out in the world hold $(item)Arc Reactor Cores$() and Howard Stark's Blueprints."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Two suitcases stand on the floor. $(l)Sym's Mark 5$() (from the Stark Computer): crouch and use it on the ground; use the standing case and it straps itself on (the Curios necklace slot); with a Tier 1 reactor on, hold its suit-up key.$(br2)Our $(l)Mark V Suitcase$() suits you up by itself: see $(l)The Mark V Case$().",
+      "title": "The Suitcases"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "From the $(l)Mark VI$() on, a suit wants a $(item)Tier 2 Arc Reactor$(), and Tier 2 needs $(item)Synthetic Vibranium$(). Howard Stark's Blueprints and a steel alloy make it, and so does Stark's accelerator: one $(l)Synthesized Element$() makes two.",
+      "title": "The New Element"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Hover over any hero item. The $(l)gold$() line says which slot it goes in, the $(l)yellow$() line which keys fire it. Hold $(l)Shift$() for the steps, and for any key that is missing or clashes.$(br2)Rebind under Options > Controls > Key Binds: type Legends or Palladium in the search.",
+      "title": "Which Slot, Which Key"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Sym's Armored Industries:$() Iron Man.$(li)$(l)Legends:$() Spider-Man, Captain America, Hulk, Black Widow and the street heroes, the heroes of other Earths, and Thor's armor.$(li)$(l)Herbs of Wakanda:$() Black Panther.$(li)$(l)Arrzee's Multiverse:$() Doctor Strange.",
+      "title": "Who Comes From Where"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)FSang18's Heroes:$() War Machine, Falcon, the Winter Soldier, Spider-Woman, Spider-Gwen.$(li)$(l)Ours:$() Ant-Man, the Star Forge, the Mark V case and the nanotech suit."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Act III:$() Iron Man Marks I-V and the suitcases (a palladium arc reactor poisons whoever carries it); Spider-Man (the Goblin's Oz Formula makes spider DNA); Captain America (Wakanda's vibranium); the street heroes.",
+      "title": "When"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Act IV:$() the Mark VI and later Marks, and the new element; Hulk (polonium enriched into gamma dust); Wolverine; the symbiote; Doctor Strange's sling ring (Mysterio's smoke bombs round an eye of ender).$(li)$(l)Act V:$() Thor, from the Star Forge; Extremis; the nanotech suit.$(li)$(l)Act VI:$() Doom's armor, if you dare."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)War Machine$(): Rhodey's suit is a Stark suit with a cannon on its shoulder. Its tailoring takes an $(item)Arc Reactor Core$() and two Create $(item)Precision Mechanisms$().$(li)$(l)Falcon$(): the wings fly on two Create $(item)Propellers$().$(li)$(l)The Winter Soldier$(): the vibranium arm is Shuri's work: smith it with a Wakandan $(item)Vibranium Plate$().",
+      "title": "FSang's Heroes",
+      "advancement": "mashup:path/act3"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Vibranium plates$(): the grid takes two ingots a plate; a Create $(item)Mechanical Press$() stamps one from a single ingot.",
+      "advancement": "mashup:path/act3"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Arrzee's $(l)Chemical Composer$() mixes the world's reagents:$(li)electrum for a conductive serum$(li)a blaze's molten core for heat$(li)spider fangs for a neural mutagen$(li)a Bedlam's nightmare scale to phase$(li)a slime pearl to steady a mix",
+      "title": "The Composer's Shelf",
+      "advancement": "mashup:path/act4"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)an amethyst crab's shell for resonance",
+      "advancement": "mashup:path/act4"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "legends_superheroes:gamma_dust",
+      "text": "A $(l)Mekanism Enrichment Chamber$() turns a polonium pellet into two gamma dust. Polonium comes from nuclear waste in a Solar Neutron Activator; a Chemical Crystallizer makes it into pellets.",
+      "title": "Gamma Dust"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:heroes/spider_dna_from_oz_formula"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:heroes/legends_vibranium_from_wakanda"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:heroes/sym_synthetic_vibranium"
+    }
+  ],
+  "advancement": "mashup:path/act2"
+}

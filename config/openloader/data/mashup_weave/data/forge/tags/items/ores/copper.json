@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "antarchy:myrmite_copper_ore",
+      "required": false
+    },
+    {
+      "id": "antarchy:broodstone_copper_ore",
+      "required": false
+    },
+    {
+      "id": "antarchy:rockite_copper_ore",
+      "required": false
+    }
+  ]
+}

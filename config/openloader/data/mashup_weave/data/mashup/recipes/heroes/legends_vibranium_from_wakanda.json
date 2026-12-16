@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "legends_superheroes"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "palladium"
+    }
+  ],
+  "ingredients": [
+    {
+      "item": "palladium:vibranium_ingot"
+    }
+  ],
+  "result": {
+    "item": "legends_superheroes:vibranium"
+  }
+}

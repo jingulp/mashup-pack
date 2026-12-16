@@ -1,0 +1,19 @@
+{
+  "criteria": {
+    "starkoutpost": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "sym_industries:starkoutpost"
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "starkoutpost"
+    ]
+  ]
+}

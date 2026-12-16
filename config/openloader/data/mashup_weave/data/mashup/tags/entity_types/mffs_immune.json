@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#mashup:bosses",
+      "required": false
+    },
+    {
+      "id": "#mashup:kaiju",
+      "required": false
+    },
+    {
+      "id": "#mashup:story_bosses",
+      "required": false
+    }
+  ]
+}

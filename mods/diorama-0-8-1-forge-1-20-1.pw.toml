@@ -1,0 +1,8 @@
+name = "diorama-0.8.1+forge-1.20.1"
+filename = "diorama-0.8.1+forge-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/kwpTgbCk/versions/YH089nk9/diorama-0.8.1%2Bforge-1.20.1.jar"
+hash-format = "sha512"
+hash = "c756918a0aa88e63e71ed321387105f282731a5ea737158ae4a23b26e92bb3330b56c6ce372acc96de18807144e7c87911d6dfb63f33010109fc51c103e39db1"

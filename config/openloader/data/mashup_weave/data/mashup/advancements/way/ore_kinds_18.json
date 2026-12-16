@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/mine_act3",
+  "display": {
+    "icon": {
+      "item": "minecraft:deepslate_diamond_ore"
+    },
+    "title": "Every Metal",
+    "description": "Mine eighteen kinds of ore.",
+    "frame": "goal",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

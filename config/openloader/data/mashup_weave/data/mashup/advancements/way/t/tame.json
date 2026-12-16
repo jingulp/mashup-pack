@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "tame": {
+      "trigger": "minecraft:tame_animal",
+      "conditions": {
+        "entity": {
+          "type": "#mashup:dragons"
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "tame"
+    ]
+  ]
+}

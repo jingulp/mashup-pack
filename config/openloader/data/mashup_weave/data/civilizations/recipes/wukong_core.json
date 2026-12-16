@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "minecraft:lava_bucket"
+    },
+    "C": {
+      "item": "civilizations:china_core"
+    },
+    "R": {
+      "item": "civilizations:wukong_rune"
+    },
+    "B": {
+      "item": "create:blaze_burner"
+    }
+  },
+  "pattern": [
+    "#RB",
+    "RCR",
+    "BR#"
+  ],
+  "result": {
+    "item": "civilizations:wukong_core"
+  }
+}

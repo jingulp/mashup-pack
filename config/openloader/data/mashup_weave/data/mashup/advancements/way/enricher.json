@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/mine_act2",
+  "display": {
+    "icon": {
+      "item": "mekanism:enrichment_chamber"
+    },
+    "title": "Twice the Ore",
+    "description": "Build an enrichment chamber.",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

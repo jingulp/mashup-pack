@@ -1,0 +1,30 @@
+{
+  "name": "The Ender Guardian",
+  "icon": "cataclysm:void_eye",
+  "category": "patchouli:usurpers",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "cataclysm:void_eye",
+      "text": "Warden of the Void Cage at the end of the world. Inside the cage: the last Night Fury anyone has seen in years.",
+      "title": "The Ender Guardian"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Where:$() Ruined Citadel in the End. Void Eye (needs a ruby from the World Below).$(br2)$(l)Captive:$() Night Fury$(br)$(l)Gift:$() Voidstep (see Weaver Gifts)",
+      "title": "Lair"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "It punches in every way there is (gravity punch, uppercut, rocket punch), teleports to strike, breaks the blocks around it, and calls up void runes. Keep moving and never fight with your back to a wall. Act III gear (netherite or steel, Protection III).",
+      "title": "The Fight"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "cataclysm:void_eye",
+      "text": "The eye that finds this lair."
+    }
+  ],
+  "advancement": "mashup:path/act2"
+}

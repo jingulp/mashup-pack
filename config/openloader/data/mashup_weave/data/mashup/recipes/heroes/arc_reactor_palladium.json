@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "conditions": [
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:mod_loaded",
+        "modid": "create"
+      }
+    }
+  ],
+  "pattern": [
+    "GCG",
+    "CPC",
+    "GCG"
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:glass_pane"
+    },
+    "C": {
+      "item": "projectred_core:copper_coil"
+    },
+    "P": {
+      "tag": "mashup:palladium_cores"
+    }
+  },
+  "result": {
+    "item": "legends_superheroes:palladium_arc_reactor"
+  }
+}

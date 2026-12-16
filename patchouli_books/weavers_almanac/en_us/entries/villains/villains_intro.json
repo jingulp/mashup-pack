@@ -1,0 +1,28 @@
+{
+  "name": "Who They Are",
+  "icon": "mashup:infinity_gauntlet",
+  "category": "patchouli:villains",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "When the Weave tore, six $(l)Stones$() fell through the Breach from another world, and six villains came after them. They are not the Usurpers: they don't keep dragons and they don't want the Weavers' gifts. They want the Stones, and the power that comes with all six.",
+      "title": "The Rogues' Gallery"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Each villain is found in its $(l)own way$(), and only after you've beaten the one before.$(li)Each is harder than the last: the $(l)Kingpin$() is an Act I fight, $(l)Doctor Doom$() is the last fight in the game.$(li)A lair appears in the world only once it has been revealed to you. You won't stumble on one.",
+      "title": "How It Works"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Built for $(l)four or five players$(). Every villain grows tougher for each player who joins the fight and for how well you're geared, attacks more often, and calls more help. It reads the fight, too: it turns on whoever hurts it most, leaps at archers who hang back, and throws off anyone crowding it. Other mods' bosses gain health for every player as well.",
+      "title": "Bring Friends"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Advancements go to everyone within 64 blocks when a villain falls.$(li)A villain you leave alone heals up after 30 seconds.$(li)Players who missed a fight can come back: the villain returns for anyone who hasn't beaten it.$(li)The $(l)Rogues' Gallery$() advancement tab tracks every step.",
+      "title": "Good to Know"
+    }
+  ]
+}

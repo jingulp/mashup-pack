@@ -1,0 +1,38 @@
+{
+  "type": "create:crushing",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "projectred_exploration"
+    }
+  ],
+  "ingredients": [
+    {
+      "item": "projectred_exploration:sapphire_ore"
+    }
+  ],
+  "processingTime": 250,
+  "results": [
+    {
+      "item": "projectred_core:sapphire",
+      "count": 1
+    },
+    {
+      "item": "projectred_core:sapphire",
+      "count": 1,
+      "chance": 0.75
+    },
+    {
+      "item": "create:experience_nugget",
+      "chance": 0.75
+    },
+    {
+      "item": "minecraft:cobblestone",
+      "chance": 0.125
+    }
+  ]
+}

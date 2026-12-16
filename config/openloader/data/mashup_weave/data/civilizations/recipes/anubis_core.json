@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "minecraft:skeleton_skull"
+    },
+    "C": {
+      "item": "civilizations:egypt_core"
+    },
+    "R": {
+      "item": "civilizations:anubis_rune"
+    },
+    "K": {
+      "item": "cataclysm:koboleton_bone"
+    }
+  },
+  "pattern": [
+    "#RK",
+    "RCR",
+    "KR#"
+  ],
+  "result": {
+    "item": "civilizations:anubis_core"
+  }
+}

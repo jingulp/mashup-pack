@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "legendsmod"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "alpha_below"
+    }
+  ],
+  "ingredients": [
+    {
+      "item": "alpha_below:ruby"
+    }
+  ],
+  "result": {
+    "item": "legendsmod:ruby"
+  }
+}

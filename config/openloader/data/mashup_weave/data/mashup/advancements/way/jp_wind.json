@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/build_act4",
+  "display": {
+    "icon": {
+      "item": "mekanismgenerators:wind_generator"
+    },
+    "title": "Lights in Any Storm",
+    "description": "Raise a wind generator over JP's town.",
+    "frame": "goal",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

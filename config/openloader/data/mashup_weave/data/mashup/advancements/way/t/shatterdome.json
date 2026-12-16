@@ -1,0 +1,19 @@
+{
+  "criteria": {
+    "shatterdome": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "rim:shatterdome"
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "shatterdome"
+    ]
+  ]
+}

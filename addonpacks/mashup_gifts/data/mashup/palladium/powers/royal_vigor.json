@@ -1,0 +1,23 @@
+{
+  "name": "Royal Vigor",
+  "icon": "antarchy:king_scale",
+  "background": "minecraft:textures/block/purpur_block.png",
+  "abilities": {
+    "vigor": {
+      "type": "palladium:attribute_modifier",
+      "attribute": "minecraft:generic.max_health",
+      "amount": 4,
+      "operation": 0,
+      "icon": "mashup:textures/gui/ability/royal_vigor_vigor.png",
+      "title": "Royal Vigor: Vigor"
+    },
+    "resolve": {
+      "type": "palladium:attribute_modifier",
+      "attribute": "minecraft:generic.knockback_resistance",
+      "amount": 0.2,
+      "operation": 0,
+      "icon": "mashup:textures/gui/ability/royal_vigor_resolve.png",
+      "title": "Royal Vigor: Resolve"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "reliquary:inject_loot",
+  "conditions": [
+    {
+      "condition": "forge:loot_table_id",
+      "loot_table_id": "cataclysm:entities/coralssus"
+    }
+  ],
+  "loot_table": "mashup:inject/reliquary_spike",
+  "loot_table_to_inject_into": "cataclysm:entities/coralssus"
+}

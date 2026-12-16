@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanism"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "enderstorage"
+    }
+  ],
+  "pattern": [
+    "ICI",
+    "ETK",
+    "ICI"
+  ],
+  "key": {
+    "I": {
+      "tag": "forge:ingots/refined_obsidian"
+    },
+    "C": {
+      "tag": "forge:circuits/ultimate"
+    },
+    "T": {
+      "item": "mekanism:teleportation_core"
+    },
+    "E": {
+      "item": "enderstorage:ender_chest"
+    },
+    "K": {
+      "item": "enderstorage:ender_tank"
+    }
+  },
+  "result": {
+    "item": "mekanism:quantum_entangloporter"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Latverian Sorcery",
+  "icon": "mashup:doom_mask",
+  "category": "patchouli:gifts",
+  "sortnum": 13,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:doom_mask",
+      "text": "Doom's own sorcery: a mystic bolt (ability key, 2 s) and a ward of green light (8 absorption hearts for 20 s, every 45 s).$(br2)$(l)Reclaimed from:$() Doctor Doom, Monarch of Latveria",
+      "title": "Latverian Sorcery"
+    }
+  ],
+  "advancement": "mashup:path/act5"
+}

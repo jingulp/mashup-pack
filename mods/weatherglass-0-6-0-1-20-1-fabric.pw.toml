@@ -1,0 +1,8 @@
+name = "weatherglass-0.6.0-1.20.1-fabric"
+filename = "weatherglass-0.6.0-1.20.1-fabric.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/jingulp/mashup-pack/main/jars/weatherglass-0-6-0-1-20-1-fabric.jar"
+hash-format = "sha256"
+hash = "4ffccc63b98d7e5dd532916ea9cc41ec8d6ded1cf9abc39d12426853ec93be32"

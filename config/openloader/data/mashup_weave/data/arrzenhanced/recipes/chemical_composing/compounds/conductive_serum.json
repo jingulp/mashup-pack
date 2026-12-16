@@ -1,0 +1,27 @@
+{
+  "type": "arrzenhanced:chemical_composing",
+  "catalyst": {
+    "item": "minecraft:redstone"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:redstone"
+    },
+    {
+      "item": "minecraft:redstone"
+    },
+    {
+      "item": "minecraft:redstone"
+    },
+    {
+      "item": "createaddition:electrum_ingot"
+    },
+    {
+      "item": "minecraft:honey_bottle"
+    }
+  ],
+  "output": {
+    "item": "arrzenhanced:conductive_serum",
+    "count": 1
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "civilizations:china",
+      "required": false
+    },
+    {
+      "id": "civilizations:egypt",
+      "required": false
+    },
+    {
+      "id": "civilizations:greece",
+      "required": false
+    },
+    {
+      "id": "civilizations:nordic",
+      "required": false
+    },
+    {
+      "id": "civilizations:rome",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "name": "The Path",
+  "icon": "minecraft:compass",
+  "category": "patchouli:weave",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Like the old tales: each act of the world opens when its strongest foe falls, and the whole world moves on together. Nothing from more than one act ahead comes looking for you; you can still go looking for it.",
+      "title": "The Path"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Your $(l)Weaver's Compass$() always points at the next act. Use it and a thread of light runs along the ground toward it."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Kaiju attacks grow with the world, one act ahead of you.$(li)Monsters from far ahead don't wander in or raid you.$(li)The Rogues' Gallery runs alongside: one villain per act, each found through the last.$(li)Check your progress in the $(l)The Path$() advancement tab.",
+      "title": "How It Works"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Each time the world reaches a new act, a knot of the Weave (a Lucky Block) falls beside every player.$(li)Reaching $(l)Act IV$() tears the Weave wider: you'll see it in the sky. Kaiju come at full strength from then on."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)JP$() walks in along the road on your second morning, with a Weaver's Compass for each of you. He lives wherever you tell him: crouch and talk to him and he follows you; do it again and he stays.$(li)Talk to him for advice on the act ahead.",
+      "title": "JP"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Show him anything you're holding: he'll tell you what it makes and what it's made from. Show him a Create $(item)Clipboard$() and he writes his list of requests on it.$(li)Lost your compass or this book? He keeps spares.$(li)If he falls, he's back the next morning."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:iron_sword",
+      "text": "Beat the leader of a Civilizations city (the Weaver's Compass knows the way). Their coins and keys buy Lucky Blocks, trades and casino stakes.",
+      "title": "Act I: Iron"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Iron armor and an iron sword; shields$(li)A furnace line, then Create: a water wheel, belts, pumps and pipes$(li)Follow the roads to a Civilizations city; trade, gamble, open Lucky Blocks$(li)A Ward Rug against the Bedlam; a Tempest Vane to read storms",
+      "title": "Be Ready: Iron"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:diamond_sword",
+      "text": "Bring down a Usurper or the Basilisk. Usurpers keep the captive dragons, and their spoils open the next Cataclysm eyes.",
+      "title": "Act II: Diamond",
+      "advancement": "mashup:path/act1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Diamond or titanium gear with Protection$(li)Your first dragon tamed (a Gronckle or a Nadder)$(li)Oil: a scanner, a pumpjack and an engine; your first Mekanism machine (ore doubling)$(li)Jaeger parts and a Shatterdome visit: the Usurpers' fall calls the Kaiju in earnest",
+      "title": "Be Ready: Diamond",
+      "advancement": "mashup:path/act1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Rubies from the World Below; Copper and Iron Restoration Stands",
+      "advancement": "mashup:path/act1"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:netherite_sword",
+      "text": "Ignis, the Harbinger or the Ender Guardian. Their ingots are the alloys of Ultimate armor and the MekaSuit.",
+      "title": "Act III: Netherite",
+      "advancement": "mashup:path/act2"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Netherite or steel gear, Protection III$(li)AE2 storage and the Quarry$(li)Your first Iron Man Mark (Sym's Stark Computer, an Access Key and a Tier 1 arc reactor)$(li)A Nether base (Ignis, the Soul Blacksmith) and the End (the Dragon, then the Citadel)$(li)Gold and Diamond Restoration Stands",
+      "title": "Be Ready: Netherite",
+      "advancement": "mashup:path/act2"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "cataclysm:ignitium_ingot",
+      "text": "The Leviathan or Maledictus. Past this, Kaiju come at full strength and the Black Order hunts anyone carrying Stones.",
+      "title": "Act IV: Ancient",
+      "advancement": "mashup:path/act3"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Cataclysm or Antarchy weapons, Protection IV$(li)A fission reactor (polonium) and MFFS force fields at home$(li)Gamma: polonium in an Enrichment Chamber makes gamma crystals, the way to the Hulk$(li)A Paragon serum or a Weaver Gift; a Skrill or Night Fury",
+      "title": "Be Ready: Ancient",
+      "advancement": "mashup:path/act3"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Netherite Restoration Stands",
+      "advancement": "mashup:path/act3"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "legends_superheroes:mjolnir_mcu",
+      "text": "Scylla at the Acropolis, or Thanos himself. The Star Forge and the arc reactor are worth building now.",
+      "title": "Act V: Titan",
+      "advancement": "mashup:path/act4"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Ultimate armor or the MekaSuit$(li)Antimatter (the SPS) and Uru: the Star Forge$(li)Stark's accelerator and the arc reactor$(li)All six Stones, carried together",
+      "title": "Be Ready: Titan",
+      "advancement": "mashup:path/act4"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:doom_mask",
+      "text": "Doctor Doom, or the Breach itself. Beat them and the Weave holds.",
+      "title": "Act VI: Doom",
+      "advancement": "mashup:path/act5"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Everything, capped: 22 damage, full MekaSuit or Ultimate$(li)Mjolnir or Stormbreaker$(li)A dragon to fly to Latveria$(li)The breach charge, to seal the Breach",
+      "title": "Be Ready: Doom",
+      "advancement": "mashup:path/act5"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "criteria": {
+    "worn": {
+      "trigger": "minecraft:item_durability_changed",
+      "conditions": {
+        "item": {
+          "items": [
+            "mashup:resonant_pickaxe"
+          ]
+        },
+        "durability": {
+          "max": 1015
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "worn"
+    ]
+  ]
+}

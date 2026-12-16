@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CMC",
+    "RSR",
+    "CKC"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:iron_block"
+    },
+    "M": {
+      "type": "forge:partial_nbt",
+      "item": "minecraft:enchanted_book",
+      "nbt": "{StoredEnchantments:[{id:\"minecraft:mending\"}]}"
+    },
+    "R": {
+      "item": "antarchy:titanium_ingot"
+    },
+    "S": {
+      "item": "advancedstands:weapon_stand_copper"
+    },
+    "K": {
+      "item": "rim:jaeger_repair_kit"
+    }
+  },
+  "result": {
+    "item": "advancedstands:weapon_stand_iron",
+    "count": 1
+  }
+}

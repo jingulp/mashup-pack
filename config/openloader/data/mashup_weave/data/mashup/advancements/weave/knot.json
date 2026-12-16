@@ -1,0 +1,28 @@
+{
+  "parent": "mashup:weave/coin",
+  "display": {
+    "icon": {
+      "item": "lucky:lucky_block"
+    },
+    "title": "A Knot in the Weave",
+    "description": "Find or craft a Lucky Block (gold, coins and a dropper).",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "k": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "lucky:lucky_block"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

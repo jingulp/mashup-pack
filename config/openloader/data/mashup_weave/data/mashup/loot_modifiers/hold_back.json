@@ -1,0 +1,16 @@
+{
+  "type": "mashup:hold_back",
+  "conditions": [],
+  "items": [
+    "artifacts:everlasting_beef",
+    "artifacts:eternal_steak",
+    "artifacts:crystal_heart",
+    "artifacts:power_glove"
+  ],
+  "quiet_namespaces": [
+    "artifacts",
+    "farmersdelight",
+    "littlelogistics",
+    "antarchy:cheep"
+  ]
+}

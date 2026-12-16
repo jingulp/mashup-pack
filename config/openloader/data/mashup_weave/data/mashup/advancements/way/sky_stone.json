@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/build_act3",
+  "display": {
+    "icon": {
+      "item": "ae2:sky_stone_brick"
+    },
+    "title": "Stone From the Sky",
+    "description": "Build with sky stone bricks, cut from a meteorite.",
+    "frame": "goal",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

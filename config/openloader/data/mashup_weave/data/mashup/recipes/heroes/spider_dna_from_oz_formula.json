@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "legends_superheroes"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "legendsmod"
+    }
+  ],
+  "ingredients": [
+    {
+      "item": "mashup:oz_formula"
+    },
+    {
+      "item": "minecraft:spider_eye"
+    },
+    {
+      "item": "legendsmod:vial"
+    }
+  ],
+  "result": {
+    "item": "legends_superheroes:vial_spider_dna"
+  }
+}

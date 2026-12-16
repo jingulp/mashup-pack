@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/make_act4",
+  "display": {
+    "icon": {
+      "item": "mekanism:sps_casing"
+    },
+    "title": "Supercritical",
+    "description": "Run a Supercritical Phase Shifter.",
+    "frame": "goal",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

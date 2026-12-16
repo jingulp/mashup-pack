@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/make",
+  "display": {
+    "icon": {
+      "item": "create:encased_fan"
+    },
+    "title": "Cooked by Wind",
+    "description": "Process items with an encased fan.",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

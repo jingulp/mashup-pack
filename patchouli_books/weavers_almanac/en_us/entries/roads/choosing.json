@@ -1,0 +1,37 @@
+{
+  "name": "Choosing a Road",
+  "icon": "minecraft:iron_chestplate",
+  "category": "patchouli:roads",
+  "sortnum": -1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The first time you wear a full set of iron, the six roads open in front of you: Gotham, Metropolis, Central City, Queens, Malibu and Asgard. Nothing can touch you while you read them. Pick one, or ask again later.$(br2)One road each: once a friend walks one, it's theirs.",
+      "title": "Six Roads"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Your road's $(l)bench$() comes to you when you choose. Set it down and use it. It lists your road's steps: $(li)step 0 now, step I with Act I, and each step after that with its act.$(li)Each step has a $(l)keystone$() (made in order; it opens the next step) and $(l)options$() beside it.$(li)Powers are made once; gear as often as you like.",
+      "title": "The Bench"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The bench takes parts from your pockets first, then from any chest, barrel, vault or AE2 ME Interface within three blocks of it.$(br2)With a $(l)Pretty Pipes$() Item Terminal beside it, $(l)Make$() on something you're short for orders the missing parts through your pipes: they come to the terminal, and the next $(l)Make$() takes them.",
+      "title": "Stores and Pipes"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Your powers go on your $(l)ability bar$() (beside your hotbar): five slots on V, Z, C, Y and comma. The $(l)Abilities$() button in your inventory holds everything you have: drag what you use most onto the bar, click anything else to use it. New powers take a free slot by themselves.",
+      "title": "Keys and Flight"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Every road that flies gets flight at $(l)step III$(), and for them that's the whole step: Gotham's Batwing, Metropolis, Malibu in a suit, Asgard with axe or hammer in hand. Central City and Queens never fly; they run, swing and climb instead."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A road's suits are its own: Legends' Batman suits fit only Gotham, Superman's only Metropolis, Sym's Marks only Malibu, and only Asgard can lift Mjolnir. Gadgets work only on their road, and so do other mods' copies of them (Legends' batarangs, FSang's Stark glasses).",
+      "title": "Whose Is Whose"
+    }
+  ]
+}

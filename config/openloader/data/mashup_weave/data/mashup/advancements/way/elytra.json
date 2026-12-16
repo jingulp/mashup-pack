@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/explore_act3",
+  "display": {
+    "icon": {
+      "item": "minecraft:elytra"
+    },
+    "title": "Sky's the Limit",
+    "description": "Find elytra.",
+    "frame": "goal",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

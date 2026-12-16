@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CMC",
+    "RSR",
+    "CKC"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:netherite_block"
+    },
+    "M": {
+      "type": "forge:partial_nbt",
+      "item": "minecraft:enchanted_book",
+      "nbt": "{StoredEnchantments:[{id:\"minecraft:mending\"}]}"
+    },
+    "R": {
+      "item": "cataclysm:ignitium_ingot"
+    },
+    "S": {
+      "item": "advancedstands:tool_stand_diamond"
+    },
+    "K": {
+      "item": "antarchy:queen_scale"
+    }
+  },
+  "result": {
+    "item": "advancedstands:tool_stand_netherite",
+    "count": 1
+  }
+}

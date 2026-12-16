@@ -1,0 +1,38 @@
+{
+  "name": "Thanos",
+  "icon": "mashup:thanos_spawn_egg",
+  "category": "patchouli:villains",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:thanos_spawn_egg",
+      "text": "$(l)The Mad Titan$()$(br)Act 5: Titan  (900 health)$(br2)Slams, teleports, drains your soul, and the Snap. Hit him hard while he raises his hand.",
+      "title": "Thanos"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "He wants the six Stones. Gather them all: the Kingpin's, the Goblin's, Mysterio's and Ultron's, plus the $(l)Power Stone$() from any Kaiju and the $(l)Soul Stone$() from Anubis. Then $(l)use the Space Stone$(): it takes you to his floating Sanctuary at the edge of the End.",
+      "title": "Finding Him"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Lair:$() Sanctuary II$(br2)$(l)Bring:$() Ultimate gear or the MekaSuit (19-22 damage).$(br2)$(l)Prize:$() nothing you keep: Doom steals the Stones the moment Thanos falls.",
+      "title": "The Lair"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "He wears the empty Infinity Gauntlet and wants yours. When he raises it and lunges, get out of reach: if he catches you he tears a Stone out of your pack, and that Stone's power is his for the rest of the fight. With all six he tries the Snap: hit him hard, all together, to break it.",
+      "title": "How to Win"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "When it breaks he's held for a moment: crowd in close and crouch, two or more of you, and pull the Stones out of the Gauntlet. His eyes fire cosmic beams; up close his fist sparks as he reaches to pick you up and throw you: step back. A blue rift behind you means he's coming through it; an orange glow rising off you, run. Beat him and every Stone he took falls from the Gauntlet."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Below decks, four glowing couplings round the reactor keep his guns firing and his army coming: break them and the ship goes dark. Hold on long enough and you won't be fighting alone: whatever you've tamed will find you."
+    }
+  ],
+  "advancement": "mashup:path/act4"
+}

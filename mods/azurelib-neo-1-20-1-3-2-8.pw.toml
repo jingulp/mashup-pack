@@ -1,0 +1,8 @@
+name = "azurelib-neo-1.20.1-3.2.8"
+filename = "azurelib-neo-1.20.1-3.2.8.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/7zlUOZvb/versions/NJMSoASg/azurelib-neo-1.20.1-3.2.8.jar"
+hash-format = "sha512"
+hash = "bcbf76eaa849bb56b3c164f117c72d632a19b9ea8c943fe91b4f5acc46d6607f8160dda4824cfd5824267dc4c531d5615c0a0927bf8057f3f45be94d300f3aa3"

@@ -1,0 +1,51 @@
+{
+  "name": "Latveria",
+  "icon": "mashup:doom_summons",
+  "category": "patchouli:villains",
+  "sortnum": 9,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A small mountain kingdom ruled from $(l)Castle Doom$(), the fortress of the comics: a moat and drawbridge, a curtain wall with eight round towers under green copper spires, and a twin-towered gatehouse. The inner ward holds the Doombot foundry, the barracks and cells, and Volkovar's pen.",
+      "title": "Latveria"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Then the $(l)great keep$(): the throne hall, the laboratory with the Time Platform, the sorcery sanctum and treasury, and the great spire over it all."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Below the castle lies $(l)Doomstadt$(), a walled city: half-timbered houses in three rings, a market square with a statue of Doom twice as tall as the houses, a cathedral, and streets out to the gates.",
+      "title": "Doomstadt"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Latveria is $(l)cloaked$(). It appears only when you get close, so follow the courier.$(li)The people of Doomstadt are ordinary villagers: trade with them.$(li)Doombots guard the castle until Doom falls; then they power down. Green light in a Doombot's hand means a bolt: close in or duck behind a wall.",
+      "title": "Visiting"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)In the castle's dragon pen, chained, is $(l)Volkovar$(), Doom's war Skrill. Beat Doom and it bows to you, already tamed."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:doom_summons",
+      "text": "Use it to call Doom's courier. Once you've seen Latveria, it points the way back."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Green runes (sorcery):$() eldritch bolt volleys, burning circles of Mephisto's hellfire (get out), the crushing $(l)KNEEL$(), bound demons, and his $(l)astral form$(): a glowing outline that drifts through walls to you. While his spirit is out, his body stands empty in a trance and takes extra damage: hit it hard and the spirit snaps back.",
+      "title": "Science and Sorcery"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Below 40% he uses both at once, plus the stolen Stones: when violet light rises in his fist, get out of the violet ring. A blue rift or a red ring at your feet: step out of it."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The first Doom is a Doombot. Machines can't work magic, so it fights with science alone. The real one can, and when you hit him hard he may swap places with a Doombot.",
+      "title": "Which Doom?"
+    }
+  ],
+  "advancement": "mashup:path/act5"
+}

@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:path/act3",
+  "display": {
+    "icon": {
+      "item": "cataclysm:ignitium_ingot"
+    },
+    "title": "Act IV: Ancient",
+    "description": "The Leviathan or Maledictus. Past this, Kaiju come at full strength and the Black Order hunts anyone carrying Stones.",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

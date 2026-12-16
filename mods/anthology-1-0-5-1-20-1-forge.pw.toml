@@ -1,0 +1,8 @@
+name = "anthology-1.0.5+1.20.1-forge"
+filename = "anthology-1.0.5+1.20.1-forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/L7cI8p0P/versions/OCJdb939/anthology-1.0.5%2B1.20.1-forge.jar"
+hash-format = "sha512"
+hash = "c3b23e9a087a7ae6edfe5798ae7bd742fb6c6a27f69788629dab1180e109aacfff62c17b41eea121ffd3f69ae0231116b342e2f05800d9b94e6f3b7259d41c35"

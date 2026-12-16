@@ -1,0 +1,14 @@
+{
+  "name": "The Bloop",
+  "icon": "bloopmod:heart",
+  "category": "patchouli:worlds",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Something huge moves in the deep ocean, far below the surface: one to a stretch of sea. The sound it makes is the Breach echoing: a low call carried far over the water, the sea boiling where it rises. Kill one and its $(item)heart$() goes into diamond Restoration Stands, or raises your max health, up to fifteen extra hearts and no more.",
+      "title": "The Bloop"
+    }
+  ],
+  "advancement": "mashup:way/open1"
+}

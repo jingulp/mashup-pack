@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SS ",
+    "SAS",
+    " SS"
+  ],
+  "key": {
+    "S": {
+      "tag": "forge:ingots/steel"
+    },
+    "A": {
+      "item": "mekanism:alloy_atomic"
+    }
+  },
+  "result": {
+    "item": "mashup:stormbreaker_mould",
+    "count": 1
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Mark V",
+  "icon": "mashup:mark5_helmet",
+  "background": "minecraft:textures/block/red_concrete.png",
+  "abilities": {
+    "repulsor": {
+      "type": "palladium:projectile",
+      "entity_type": "mashup:repulsor",
+      "velocity": 2.0,
+      "inaccuracy": 0.0,
+      "icon": "mashup:textures/gui/ability/mark5_repulsor.png",
+      "title": "Repulsor",
+      "conditions": {
+        "enabling": [
+          {
+            "type": "palladium:action",
+            "cooldown": 15
+          }
+        ]
+      }
+    },
+    "thrusters": {
+      "type": "palladium:command",
+      "first_tick_commands": [
+        "starksuit boost"
+      ],
+      "commands": [],
+      "last_tick_commands": [],
+      "icon": "mashup:textures/gui/ability/mark5_thrusters.png",
+      "title": "Thrusters",
+      "conditions": {
+        "enabling": [
+          {
+            "type": "palladium:action",
+            "cooldown": 60
+          }
+        ]
+      }
+    }
+  }
+}

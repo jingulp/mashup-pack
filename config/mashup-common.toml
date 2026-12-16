@@ -1,0 +1,77 @@
+
+#Balance: no single mod's gear should outshine the rest (design doc §4.3, §10.3, §14.6.5).
+[balance]
+	#Highest total attack damage a held item may give (base 1 included). 0 disables.
+	#Range: 0.0 ~ 1000.0
+	maxWeaponDamage = 22.0
+	#Most damage any single hit caused by a player can deal (catches guns, beams, explosions). 0 disables.
+	#Range: 0.0 ~ 10000.0
+	playerDamageClamp = 33.0
+	#A boss or Kaiju hit always deals at least this fraction of its damage, whatever armor you wear.
+	#Range: 0.0 ~ 1.0
+	bossDamageFloor = 0.15
+	#Bloop hearts stop working past this many bonus hearts.
+	#Range: 0 ~ 100
+	maxBonusHearts = 15
+	#Most a player's non-critical melee hit can deal (an apex weapon at maxWeaponDamage plus Strength II).
+	#Hero strength (Palladium punch damage, power attack bonuses, suit modifiers) can't push a fist past it.
+	#Critical hits still go up to playerDamageClamp. 0 disables.
+	#Range: 0.0 ~ 10000.0
+	maxMeleeHit = 28.0
+	#Hero powers that hurt by command carry no attacker. On anything but a player, such a hit
+	#(a hero mod's damage type, a player/mob attack with no attacker, or 'void' damage above the void) obeys
+	#playerDamageClamp, and 'void' hits land at most once per half-second, like any other hit.
+	clampCommandDamage = true
+	#Damage types from these namespaces count as hero damage for clampCommandDamage.
+	heroDamageNamespaces = ["fsang", "fsang_combat", "arrzenhanced", "sym_industries", "wakanda", "palladium", "legendsmod", "legends_superheroes"]
+	#maxBonusHearts caps bonus health from every source (hero powers, suits), not just Bloop hearts.
+	capAllBonusHealth = true
+
+[weave]
+	#Kaiju tear through MFFS force fields (fields slow them, never stop them).
+	kaijuBreakForceFields = true
+	#JEI lists only items of the world's act and the next one (The Path, design §29). False lists everything.
+	hideFutureItems = true
+	#Other mods' creatures don't spawn naturally in a new world until someone wears full iron armor (or on day 10), and in the Overworld
+	#a mod's creatures wait until the world is within one act of that mod (design §33). Lairs, spawners and eggs are unaffected.
+	holdBackSpawns = true
+	#Hero items say which slot they go in and which keys fire them (design §34.5).
+	equipHints = true
+	#The Ender Dragon, the Wither and the Elder Guardian stay vanilla (no ladder health, no Path credit)
+	#until the world's story tier is 2 (design §42.3.1).
+	vanillaBossesWaitForStory = true
+	#Kaiju the world hasn't called (no Usurper fallen, no siren rung, no Drift Rig used) never come before this day.
+	#Range: 0 ~ 100000
+	kaijuFirstDay = 20
+	#Until the world calls them, at most one Kaiju event gets through in this many days (design §42.3.2).
+	#0: Kaiju come only when called.
+	#Range: 0 ~ 100000
+	kaijuIntervalDays = 24
+	#The uncalled Kaiju's day moves by up to this many days either way, so it can't be predicted.
+	#The first window opens on kaijuFirstDay + jitter/2, the next interval minus jitter days after the last event;
+	#Rim's own schedule runs only while a window is open (the pack sets Rim's gaps in config/rim.json to
+	#the interval plus or minus the jitter: change tools/make_configs.py with these).
+	#Range: 0 ~ 1000
+	kaijuJitterDays = 4
+	#Kaiju the world called, Legends' invaders and the like never pick a player who hasn't chosen the fight
+	#(hurt a boss, carry a Stone or a lead...) as their target (design §42.3.3). Uncalled Kaiju hunt anyone.
+	swornTargeting = true
+	#The Long Way (design §42.4): building, mining, exploring and making open the world's sandbox acts too.
+	secondRoad = true
+	#Now and then a player glimpses a villain far off: a streak in a storm, a mist at waking, a roar at sea
+	#(design §42.8). Sound and particles for that player only; never in the quiet days, never more than one act ahead.
+	sightings = true
+	#A Hearth Ward mends what Kaiju, bosses and villains break near a home once the fight is over
+	#(design §42.3.6). Only their damage: what players break or blow up is left alone.
+	wardMending = true
+	#Diamond, netherite, emerald, gold and iron blocks in Sym's arc reactors and Antarchy's buildings are placed as
+	#look-alikes worth little (design §33.6): both are reached early, and one visit would make mining pointless.
+	#Buildings a world already holds are changed once, as their chunks load. Boss dungeons (Cataclysm), vanilla's
+	#structures and the villains' lairs keep theirs.
+	treasureDecor = true
+	#Found loot keeps to The Path (design §33.7): chests, archaeology, fishing and vanilla mobs never hand out an item
+	#more than one act ahead of the world, and diamond or netherite gear from a mod's chest waits for Act II. Items
+	#that a structure's chests, frames and armor stands were built holding wait in the chest until their act opens.
+	#The villains' lairs and their rewards are not touched.
+	lootByAct = true
+

@@ -1,0 +1,39 @@
+{
+  "name": "The Loomworks Forge",
+  "icon": "mekanism:alloy_atomic",
+  "category": "patchouli:loom",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Every people's armor is forged with a part only the Loomworks can make. The part sits in the gap of the shape: the face of a helmet, the neck of a chestplate.",
+      "title": "Forging"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Steel$(): tiger's eye, springy, Below ruby and Project Red gem armor.$(li)$(l)Infused alloy$(): blood crystal, nightmare, primordial, bone reptile.$(li)$(l)Reinforced alloy$(): Ultimate armor, and Cataclysm's ignitium template.$(li)$(l)Atomic alloy$(): the royal armors."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Cursium templates need refined obsidian.$(li)Rim's hazmat suit is sewn from Mekanism plastic (HDPE).$(li)The Enrichment Chamber doubles titanium, zinc, silver, uranium and every gem ore, Below's and Project Red's.$(li)The Combiner turns Gronckle iron into steel at three for one.",
+      "title": "Both Ways"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)An AE2 Inscriber presses a Kaiju brain fragment into four logic circuits.$(li)Casino machines run on Loomworks parts."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "antarchy:ultimate/ultimate_chestplate"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "alpha_below:ruby_helmet"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "cataclysm:ignitium_upgrade_smithing_template"
+    }
+  ],
+  "advancement": "mashup:way/open2"
+}

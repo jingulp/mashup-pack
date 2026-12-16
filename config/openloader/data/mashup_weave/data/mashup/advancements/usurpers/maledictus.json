@@ -1,0 +1,28 @@
+{
+  "parent": "mashup:usurpers/root",
+  "display": {
+    "icon": {
+      "item": "cataclysm:cursed_eye"
+    },
+    "title": "Maledictus",
+    "description": "Free the captive Speed Stinger and reclaim the Gift Wraithsight (its key: Almanac > Weaver Gifts). Frosted Prison in the cold lands. Cursed Eye (needs a Nightmare scale from the Bedlam).",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "kill": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "cataclysm:maledictus"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "mashup:usurper/maledictus",
+    "experience": 250
+  }
+}

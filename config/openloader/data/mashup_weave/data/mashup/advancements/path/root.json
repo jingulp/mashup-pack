@@ -1,0 +1,19 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:compass"
+    },
+    "title": "The Path",
+    "description": "Use the Weaver's Compass: it lays a thread toward what you should face next.",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false,
+    "background": "minecraft:textures/block/smooth_stone.png"
+  },
+  "criteria": {
+    "login": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

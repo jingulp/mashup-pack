@@ -1,0 +1,11 @@
+{
+  "type": "reliquary:inject_loot",
+  "conditions": [
+    {
+      "condition": "forge:loot_table_id",
+      "loot_table_id": "alpha_below:chests/voyager_shrine_advanced"
+    }
+  ],
+  "loot_table": "mashup:inject/voyager_adv",
+  "loot_table_to_inject_into": "alpha_below:chests/voyager_shrine_advanced"
+}

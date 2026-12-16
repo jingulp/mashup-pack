@@ -1,0 +1,37 @@
+{
+  "name": "Earning a Dragon",
+  "icon": "bookofdragons:book_of_dragons",
+  "category": "patchouli:dragons",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Dragons are not pets you buy. Each one has moods, a home, favorite foods and a $(l)trust ladder$() you climb step by step. Your $(item)Book of Dragons$() records what you learn about each species and shows which step a dragon wants next.",
+      "title": "Dragons"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Find them by species: each entry here says where and when.$(li)$(l)Day$() dragons are out in daylight, $(l)night$() dragons after dark.$(li)Carry its favorite food and its hoard treasure.$(li)Never attack a dragon you mean to tame. Sparring is gentle hits only.",
+      "title": "The Basics"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)If it stops trusting you, the book says so: start that step again."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Bind$() a tamed dragon to a $(item)Dragon Whistle$() or $(item)Rattlestaff$() to call it.$(li)$(l)Roost maps$() (from Hooligan traders and chests) lead to dragon roosts.$(li)$(item)Fireproof Scalemail$() is made from scales: wear it when you ride fire-breathers.$(li)The $(l)wind$() pushes you in flight. Storms are rough skies.",
+      "title": "Gear"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Kidnapped dragons.$() Each Usurper keeps a dragon by its lair: caged in iron bars where there's ground for a cage, chained to the rock where there isn't. Travelers who got close enough to see one say it never moves, it only watches. When its captor falls, the bars burst and the chains fly off. It's still wild and frightened, but it's yours to earn.",
+      "title": "Captives"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "It's the only reliable way to meet a $(l)Night Fury$()."
+    }
+  ],
+  "advancement": "mashup:way/open1"
+}

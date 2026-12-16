@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "cataclysm:acropolis",
+      "required": false
+    },
+    {
+      "id": "antarchy:kings_tree",
+      "required": false
+    }
+  ]
+}

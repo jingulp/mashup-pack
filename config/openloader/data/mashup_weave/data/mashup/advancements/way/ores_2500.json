@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/mine_act3",
+  "display": {
+    "icon": {
+      "item": "minecraft:diamond_ore"
+    },
+    "title": "The Deep Is Yours",
+    "description": "Mine two and a half thousand ores.",
+    "frame": "goal",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

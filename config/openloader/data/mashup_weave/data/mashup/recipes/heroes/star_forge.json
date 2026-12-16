@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "FLF",
+    "ANA",
+    "CCC"
+  ],
+  "key": {
+    "F": {
+      "item": "mekanismgenerators:fusion_reactor_frame"
+    },
+    "L": {
+      "item": "mekanism:laser"
+    },
+    "A": {
+      "item": "minecraft:anvil"
+    },
+    "N": {
+      "item": "minecraft:nether_star"
+    },
+    "C": {
+      "item": "mekanism:steel_casing"
+    }
+  },
+  "result": {
+    "item": "mashup:star_forge",
+    "count": 1
+  }
+}

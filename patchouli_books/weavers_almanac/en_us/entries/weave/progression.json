@@ -1,0 +1,22 @@
+{
+  "name": "The Road Ahead",
+  "icon": "minecraft:filled_map",
+  "category": "patchouli:weave",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Arrival$() (days 1-5): roads, villages, Civilization trade, Lucky Blocks, your first dragon sighting.$(br2)$(l)Settler$() (5-20): titanium and uranium (Antarchy), tame your first dragon, first machines, a roar out at sea some night, your first copper Restoration Stand.",
+      "title": "Tiers"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Warden$() (20-45): craft the eyes and face the first Usurpers, break into the World Below for rubies, pilot a Jaeger, Applied Energistics storage.$(br2)$(l)Paragon$() (45+): Leviathan, Scylla, the Harbinger, the Antarchy Queen and King, a Civilization god, Ultimate gear, the MekaSuit."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Finale$(): forge the $(item)Breach Charge$() (it needs a Void Core from the Ender Guardian) and seal the Breach. The advancement $(l)The Weave Holds$() asks for one deed from every corner of the world."
+    }
+  ],
+  "advancement": "mashup:path/act1"
+}

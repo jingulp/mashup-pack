@@ -1,0 +1,28 @@
+{
+  "parent": "mashup:weave/eye",
+  "display": {
+    "icon": {
+      "item": "rim:neural_interface"
+    },
+    "title": "The Drift",
+    "description": "Build a neural interface. Two minds, one Jaeger.",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "n": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "rim:neural_interface"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

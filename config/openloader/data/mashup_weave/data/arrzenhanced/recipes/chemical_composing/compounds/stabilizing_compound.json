@@ -1,0 +1,26 @@
+{
+  "type": "arrzenhanced:chemical_composing",
+  "catalyst": {
+    "item": "minecraft:ghast_tear"
+  },
+  "ingredients": [
+    {
+      "item": "reliquary:slime_pearl"
+    },
+    {
+      "item": "minecraft:slime_ball"
+    },
+    {
+      "item": "minecraft:honey_bottle"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:potion",
+      "nbt": "{Potion:\"minecraft:slowness\"}"
+    }
+  ],
+  "output": {
+    "item": "arrzenhanced:stabilizing_compound",
+    "count": 1
+  }
+}

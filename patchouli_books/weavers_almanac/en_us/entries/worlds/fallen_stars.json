@@ -1,0 +1,69 @@
+{
+  "name": "Fallen Stars",
+  "icon": "mashup:raw_uru",
+  "category": "patchouli:worlds",
+  "sortnum": 9,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "On a clear night, now and then, a star falls: a white streak across the sky, and a boom a few seconds after. Go and look. Where it came down there's a scorched crater lined with $(item)sky stone$(), and at the bottom of it the star itself, still glowing.",
+      "title": "Fallen Stars"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:star_core",
+      "text": "A $(item)Star Core$() needs a diamond pick or better. It breaks into $(item)Raw Uru$(), the metal the dwarves of Nidavellir forge in a star's heart. Fortune helps; better still, take the core whole with Silk Touch and put it through Create's $(item)crushing wheels$(): three or four Raw Uru a core."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:raw_uru",
+      "text": "Three Raw Uru make an ingot of $(l)Uru$() in a Create $(item)mixer$() over a $(item)Blaze Burner$() fed a blaze cake (superheated). The other road to Uru is antimatter, in Mekanism's nucleosynthesizer."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:uru_pickaxe",
+      "text": "At a smithing table: a whole $(item)Star Core$() for the template, a netherite pickaxe, an Uru ingot. The $(item)Uru Pickaxe$() digs half again as fast as netherite and lasts half again as long, and won't burn. One block a stroke: the Resonant Pickaxe keeps the wide face."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:starglass",
+      "text": "One Raw Uru and eight glass in a Create $(item)mixer$() over a lit Blaze Burner make eight $(item)Starglass$(): clear glass with stars in it that glows like a lantern. Light without torches on the walls."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:ringmetal",
+      "text": "One Raw Uru tempers eight polished blackstone in the same heated mixer: $(item)Ringmetal$(), the dark metal of Nidavellir's ring. Four make plating (stairs and slabs too), two a pillar; four round a Starglass make $(item)Starseam Ringmetal$(), the star's heat still glowing in it. A stonecutter cuts them all."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:ringmetal_plating"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:ringmetal_plating_stairs"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:ringmetal_plating_slab"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:ringmetal_pillar"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:starseam_ringmetal"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:star_chart",
+      "text": "An empty map, a spyglass and a Raw Uru make a $(item)Star Chart$(). It remembers where every star came down. Use it: starlight runs toward the nearest crater that still holds its core, and the chime drops lower the farther it is."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:starfall_armor_trim_smithing_template",
+      "text": "Now and then a Star Core broken open leaves a $(item)smithing template$() in the rubble: the $(l)Starfall$() trim, a falling star across the chest. Seven diamonds and a blackstone copy it, as with any trim."
+    }
+  ],
+  "advancement": "mashup:way/open4"
+}

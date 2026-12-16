@@ -1,0 +1,129 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "mashup:time_stone",
+      "required": false
+    },
+    {
+      "id": "mashup:mind_stone",
+      "required": false
+    },
+    {
+      "id": "mashup:reality_stone",
+      "required": false
+    },
+    {
+      "id": "mashup:space_stone",
+      "required": false
+    },
+    {
+      "id": "mashup:power_stone",
+      "required": false
+    },
+    {
+      "id": "mashup:soul_stone",
+      "required": false
+    },
+    {
+      "id": "mashup:infinity_gauntlet",
+      "required": false
+    },
+    {
+      "id": "mashup:mjolnir",
+      "required": false
+    },
+    {
+      "id": "mashup:stormbreaker",
+      "required": false
+    },
+    {
+      "id": "legends_superheroes:mjolnir",
+      "required": false
+    },
+    {
+      "id": "legends_superheroes:mjolnir_mcu",
+      "required": false
+    },
+    {
+      "id": "legends_superheroes:stormbreaker",
+      "required": false
+    },
+    {
+      "id": "legends_superheroes:stormbreaker_lit",
+      "required": false
+    },
+    {
+      "id": "minecraft:command_block",
+      "required": false
+    },
+    {
+      "id": "minecraft:chain_command_block",
+      "required": false
+    },
+    {
+      "id": "minecraft:repeating_command_block",
+      "required": false
+    },
+    {
+      "id": "minecraft:command_block_minecart",
+      "required": false
+    },
+    {
+      "id": "minecraft:structure_block",
+      "required": false
+    },
+    {
+      "id": "minecraft:jigsaw",
+      "required": false
+    },
+    {
+      "id": "minecraft:barrier",
+      "required": false
+    },
+    {
+      "id": "minecraft:light",
+      "required": false
+    },
+    {
+      "id": "minecraft:debug_stick",
+      "required": false
+    },
+    {
+      "id": "minecraft:bedrock",
+      "required": false
+    },
+    {
+      "id": "minecraft:spawner",
+      "required": false
+    },
+    {
+      "id": "minecraft:knowledge_book",
+      "required": false
+    },
+    {
+      "id": "mashup:kingpin_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "mashup:green_goblin_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "mashup:mysterio_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "mashup:ultron_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "mashup:thanos_spawn_egg",
+      "required": false
+    },
+    {
+      "id": "mashup:doom_spawn_egg",
+      "required": false
+    }
+  ]
+}

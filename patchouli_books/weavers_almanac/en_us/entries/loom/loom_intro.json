@@ -1,0 +1,30 @@
+{
+  "name": "The Loomworks",
+  "icon": "mekanism:metallurgic_infuser",
+  "category": "patchouli:loom",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The Weavers' machines. It starts with $(l)Create$(): water wheels, shafts, belts, pumps and pipes, all built from blocks you know, and $(l)Project Red$() wiring. Then oil and engines, and $(l)Mekanism$() machines and power. More waits further along the road; this book shows it when you get there.",
+      "title": "Loomworks"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Act I: Create, pipes, wiring.$(li)Act II: oil fields and engines, the first Mekanism machines.$(br2)You never need a machine before Act II, and you never need a computer at all.",
+      "title": "When"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Act III: big storage (AE2), computers, the Quarry.",
+      "title": "Further On",
+      "advancement": "mashup:way/open2"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Act IV: force fields, and Mekanism's biggest machines.",
+      "title": "Further Still",
+      "advancement": "mashup:way/open3"
+    }
+  ]
+}

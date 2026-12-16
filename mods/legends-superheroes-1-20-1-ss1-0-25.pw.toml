@@ -1,0 +1,8 @@
+name = "Legends-Superheroes-1.20.1-ss1.0.25"
+filename = "Legends-Superheroes-1.20.1-ss1.0.25.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/2MpDZsOA/versions/yUhZVcC5/Legends-Superheroes-1.20.1-ss1.0.25.jar"
+hash-format = "sha512"
+hash = "fe49da49adc01a23d3b1894b9c2a673514c6faeb7a79f2719f440e127303a7ca83699822c17020c186924c2081e43554b6adc06fbdab14e9a6021e6e4ebf0cb5"

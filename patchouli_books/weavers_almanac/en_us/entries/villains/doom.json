@@ -1,0 +1,38 @@
+{
+  "name": "Doctor Doom",
+  "icon": "mashup:doom_spawn_egg",
+  "category": "patchouli:villains",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:doom_spawn_egg",
+      "text": "$(l)Monarch of Latveria$()$(br)Act 6: Doom  (1200 health)$(br2)Science (jet flight, gauntlet blasts, a reflecting force field) and sorcery (hellfire, KNEEL, demons, astral form).",
+      "title": "Doctor Doom"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "When Thanos falls, Doom steals the Stones and leaves a letter and $(item)Doom's Summons$(). Back in the Overworld, $(l)Doom's courier$() (a glowing Doombot) finds you and flies home to Latveria. Follow it; it waits if you fall behind, and a dragon keeps up best. Latveria is cloaked until you're close. Lost the courier? Use the Summons to call another.",
+      "title": "Finding Him"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Lair:$() Castle Doom$(br2)$(l)Bring:$() everything: capped weapons (22), full MekaSuit or Ultimate armor, and a dragon.$(br2)$(l)Prize:$() the $(item)Infinity Gauntlet$(): a Power Stone shockwave, a Time Stone dawn, and the Soul Stone cheats death once every 20 minutes.",
+      "title": "The Lair"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Break the four Doom Generators under the tower spires first (diamond pickaxe or better): green power lines show you which still stand. Doom is a master of science AND sorcery, and you can see which he's using.",
+      "title": "How to Win"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Blue-white arcs (science):$() he flies on jet boots, fires charged gauntlet blasts (step aside when he glows), blasts you back if you crowd him, and his force field throws arrows back as energy, so close in once it drops."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Green runes (sorcery):$() that power comes from the sanctum above the laboratory. Four candles burn there round a ring of soul fire, and threads of blue flame run from them down to him. Snuff the candles and he sends fewer demons; snuff all four and his spirit can't leave his body. He relights them from the soul fire, so put that out too. And when Doom says kneel... kneel."
+    }
+  ],
+  "advancement": "mashup:path/act5"
+}

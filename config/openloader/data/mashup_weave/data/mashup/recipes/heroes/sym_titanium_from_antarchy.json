@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "sym_industries"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "antarchy"
+    }
+  ],
+  "ingredients": [
+    {
+      "item": "antarchy:titanium_ingot"
+    }
+  ],
+  "result": {
+    "item": "sym_industries:titanium_ingot"
+  }
+}

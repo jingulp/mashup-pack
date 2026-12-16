@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "littlelogistics"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "prettypipes"
+    }
+  ],
+  "pattern": [
+    "$_$",
+    " M "
+  ],
+  "key": {
+    "$": {
+      "item": "minecraft:gold_ingot"
+    },
+    "_": {
+      "item": "minecraft:hopper"
+    },
+    "M": {
+      "item": "prettypipes:low_speed_module"
+    }
+  },
+  "result": {
+    "item": "littlelogistics:rapid_hopper"
+  }
+}

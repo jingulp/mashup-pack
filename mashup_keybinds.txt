@@ -1,0 +1,48 @@
+# Keybind fixes applied ONCE per instance by tools\sync-mods.ps1, one block per version (markers .mashup_keybinds_v1,
+# .mashup_keybinds_v2... in the instance). A "# --- v<N>" line starts block N; the lines before the first are v1.
+# Players can rebind freely afterwards; these are never re-applied.
+# Gifts (Palladium) use only Ability 1 (V); X switches between gifts. Slots 2-5 clashed with the Diorama map (M, B)
+# and Mekanism/AntOS (N), so they are unbound.
+key_key.palladium.ability_2:key.keyboard.unknown
+key_key.palladium.ability_3:key.keyboard.unknown
+key_key.palladium.ability_4:key.keyboard.unknown
+key_key.palladium.ability_5:key.keyboard.unknown
+# AntOS phone (N) clashed with Mekanism mode (N)
+key_key.antos.open_antos:key.keyboard.semicolon
+# Mekanism HUD toggle (H) clashed with the RoadWeaver map (H)
+key_key.mekanism.key_hud:key.keyboard.apostrophe
+# Show Me Your Skin settings (K) clashed with the Oculus shader toggle (K)
+key_key.showmeyourskin.open_settings:key.keyboard.right.bracket
+# --- v2 (2026-11-15, design §35): Palladium Abilities 2-4 get keys again. Sym's Iron Man Marks (and FSang's and
+# Wakanda's heroes) fire unibeam, aim and helmet from them. Z, C and Y only clash with keys that can't fire while
+# you wear a full hero suit: Cataclysm armour abilities, Book of Dragons (riding), the Jaeger (Rim) and Wands
+# (holding a wand). Legends keeps its own category; the Shift tooltip on a hero item reports any clash left.
+key_key.palladium.ability_2:key.keyboard.z
+key_key.palladium.ability_3:key.keyboard.c
+key_key.palladium.ability_4:key.keyboard.y
+# --- v3 (2026-12-01): Oculus "Reload Shaders" (R) fired with every R press in the world: Legends Ability 1, the
+# Jaeger's slam, dismounting a dragon, Antarchy's mount flight, all on R. Each press rebuilt every shader (a freeze of
+# a second or more with the shader on). Unbound; changing shader settings in the menu applies them anyway.
+key_iris.keybind.reload:key.keyboard.unknown
+# --- v4 (2026-12-06, design §46): the Hero Roads use five keys, so Palladium's Ability 5 is back on its default
+# (comma). Its only clash is a Wands key that works while you hold a wand.
+key_key.palladium.ability_5:key.keyboard.comma
+# --- v5 (2026-12-06, design §46.7): the Abilities menu and its own five-slot bar replace Palladium's bar. The five
+# ability keys move to it (same keys: V, Z, C, Y, comma); Palladium's own keys and X (switch list) are unbound so
+# nothing fires twice. Every ability, road or suit, is dragged onto the bar from the Abilities menu.
+key_key.palladium.ability_1:key.keyboard.unknown
+key_key.palladium.ability_2:key.keyboard.unknown
+key_key.palladium.ability_3:key.keyboard.unknown
+key_key.palladium.ability_4:key.keyboard.unknown
+key_key.palladium.ability_5:key.keyboard.unknown
+key_key.palladium.switch_ability_list:key.keyboard.unknown
+key_key.mashup.ability_1:key.keyboard.v
+key_key.mashup.ability_2:key.keyboard.z
+key_key.mashup.ability_3:key.keyboard.c
+key_key.mashup.ability_4:key.keyboard.y
+key_key.mashup.ability_5:key.keyboard.comma
+# --- v6 (2026-12-15, design §52.8): Iron's Spells casts on V by default, the ability bar's first key: a hero with a
+# spell book fired both. Its cast moves to G; Curios' menu (G) moves to I (only Wands' invert, with a wand in hand,
+# shares it). The spell wheel stays on R (Iron's default; its clashes need a suit, a mount or a wand in hand).
+key_key.irons_spellbooks.spellbook_cast:key.keyboard.g
+key_key.curios.open.desc:key.keyboard.i

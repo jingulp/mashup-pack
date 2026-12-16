@@ -1,0 +1,33 @@
+{
+  "name": "Running It by Computer",
+  "icon": "computercraft:computer_advanced",
+  "category": "patchouli:workshops",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Put a CC: Tweaked computer (or a wired modem) beside the workshop machines.$(li)$(l)star_forge$(): getEnergy, getProgress, isFormed, getMissing, getContents.$(li)$(l)accelerator$(): getEnergy, getProgress, isOn, setOn, getRing.$(li)$(l)beam_prism$(): getFacing, setFacing(\"up\").$(li)$(l)target_cradle$(): getItem.",
+      "title": "Peripherals"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A redstone signal runs the accelerator too: a lever, a Project Red timer, or a computer's redstone output. Feed the Star Forge's Uru and molds with pipes, AE2 or Little Logistics.$(br2)Networking cable wound on Project Red's red alloy wire comes eight to a craft, not six.",
+      "title": "Redstone"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Doombots talk to each other over Latveria's $(l)Doom Generators$(), and every one of them answers to a four-digit override. Wire a computer to a generator:$(li)$(l)listen()$(): one overheard piece, {position, digit}, or nil while the line is quiet.$(li)$(l)override(\"1234\")$(): every awake Doombot within 96 blocks goes dark for a minute.",
+      "title": "Doom's Kill-Code"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)countBots()$().$(br)Doom changes the code each time. Get it wrong and the alarm rings."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A computer touching a $(l)hero bench$() reads it as $(l)hero_bench$():$(li)$(l)getRoad()$().$(li)$(l)getRecipes(step)$(): each recipe's needs, and how many the bench's stores hold.$(li)$(l)getMissing(step)$(): what the stores still lack for a whole step. Put it on a monitor, or order it from AE2.",
+      "title": "The Heroes' Bench"
+    }
+  ],
+  "advancement": "mashup:path/act2"
+}

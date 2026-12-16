@@ -1,0 +1,35 @@
+{
+  "name": "Your First Machine",
+  "icon": "mekanism:enrichment_chamber",
+  "category": "patchouli:loom",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Craft first:$() A $(item)Metallurgic Infuser$() (iron, furnaces, redstone and osmium). Infuse iron with coal into enriched iron, infuse that again into steel dust and smelt it; steel, glass and osmium make a $(item)Steel Casing$(), and the $(item)Enrichment Chamber$() is built round it.",
+      "title": "How to Start"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Powered by:$() Electricity (FE) through Mekanism's $(item)Universal Cables$(). Your first supply: an $(item)Alternator$() turned by a water wheel (see below), or by a diesel engine once you have oil.$(br2)$(l)Makes:$() More metal from every ore: three raw ores make four dusts, and an ore block (mined with Silk Touch) makes two. Smelt the dusts into ingots. It also makes flint from gravel."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "createaddition:alternator",
+      "text": "An $(l)alternator$() on a turning shaft makes electricity (Forge Energy). A water wheel and an alternator are enough to run one machine.",
+      "title": "Power from a Wheel"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mekanism:enrichment_chamber",
+      "text": "Run a cable from the alternator to a Mekanism $(l)Enrichment Chamber$(). Three raw ores make four dusts, and each dust smelts into an ingot; an ore block mined with Silk Touch makes two.",
+      "title": "More from Every Ore"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Copper sheets and redstone make $(l)universal cable$() too, so a Create workshop can wire up Mekanism without learning a second mod first.$(br2)Bigger machines want more power: oil, then Mekanism's own generators. One step at a time.",
+      "title": "Next"
+    }
+  ],
+  "advancement": "mashup:way/open1"
+}

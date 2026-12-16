@@ -1,0 +1,49 @@
+/ jewels
+diamond=12
+diamond_block=100
+emerald=8
+emerald_block=80
+gold_ingot=6
+gold_block=60
+iron_ingot=3
+iron_block=30
+
+/ lucky items
+golden_carrot=30
+golden_apple=40
+enchanted_golden_apple=100
+nether_star=100
+
+/ unlucky items
+rotten_flesh=-5
+spider_eye=-10
+fermented_spider_eye=-20
+poisonous_potato=-10
+pufferfish=-20
+
+/ MASHUP: threads of the Weave
+alpha_below:ruby=15
+bloopmod:heart=40
+antarchy:faded_memory=60
+rim:kaiju_tooth=10
+bookofdragons:skrill_scales=8
+civilizations:rome_coin=2
+civilizations:egypt_coin=2
+civilizations:greece_coin=2
+civilizations:china_coin=2
+antarchy:nightmare_scale=-25
+rim:kaiju_blue_vial=-30
+
+/ MASHUP: every mod's rare things on vanilla's scale - emerald 8, diamond 12, rotten flesh -5
+projectred_core:ruby=10
+projectred_core:sapphire=10
+projectred_core:peridot=10
+reliquary:fortune_coin=50
+ae2:fluix_crystal=6
+mekanism:ingot_osmium=3
+bookofdragons:gronckle_iron=6
+waystones:warp_dust=4
+reliquary:zombie_heart=-5
+reliquary:catalyzing_gland=-10
+reliquary:withered_rib=-15
+

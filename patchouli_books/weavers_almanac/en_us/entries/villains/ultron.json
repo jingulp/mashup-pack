@@ -1,0 +1,38 @@
+{
+  "name": "Ultron",
+  "icon": "mashup:ultron_spawn_egg",
+  "category": "patchouli:villains",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:ultron_spawn_egg",
+      "text": "$(l)The Iron Mind$()$(br)Act 4: Ancient  (700 health)$(br2)Charged energy beams, missiles, sentries that rebuild him, and a mind that jumps into his sentries when his body fails.",
+      "title": "Ultron"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Machines draw him. After Mysterio falls, carry your $(l)machines and tools$() (Mekanism, AE2, ComputerCraft, MFFS, Project Red): his sentries crawl out of them. Bring one down and another breaks ranks: $(l)Jocasta$(), glowing gold. She won't fight. Follow her home to his Foundry.",
+      "title": "Finding Him"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lose her, or shoot her, and she leaves his $(item)Signal Core$(), a compass that tracks the Foundry."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Lair:$() Ultron's Foundry$(br2)$(l)Bring:$() Cataclysm or Antarchy weapons (14-19), Protection IV and Restoration Stands.$(br2)$(l)Prize:$() the Space Stone.",
+      "title": "The Lair"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Novi Grad is in the sky and its people are still in it. Use a Sokovian and they follow you; walk them onto a lifeboat at the edge. While anyone is left in the town, the core holds Ultron together and he barely feels your blows, and every Sokovian his sentries kill heals him. Get them out first. When he hums and glows red, step sideways: the beam fires where you were.",
+      "title": "How to Win"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "He wants vibranium: carry some and he'll stop, eyes violet, and dive to tear it off you. Kill the sentries or he rebuilds. Arrows do less to his plating; get close or bring a dragon."
+    }
+  ],
+  "advancement": "mashup:path/act3"
+}

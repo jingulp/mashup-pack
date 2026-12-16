@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/make",
+  "display": {
+    "icon": {
+      "item": "create:andesite_alloy"
+    },
+    "title": "Andesite Alloy",
+    "description": "Make andesite alloy.",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

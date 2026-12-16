@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/mine",
+  "display": {
+    "icon": {
+      "item": "minecraft:iron_ore"
+    },
+    "title": "A Hundred and Fifty Ores",
+    "description": "Mine a hundred and fifty ores (without Silk Touch).",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

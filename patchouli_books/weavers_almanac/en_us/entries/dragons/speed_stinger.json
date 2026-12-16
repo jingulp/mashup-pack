@@ -1,0 +1,34 @@
+{
+  "name": "Speed Stinger",
+  "icon": "bookofdragons:speed_stinger_scales",
+  "category": "patchouli:dragons",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "bookofdragons:speed_stinger_scales",
+      "text": "$(l)Class:$() Sharp$(br)$(l)Active:$() night$(br2)Packs of two to four in taigas, groves, dark forests and snowy plains and slopes.",
+      "title": "Speed Stinger"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Favorite food:$() raw salmon$(br)$(l)Special treat:$() raw cod$(br)$(l)Won't eat:$() rotten flesh$(br)$(br)Loves live prey, dislikes grooming. A fast ground companion, not a mount.",
+      "title": "Likes"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)1. approach slowly (crouch, don't rush it)$(li)2. spar with it (light hits, don't kill it)$(li)3. play tag: let it chase you, then follow it$(li)4. bring it live prey (lead an animal to it)$(li)5. share a meal (its favorite food)$(li)6. rest near it while it settles",
+      "title": "Trust Ladder"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)7. walk beside it when it sets off$(li)8. hunt alongside it$(br2)This dragon can't be ridden."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A Speed Stinger is held captive by $(l)Maledictus, the Cursed Commander$(), caged or chained within sight of its lair. Defeat it and the Speed Stinger breaks free.",
+      "title": "Captive"
+    }
+  ],
+  "advancement": "mashup:way/open1"
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "alpha_below:ruby"
+    }
+  ],
+  "result": {
+    "item": "projectred_core:ruby"
+  }
+}

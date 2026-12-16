@@ -1,0 +1,8 @@
+name = "theoneprobe-1.20.1-10.0.4"
+filename = "theoneprobe-1.20.1-10.0.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Eyw0UxEx/versions/e3jbQNls/theoneprobe-1.20.1-10.0.4.jar"
+hash-format = "sha512"
+hash = "6cfa0e1b5c2806c93a8dd29ebfbf94773e1756c6c2f44a05ad3e528fd6fce1ee051e3fd73e9ead253ec6cfce53970557ee895971fb02564f86b008e2cd38d3c9"

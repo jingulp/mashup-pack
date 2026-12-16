@@ -1,0 +1,161 @@
+{
+  "name": "The Gotham Road",
+  "icon": "mashup:batarang",
+  "category": "patchouli:roads",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "No powers: the most gear in the pack, and the time to prepare it. Only Gotham can make kryptonite, and every other road has a contingency made for it. Your gear never goes dark.$(br2)Bench: $(l)The Batcomputer$().",
+      "title": "Gotham"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Batarangs$(): Thrown, a batarang flies back to your hand. 4 damage and a moment's daze.$(br)$(li)Smoke Pellets: A cloud that blinds. Everything in it that was after you loses you, and you slip away unseen.",
+      "title": "Step 0"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Grapple Gun$(): Fire at a block up to 24 away and the line reels you there. Landings don't hurt.$(br)$(li)Lead Files: For the team: opened, a file becomes a map to the next fight on the Path (a red X and its name).$(br)$(li)Rebreather: Three minutes of breath underwater, then five to recharge. Never used up; anyone can wear it.",
+      "title": "Step I"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Detective Mode: A road key: every foe within 32 blocks shows through walls for 10 seconds, and your blows land 25% harder on them for 15."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Bi-Weave: An iron sheet down a Create line: string, leather, a press, twice. Anyone can make it. (Made on Create's machines: the bench's How? plays the build.)$(br)$(li)Memory Cloth: A heated Mixer: a phantom membrane, four string, a redstone dust. Anyone can make it. (Made on Create's machines: the bench's How? plays the build.)",
+      "title": "Step II",
+      "advancement": "mashup:path/act1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Jet Turbine: A propeller down a Create line: a sturdy sheet, a blaze rod, a precision mechanism, a press. Anyone can make it. (Made on Create's machines: the bench's How? plays the build.)$(br)$(l)Memory-Cloth Cape$(): Cape Glide (a road key turns it on or off): falling, you glide. Crouch to drop.",
+      "advancement": "mashup:path/act1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Cryptographic Sequencer: Opens iron doors and trapdoors with no redstone (a slot reel spins through the codes, a sequencer gate keeps time). Used on a golem, drone or construct (never a boss): for 10 seconds it turns on the nearest other monster and leaves you be.",
+      "advancement": "mashup:path/act1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Bat Shark Repellent: Sprayed on yourself: for two minutes drowned, guardians, sharks and piranhas leave you be. Sprayed in a Kaiju's face: it recoils, slowed and weakened. Eight sprays; anyone can use it.$(br)$(li)Explosive Gel: Thrown, it sticks where it lands and goes off two seconds later. Hurts foes, never blocks.",
+      "advancement": "mashup:path/act1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)The Bat-Signal: A searchlight for the base. Lit by redstone at night it throws its beam into the sky, makes every hostile creature within 24 blocks glow, and keeps phantoms off anyone within 64. Anyone can light it. Turned by Create, it sweeps and reaches further. A Project Red light sensor gate set to dark, beside it, lights it at dusk.",
+      "title": "Step III",
+      "advancement": "mashup:path/act2"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)The Batwing$(): Flight. Only you can fly it. Fuel it, then fit modules built on Create's machines (see its tooltip). (Needs the Batcave Hangar within 5 blocks: How? shows it.)",
+      "advancement": "mashup:path/act2"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Case Files$(): Fight a boss and the Batcomputer opens a file on its kind: from then on you hit that kind a quarter harder, and it hits you a fifth softer.$(br)$(li)Synthetic Kryptonite: Radioactive, and it answers only to Gotham. Burns whatever came from beyond Earth; a Kryptonian near it loses their powers.",
+      "title": "Step IV",
+      "advancement": "mashup:path/act3"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Kryptonite Batarang: 6 damage, twice that to anything from beyond Earth (the Black Order, Thanos, the End's creatures). Metropolis goes dark for 8 seconds.$(br)$(li)Speed-Force Bola: Ties down whatever it hits for 5 seconds: a runaway horse, a boss. Anyone can throw it; Central City goes dark for 8.",
+      "advancement": "mashup:path/act3"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Sonic Charge: Sonar: everything alive within 24 blocks shows through the walls for 10 seconds. Floors spiders, bugs and symbiotes. Anyone can throw it; Queens goes dark for 8 seconds.$(br)$(li)EMP Charge: Disarms traps (TNT within 4 blocks drops, tripwires are cut); golems, drones and machines stop in their tracks. Anyone can throw it; Malibu goes dark for 8 seconds.",
+      "advancement": "mashup:path/act3"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Grounding Spike: Grounds a fire out, defuses a charged creeper and drains a witch. Anyone can throw it; Asgard goes dark for 8 seconds.$(br)$(li)Batwing Remote: With the Autopilot module fitted, the Batwing flies to you.$(br)$(li)Bat-Missiles: For the Batwing's Missile Pods (16 a load). A blast that hurts foes, never blocks: 8 damage.",
+      "advancement": "mashup:path/act3"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Kryptonite Bat-Missiles: The blast carries kryptonite: twice the harm to anything from beyond Earth, and Metropolis goes dark for 8 seconds.$(br)$(li)Incendiary Bat-Missiles: Everything around where it lands catches fire (5 damage).$(br)$(li)Cryo Bat-Missiles: Everything around where it lands is frosted and slowed to a crawl (4 damage).",
+      "advancement": "mashup:path/act3"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Seeker Bat-Missiles: Turns toward the nearest hostile creature ahead of it (7 damage).$(br)$(li)EMP Bat-Missiles: Golems, drones and machines stop where it lands; Malibu goes dark for 8 seconds.$(br)$(li)Smoke Bat-Missiles: A blinding cloud where it lands: whatever was after you loses you.$(br)$(li)Net Bat-Missiles: Pins everything where it lands for 5 seconds.",
+      "advancement": "mashup:path/act3"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Utility Belt: Legends' belt, cut for the Batman suits.",
+      "advancement": "mashup:path/act3"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Hellbat Armor Chestplate$(): The suit built for the worst fights. The whole set: nothing knocks you back, and bosses hit you a quarter softer.$(br)$(li)Hellbat Armor Helmet: $(br)$(li)Hellbat Armor Leggings: $(br)$(li)Hellbat Armor Boots: $(br)$(li)Prep Time: Your case files cut deeper: a filed boss takes half again as much from you, and hits you a third softer.",
+      "title": "Step V",
+      "advancement": "mashup:path/act4"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Kryptonite Knuckles: Legends' knuckles, from your own kryptonite.",
+      "advancement": "mashup:path/act4"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Brother Eye$(): A road key: every foe within 96 blocks is marked for 30 seconds and takes a quarter more from you.$(br)$(li)The Babel Protocols: Your case files are shared: every friend within 48 blocks of you gets their bonus too.",
+      "title": "Step VI",
+      "advancement": "mashup:path/act5"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Fit a module by using it on the Batwing. Each is built on Create's machines (sequenced assembly):$(li)Batwing Module: Afterburner$(li)Batwing Module: Armor Plating$(li)Batwing Module: Missile Pods (16 missiles)",
+      "title": "The Batwing's Modules",
+      "advancement": "mashup:path/act2"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Batwing Module: Vector Thrusters, then Batwing Module: Vector Thrusters Mk II (tighter turns)$(li)Batwing Module: Cargo Bay$(li)Batwing Module: Autopilot$(br)Fuel: diesel, gasoline or biodiesel buckets, lava, coal blocks or blaze rods. Parked beside a tank of any of those fluids, it drinks on its own.",
+      "advancement": "mashup:path/act2"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Park it beside a chest or vault that a Create machine turns (16 RPM or more) and the cave services it: one Bat-Missile a second into the pods from whatever that store holds, and an iron ingot every other second into a damaged hull. A turning shaft into a chest is all it takes.",
+      "title": "The Hangar",
+      "advancement": "mashup:path/act2"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Click the front cockpit to fly, the back to ride; jump switches seats. Forward is the throttle, back the airbrake, and it turns toward where you look, carrying its speed like a jet. A panel on the left shows speed, fuel, hull, modules and missiles.",
+      "title": "Flying the Batwing",
+      "advancement": "mashup:path/act2"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Missiles are made at the Batcomputer: Bat-Missiles, Kryptonite, Incendiary, Cryo, Seeker, EMP, Smoke and Net. Attack fires; use picks the next kind.",
+      "advancement": "mashup:path/act2"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Bi-Weave$(): a Create iron sheet on the assembly line: string, leather, a press, twice. Or Mekanism's Combiner: a plastic sheet and a leather (makes two).$(br)$(li)$(l)Memory Cloth$(): a heated mixer: a phantom membrane, four string, a redstone dust (makes two).",
+      "title": "Parts and Add-ons",
+      "advancement": "mashup:path/act1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Jet Turbine$(): a Create propeller on the assembly line: a sturdy sheet, a blaze rod, a precision mechanism, a press.",
+      "advancement": "mashup:path/act1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Forensics Lab$(): for Case Files and Prep Time. Mechanical Crafters: steel, a spyglass, logic processors, an advanced computer, precision mechanisms.$(br)$(li)$(l)Kryptonite Synthesizer$(): for Synthetic Kryptonite. Mechanical Crafters: steel, plastic, tinted glass, a polonium pellet, advanced circuits.",
+      "advancement": "mashup:path/act1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Set an add-on within 4 blocks of your bench. Benches and add-ons are big: with no room they stay packed in a crate.",
+      "advancement": "mashup:path/act1"
+    }
+  ]
+}

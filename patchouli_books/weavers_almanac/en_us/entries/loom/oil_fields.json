@@ -1,0 +1,46 @@
+{
+  "name": "Oil Fields",
+  "icon": "createdieselgenerators:oil_scanner",
+  "category": "patchouli:loom",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Craft first:$() An $(item)Oil Scanner$() to find a chunk with oil under it. Then two $(item)Pumpjack Bearings$() with the body between them, glued, a $(item)Pumpjack Head$(), a $(item)Pumpjack Crank$() (made on Mechanical Crafters), and a $(item)Pumpjack Hole$() on a straight pipe that runs all the way down to bedrock.",
+      "title": "How to Start"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Powered by:$() Create spin on the crank: a water wheel to start with.$(br2)$(l)Makes:$() Crude oil, drawn up by a Mechanical Pump on the hole. A Create fluid tank with $(item)Distillation Controllers$() on it, heated by a Blaze Burner, splits it into diesel and gasoline; diesel in a $(item)Diesel Engine$() turns a shaft, and spin turns alternators into power."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "createdieselgenerators:oil_scanner",
+      "text": "Some chunks sit over a field of crude oil. Hold an $(l)oil scanner$(): it reads how thick the oil is under you. Walk until it's strong.",
+      "title": "Finding Oil"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "createdieselgenerators:pumpjack_head",
+      "text": "Build a $(l)pumpjack$() over the field (two bearings, a head, a crank, and a hole on a pipe down to bedrock), turn it with a Create shaft, and pump the crude oil into tanks.",
+      "title": "The Pumpjack"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "createdieselgenerators:distillation_controller",
+      "text": "A $(l)distillation tower$() (a fluid tank with controllers, and heat under it) splits crude oil into diesel and gasoline. $(l)Diesel engines$() burn them and turn shafts.",
+      "title": "Refining"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Gasoline, a carved pumpkin and gunpowder make $(l)pumpkin bombs$().$(li)A diesel engine can stand in for the power core in a Jaeger's hydraulics.$(li)The first oil scanner most people see is in a madman's workshop: the Goblin keeps one.",
+      "title": "What It's For"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Legends' $(l)Crude Oil$() drum is the same crude. A Spout fills an iron sheet with 250 mB from your tanks into a drum (for jet fuel and Kevlar); an Item Drain empties a drum back into crude for the tower, sheet and all.",
+      "title": "One Oil"
+    }
+  ],
+  "advancement": "mashup:way/open1"
+}

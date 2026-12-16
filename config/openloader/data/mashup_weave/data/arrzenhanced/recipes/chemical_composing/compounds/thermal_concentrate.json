@@ -1,0 +1,26 @@
+{
+  "type": "arrzenhanced:chemical_composing",
+  "catalyst": {
+    "item": "minecraft:blaze_rod"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:blaze_powder"
+    },
+    {
+      "item": "minecraft:blaze_powder"
+    },
+    {
+      "item": "reliquary:molten_core"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:potion",
+      "nbt": "{Potion:\"minecraft:fire_resistance\"}"
+    }
+  ],
+  "output": {
+    "item": "arrzenhanced:thermal_concentrate",
+    "count": 1
+  }
+}

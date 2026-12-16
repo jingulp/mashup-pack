@@ -1,0 +1,8 @@
+name = "globalwind-1.3.0-1.20.1-beta-2"
+filename = "globalwind-1.3.0-1.20.1-beta-2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/3NA5oO44/versions/SnhYtIIx/globalwind-1.3.0-1.20.1-beta-2.jar"
+hash-format = "sha512"
+hash = "08ba3f1a0babc62a925ed59f63c611e451fe5e22bcf105da3cca3cff76299bc102aadb01e46da6108107ec93f9d8e5321dacd42cd7f443a7b923a8c65da12fdc"

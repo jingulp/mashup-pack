@@ -1,0 +1,42 @@
+{
+  "name": "Latverian Sorcery",
+  "icon": "mashup:doom_mask",
+  "background": "minecraft:textures/block/green_concrete.png",
+  "abilities": {
+    "mystic_bolt": {
+      "type": "palladium:projectile",
+      "entity_type": "mashup:villain_bolt",
+      "velocity": 1.6,
+      "inaccuracy": 0.0,
+      "conditions": {
+        "enabling": [
+          {
+            "type": "palladium:action",
+            "cooldown": 40
+          }
+        ]
+      },
+      "icon": "mashup:textures/gui/ability/latverian_sorcery_mystic_bolt.png",
+      "title": "Latverian Sorcery: Mystic Bolt"
+    },
+    "force_field": {
+      "type": "palladium:command",
+      "first_tick_commands": [
+        "effect give @s minecraft:absorption 20 2 true",
+        "playsound minecraft:block.beacon.activate player @a ~ ~ ~ 1 1.8"
+      ],
+      "conditions": {
+        "enabling": [
+          {
+            "type": "palladium:action",
+            "cooldown": 900
+          }
+        ]
+      },
+      "icon": "mashup:textures/gui/ability/latverian_sorcery_force_field.png",
+      "title": "Latverian Sorcery: Force Field",
+      "commands": [],
+      "last_tick_commands": []
+    }
+  }
+}

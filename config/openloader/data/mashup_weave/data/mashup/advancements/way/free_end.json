@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/explore_act3",
+  "display": {
+    "icon": {
+      "item": "minecraft:dragon_head"
+    },
+    "title": "Free the End",
+    "description": "Kill the Ender Dragon.",
+    "frame": "goal",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "mashup:arc_reactor",
+      "required": false
+    },
+    {
+      "id": "mashup:arc_reactor_palladium",
+      "required": false
+    },
+    {
+      "id": "legends_superheroes:palladium_arc_reactor",
+      "required": false
+    },
+    {
+      "id": "sym_industries:arc_reactor_tier_1",
+      "required": false
+    },
+    {
+      "id": "sym_industries:arc_reactor_tier_2",
+      "required": false
+    },
+    {
+      "id": "mashup:nano_housing",
+      "required": false
+    }
+  ]
+}

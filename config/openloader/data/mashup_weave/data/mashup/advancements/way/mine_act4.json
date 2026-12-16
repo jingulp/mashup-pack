@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/mine",
+  "display": {
+    "icon": {
+      "item": "minecraft:iron_pickaxe"
+    },
+    "title": "Miners: Act IV",
+    "description": "What miners do once the world opens Act IV.",
+    "frame": "goal",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

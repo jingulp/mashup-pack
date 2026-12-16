@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "resonant_pickaxe": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mashup:resonant_pickaxe"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "resonant_pickaxe"
+    ]
+  ]
+}

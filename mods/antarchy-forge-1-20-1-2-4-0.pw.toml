@@ -1,0 +1,8 @@
+name = "antarchy-forge-1.20.1-2.4.0"
+filename = "antarchy-forge-1.20.1-2.4.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/bnrJEOg5/versions/RzIF8Onx/antarchy-forge-1.20.1-2.4.0.jar"
+hash-format = "sha512"
+hash = "e0b019c7bce561234d199bbc828d5c90d34da50d205a6cc5ae18111bc58a9fb4e6c9fb53f3a3df26c1acbdef72abeb4110a652a45cb069567d8a8e9ad5679c2c"

@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "conditions": [
+    {
+      "type": "quarryplus:machine_enabled",
+      "value": "solid_fuel_quarry"
+    }
+  ],
+  "key": {
+    "D": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "G": {
+      "item": "minecraft:diamond_pickaxe"
+    },
+    "I": {
+      "item": "minecraft:furnace"
+    },
+    "R": {
+      "item": "minecraft:redstone_torch"
+    },
+    "X": {
+      "item": "create:mechanical_drill"
+    }
+  },
+  "pattern": [
+    "III",
+    "GDG",
+    "RXR"
+  ],
+  "result": {
+    "item": "quarryplus:solid_fuel_quarry"
+  },
+  "show_notification": true
+}

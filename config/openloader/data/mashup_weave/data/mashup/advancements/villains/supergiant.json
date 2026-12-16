@@ -1,0 +1,22 @@
+{
+  "parent": "mashup:villains/root",
+  "display": {
+    "icon": {
+      "item": "mashup:supergiant_spawn_egg"
+    },
+    "title": "Supergiant",
+    "description": "Defeat Supergiant of the Black Order.",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 200
+  }
+}

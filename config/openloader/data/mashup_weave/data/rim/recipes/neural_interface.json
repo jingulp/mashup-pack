@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ACA",
+    "CDC",
+    "ACA"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:amethyst_shard"
+    },
+    "C": {
+      "item": "rim:control_circuit"
+    },
+    "D": {
+      "item": "ae2:engineering_processor"
+    }
+  },
+  "result": {
+    "item": "rim:neural_interface",
+    "count": 1
+  }
+}

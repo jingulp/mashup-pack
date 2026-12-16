@@ -1,0 +1,29 @@
+{
+  "type": "mekanism:nucleosynthesizing",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanism"
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:mod_loaded",
+        "modid": "legends_superheroes"
+      }
+    }
+  ],
+  "duration": 400,
+  "gasInput": {
+    "amount": 2,
+    "gas": "mekanism:antimatter"
+  },
+  "itemInput": {
+    "ingredient": {
+      "item": "minecraft:netherite_ingot"
+    }
+  },
+  "output": {
+    "item": "mashup:uru_ingot"
+  }
+}

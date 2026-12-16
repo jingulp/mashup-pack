@@ -1,0 +1,8 @@
+name = "alphabelow-1.0.3-forge"
+filename = "alphabelow-1.0.3-forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/GcgPMwVa/versions/pLNfbuU5/alphabelow-1.0.3-forge.jar"
+hash-format = "sha512"
+hash = "386514d4238f6bde7c76f50f1f59db1fe8bf69a7ca722b7551aadb2d7304dce04d106d140c4b053dcfe4cda5871261d5747fa86c0d6b20607a5a1fcb9c7a5411"

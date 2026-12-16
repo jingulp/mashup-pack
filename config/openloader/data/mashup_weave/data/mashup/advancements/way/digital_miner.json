@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/mine_act3",
+  "display": {
+    "icon": {
+      "item": "mekanism:digital_miner"
+    },
+    "title": "The Digital Miner",
+    "description": "Build a Digital Miner.",
+    "frame": "goal",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

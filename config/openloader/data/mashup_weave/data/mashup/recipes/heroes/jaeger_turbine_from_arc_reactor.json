@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "HHH",
+    "HAH",
+    "HHH"
+  ],
+  "key": {
+    "H": {
+      "item": "rim:hull_plating"
+    },
+    "A": {
+      "item": "mashup:arc_reactor"
+    }
+  },
+  "result": {
+    "item": "rim:nuclear_vortex_turbine",
+    "count": 1
+  }
+}

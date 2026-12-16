@@ -1,0 +1,11 @@
+{
+  "type": "reliquary:inject_loot",
+  "conditions": [
+    {
+      "condition": "forge:loot_table_id",
+      "loot_table_id": "minecraft:chests/village/village_cartographer"
+    }
+  ],
+  "loot_table": "mashup:inject/cartographer",
+  "loot_table_to_inject_into": "minecraft:chests/village/village_cartographer"
+}

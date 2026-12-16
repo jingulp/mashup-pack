@@ -1,0 +1,257 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "chipped:acacia_torch",
+      "required": false
+    },
+    {
+      "id": "chipped:acacia_wall_torch",
+      "required": false
+    },
+    {
+      "id": "chipped:big_lantern",
+      "required": false
+    },
+    {
+      "id": "chipped:big_soul_lantern",
+      "required": false
+    },
+    {
+      "id": "chipped:birch_torch",
+      "required": false
+    },
+    {
+      "id": "chipped:birch_wall_torch",
+      "required": false
+    },
+    {
+      "id": "chipped:blue_paper_lantern",
+      "required": false
+    },
+    {
+      "id": "chipped:blue_paper_soul_lantern",
+      "required": false
+    },
+    {
+      "id": "chipped:blue_redstone_torch",
+      "required": false
+    },
+    {
+      "id": "chipped:blue_redstone_wall_torch",
+      "required": false
+    },
+    {
+      "id": "chipped:blue_tube_soul_lantern",
+      "required": false
+    },
+    {
+      "id": "chipped:burning_coal_lantern",
+      "required": false
+    },
+    {
+      "id": "chipped:checkered_iron_lantern",
+      "required": false
+    },
+    {
+      "id": "chipped:checkered_iron_soul_lantern",
+      "required": false
+    },
+    {
+      "id": "chipped:crimson_redstone_torch",
+      "required": false
+    },
+    {
+      "id": "chipped:crimson_redstone_wall_torch",
+      "required": false
+    },
+    {
+      "id": "chipped:crimson_torch",
+      "required": false
+    },
+    {
+      "id": "chipped:crimson_wall_torch",
+      "required": false
+    },
+    {
+      "id": "chipped:dark_blue_paper_lantern",
+      "required": false
+    },
+    {
+      "id": "chipped:dark_oak_torch",
+      "required": false
+    },
+    {
+      "id": "chipped:dark_oak_wall_torch",
+      "required": false
+    },
+    {
+      "id": "chipped:donut_lantern",
+      "required": false
+    },
+    {
+      "id": "chipped:donut_soul_lantern",
+      "required": false
+    },
+    {
+      "id": "chipped:ender_lantern",
+      "required": false
+    },
+    {
+      "id": "chipped:glow_torch",
+      "required": false
+    },
+    {
+      "id": "chipped:glow_wall_torch",
+      "required": false
+    },
+    {
+      "id": "chipped:golden_paper_soul_lantern",
+      "required": false
+    },
+    {
+      "id": "chipped:gray_paper_soul_lantern",
+      "required": false
+    },
+    {
+      "id": "chipped:green_paper_lantern",
+      "required": false
+    },
+    {
+      "id": "chipped:green_redstone_torch",
+      "required": false
+    },
+    {
+      "id": "chipped:green_redstone_wall_torch",
+      "required": false
+    },
+    {
+      "id": "chipped:iron_bowl_lantern",
+      "required": false
+    },
+    {
+      "id": "chipped:iron_bowl_soul_lantern",
+      "required": false
+    },
+    {
+      "id": "chipped:iron_torch",
+      "required": false
+    },
+    {
+      "id": "chipped:iron_wall_torch",
+      "required": false
+    },
+    {
+      "id": "chipped:jungle_torch",
+      "required": false
+    },
+    {
+      "id": "chipped:jungle_wall_torch",
+      "required": false
+    },
+    {
+      "id": "chipped:lightstick_redstone_torch",
+      "required": false
+    },
+    {
+      "id": "chipped:lightstick_redstone_wall_torch",
+      "required": false
+    },
+    {
+      "id": "chipped:lime_paper_soul_lantern",
+      "required": false
+    },
+    {
+      "id": "chipped:orange_paper_soul_lantern",
+      "required": false
+    },
+    {
+      "id": "chipped:purple_paper_lantern",
+      "required": false
+    },
+    {
+      "id": "chipped:red_paper_lantern",
+      "required": false
+    },
+    {
+      "id": "chipped:small_green_lantern",
+      "required": false
+    },
+    {
+      "id": "chipped:small_red_soul_lantern",
+      "required": false
+    },
+    {
+      "id": "chipped:spruce_torch",
+      "required": false
+    },
+    {
+      "id": "chipped:spruce_wall_torch",
+      "required": false
+    },
+    {
+      "id": "chipped:tall_lantern",
+      "required": false
+    },
+    {
+      "id": "chipped:tall_soul_lantern",
+      "required": false
+    },
+    {
+      "id": "chipped:warped_torch",
+      "required": false
+    },
+    {
+      "id": "chipped:warped_wall_torch",
+      "required": false
+    },
+    {
+      "id": "chipped:white_paper_lantern",
+      "required": false
+    },
+    {
+      "id": "chipped:wide_lantern",
+      "required": false
+    },
+    {
+      "id": "chipped:wide_soul_lantern",
+      "required": false
+    },
+    {
+      "id": "chipped:wooden_cage_lantern",
+      "required": false
+    },
+    {
+      "id": "chipped:wooden_cage_soul_lantern",
+      "required": false
+    },
+    {
+      "id": "chipped:wrought_iron_lantern",
+      "required": false
+    },
+    {
+      "id": "chipped:yellow_paper_soul_lantern",
+      "required": false
+    },
+    {
+      "id": "chipped:yellow_redstone_torch",
+      "required": false
+    },
+    {
+      "id": "chipped:yellow_redstone_wall_torch",
+      "required": false
+    },
+    {
+      "id": "chipped:yellow_tube_lantern",
+      "required": false
+    },
+    {
+      "id": "mcwbridges:bridge_torch",
+      "required": false
+    },
+    {
+      "id": "mcwbridges:bridge_lantern",
+      "required": false
+    }
+  ]
+}

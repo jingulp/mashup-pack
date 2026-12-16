@@ -1,0 +1,34 @@
+{
+  "name": "Hideous Zippleback",
+  "icon": "bookofdragons:hideouszippleback_scales",
+  "category": "patchouli:dragons",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "bookofdragons:hideouszippleback_scales",
+      "text": "$(l)Class:$() Mystery$(br)$(l)Active:$() night$(br2)Swamps, mangroves, mushroom fields and marshes; also rivers when it rains.",
+      "title": "Hideous Zippleback"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Favorite food:$() raw salmon$(br)$(l)Special treat:$() pufferfish$(br)$(l)Won't eat:$() rotten flesh$(br)$(br)Likes grooming. Two heads, one appetite.",
+      "title": "Likes"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)1. approach slowly (crouch, don't rush it)$(li)2. pet it (use an empty hand)$(li)3. play tag: let it chase you, then follow it$(li)4. share a meal (its favorite food)$(li)5. rest near it while it settles$(li)6. walk beside it when it sets off",
+      "title": "Trust Ladder"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)7. climb on and ride out its bucking"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A Hideous Zippleback is held captive by $(l)The Leviathan, Devourer of Tides$(), caged or chained within sight of its lair. Defeat it and the Hideous Zippleback breaks free.",
+      "title": "Captive"
+    }
+  ],
+  "advancement": "mashup:way/open1"
+}

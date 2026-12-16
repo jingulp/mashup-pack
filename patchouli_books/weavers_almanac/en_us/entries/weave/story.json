@@ -1,0 +1,25 @@
+{
+  "name": "The Story",
+  "icon": "minecraft:map",
+  "category": "patchouli:weave",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Long ago the $(l)Weavers$() built a new world on top of the old one, the way a modeler builds a diorama on a table. The old world did not vanish: it lies $(l)Below$(), square and silent, exactly as it was first made.",
+      "title": "The Weave"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "They stitched the new world together: $(l)roads$() between every city, $(l)rivers$() that always find the sea, and a $(l)wind$() that is the Weave breathing. Then they left. Their descendants built five $(l)Civilizations$() and forgot most of it."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Now the Weave is tearing. A $(l)Breach$() opened on the ocean floor and $(l)Kaiju$() climb out of it; the deep $(l)Bloop$() you hear at sea is its echo. The Weavers' own wardens went bad: they became the $(l)Usurpers$(), stole the Weavers' gifts and chained up the dragons who used to keep them company."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Your work is the Weavers' work. Walk the roads. Free the dragons. Take back the gifts. Mend what breaks. And when you're strong enough, $(l)seal the Breach$().$(br2)The $(l)Usurpers$() advancement tab tracks every captive and every gift."
+    }
+  ]
+}

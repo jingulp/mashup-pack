@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "mashup:arc_reactor_palladium",
+      "required": false
+    },
+    {
+      "id": "legends_superheroes:palladium_arc_reactor",
+      "required": false
+    }
+  ]
+}

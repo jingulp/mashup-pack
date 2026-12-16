@@ -1,0 +1,26 @@
+{
+  "name": "Voidstep",
+  "icon": "minecraft:ender_pearl",
+  "background": "minecraft:textures/block/end_stone_bricks.png",
+  "abilities": {
+    "blink": {
+      "type": "palladium:command",
+      "first_tick_commands": [
+        "execute at @s run tp @s ^ ^ ^7",
+        "playsound minecraft:entity.enderman.teleport player @a ~ ~ ~"
+      ],
+      "conditions": {
+        "enabling": [
+          {
+            "type": "palladium:action",
+            "cooldown": 160
+          }
+        ]
+      },
+      "icon": "mashup:textures/gui/ability/voidstep_blink.png",
+      "title": "Voidstep: Blink",
+      "commands": [],
+      "last_tick_commands": []
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:villains/root",
+  "display": {
+    "icon": {
+      "item": "minecraft:compass"
+    },
+    "title": "A Word with Mr. Fisk",
+    "description": "Gamble at a casino until the Kingpin's Collectors come for you, and take their marker.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

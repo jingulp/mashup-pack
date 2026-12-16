@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/mine_act4",
+  "display": {
+    "icon": {
+      "item": "minecraft:netherite_chestplate"
+    },
+    "title": "Cover Me in Debris",
+    "description": "Wear a full suit of netherite.",
+    "frame": "goal",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

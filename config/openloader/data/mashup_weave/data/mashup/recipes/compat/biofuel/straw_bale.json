@@ -1,0 +1,22 @@
+{
+  "type": "mekanism:crushing",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanism"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "farmersdelight"
+    }
+  ],
+  "input": {
+    "ingredient": {
+      "item": "farmersdelight:straw_bale"
+    }
+  },
+  "output": {
+    "count": 7,
+    "item": "mekanism:bio_fuel"
+  }
+}

@@ -1,0 +1,6 @@
+These mods are not on Modrinth and their licenses don't allow this pack to include them.
+Download each from its official page and put it in the instance's mods folder:
+
+  faunaengine-1.1-1.20.1-forge.jar  <-  Fauna Engine 1.1 for 1.20.1 Forge (needed by Book of Dragons): https://www.curseforge.com/minecraft/search?search=fauna%20engine
+  lucky-block-forge-1.20.1-13.0.jar  <-  Lucky Block 13.0 for 1.20.1 Forge: https://www.luckyblockmod.com (or CurseForge)
+  refurbished_furniture-forge-1.20.1-1.0.20.jar  <-  MrCrayfish's Furniture Mod: Refurbished 1.0.20 for 1.20.1 Forge: https://www.curseforge.com/minecraft/mc-mods/refurbished-furniture/files/all

@@ -1,0 +1,15 @@
+{
+  "name": "Molten Hide",
+  "icon": "minecraft:netherite_scrap",
+  "category": "patchouli:gifts",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:netherite_scrap",
+      "text": "+4 armor, +2 toughness, and you're harder to knock back. (passive)$(br2)$(l)Reclaimed from:$() The Netherite Monstrosity, Jailer of the Deep Forge",
+      "title": "Molten Hide"
+    }
+  ],
+  "advancement": "mashup:path/act1"
+}

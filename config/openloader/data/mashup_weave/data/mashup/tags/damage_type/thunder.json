@@ -1,0 +1,22 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:lightning_bolt",
+    {
+      "id": "#mashup:uru_damage",
+      "required": false
+    },
+    {
+      "id": "legends_superheroes:god_blast_shock",
+      "required": false
+    },
+    {
+      "id": "legends_superheroes:herald_of_thunder",
+      "required": false
+    },
+    {
+      "id": "legends_superheroes:cosmic_thunder",
+      "required": false
+    }
+  ]
+}

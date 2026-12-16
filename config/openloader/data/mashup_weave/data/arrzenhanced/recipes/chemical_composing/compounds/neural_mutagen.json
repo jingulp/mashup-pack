@@ -1,0 +1,26 @@
+{
+  "type": "arrzenhanced:chemical_composing",
+  "catalyst": {
+    "item": "minecraft:spider_eye"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:fermented_spider_eye"
+    },
+    {
+      "item": "reliquary:chelicerae"
+    },
+    {
+      "item": "minecraft:poisonous_potato"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:potion",
+      "nbt": "{Potion:\"minecraft:poison\"}"
+    }
+  ],
+  "output": {
+    "item": "arrzenhanced:neural_mutagen",
+    "count": 1
+  }
+}

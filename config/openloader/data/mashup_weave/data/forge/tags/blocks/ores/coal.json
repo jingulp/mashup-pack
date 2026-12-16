@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "antarchy:myrmite_coal_ore",
+      "required": false
+    },
+    {
+      "id": "antarchy:rockite_coal_ore",
+      "required": false
+    }
+  ]
+}

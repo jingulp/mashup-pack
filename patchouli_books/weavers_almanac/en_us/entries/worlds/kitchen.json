@@ -1,0 +1,50 @@
+{
+  "name": "Kitchen and Field",
+  "icon": "farmersdelight:cooking_pot",
+  "category": "patchouli:worlds",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Wild cabbages, tomatoes, onions and rice grow by the roads and rivers. Break them for seeds and plant them the way you plant wheat. $(l)Farmer's Delight$() is the kitchen that goes with them.",
+      "title": "The Kitchen"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Make a $(l)cooking pot$() and set it over a fire, a campfire or a stove: soups, stews and pasta keep you fed longer than anything off a plain furnace."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "farmersdelight:cooking_pot"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)A $(l)cutting board$() and a knife: slice meat, fish, cake and pie, and strip bark from logs.$(li)A $(l)skillet$() cooks on the stove and swings like a club.$(li)Straw from tall grass, cut with a knife, makes rope and organic compost for rich soil.",
+      "title": "The Rest of It"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)JP wants a kitchen near his home: a smoker and a stove, a cooking pot or a Refurbished Furniture stove or fridge will do."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Every cooking-pot meal also comes out of a Create $(l)mixer$() over a lit $(l)blaze burner$(), with its bowl or bottle thrown in. Belt the crops in and a town's kitchen runs itself.",
+      "title": "A Kitchen Line"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Straw is the field's other harvest. Four make a $(l)canvas$(), and canvas does what wool does for Create: windmill $(l)sails$() and $(l)filters$(). A $(l)rope pulley$() takes the kitchen's rope. A blaze burner heats a cooking pot as well as a stove.",
+      "title": "The Field's Fibers"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The pot takes whatever the world gives. A lionfish, the Amethyst Crab's meat, a shark or a Kraken's tentacle goes in a fish stew like any cod (the tentacle in squid ink pasta, too). Venison is red meat for cabbage rolls, and a knife minces it on the cutting board like beef. The town's Cook buys both.",
+      "title": "Everyone's Catch"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A furnished kitchen cooks like a farmer's. The $(l)Refurbished$() frying pan fries bacon, patties, cuts, slices and eggs; the oven bakes dough into bread and smokes a ham; the cutting board cuts meat, fish and cabbage the way a knife does. Either mod's dough works in either's recipes.",
+      "title": "One Kitchen"
+    }
+  ]
+}

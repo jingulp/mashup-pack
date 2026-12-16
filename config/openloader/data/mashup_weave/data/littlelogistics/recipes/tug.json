@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "minecraft:furnace"
+    },
+    "$": {
+      "item": "minecraft:iron_ingot"
+    },
+    "_": {
+      "item": "create:propeller"
+    }
+  },
+  "pattern": [
+    " $ ",
+    "_#_",
+    "$$$"
+  ],
+  "result": {
+    "item": "littlelogistics:tug"
+  },
+  "show_notification": true
+}

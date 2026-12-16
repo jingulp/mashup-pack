@@ -1,0 +1,43 @@
+{
+  "name": "Wheels and Belts",
+  "icon": "create:water_wheel",
+  "category": "patchouli:loom",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Craft first:$() $(item)Andesite Alloy$() first (andesite with iron or zinc nuggets): it makes $(item)Shafts$(), $(item)Cogwheels$() and the $(item)Water Wheel$() itself.$(br2)$(l)Powered by:$() Flowing water turning the wheel. No fuel, no electricity: a shaft carries the spin, cogwheels turn corners, belts carry it across a room.",
+      "title": "How to Start"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Makes:$() Spin. Put a $(item)Millstone$() on it to grind ore and grain, a $(item)Mechanical Press$() to flatten sheets, an $(item)Encased Fan$() to wash, smoke or smelt whatever passes in front of it."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "create:water_wheel",
+      "text": "A water wheel in flowing water turns a $(l)shaft$(). Shafts and $(l)cogwheels$() carry that turning anywhere you run them. Everything in Create runs on it.",
+      "title": "Wheels and Belts"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "create:andesite_alloy",
+      "text": "Andesite and iron nuggets make $(l)andesite alloy$(): the stuff of every first machine. A $(l)wrench$() turns parts; $(l)goggles$() show how fast and how hard things turn."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Millstones$() and $(l)crushing wheels$() grind raw ore into crushed ore (and a little experience), and whole ruby, sapphire, peridot and electrotine ore into extra gems and dust; wash it in front of an encased fan, or smelt it.$(li)$(l)Belts$() carry items; a $(l)mechanical mixer$() over a $(l)basin$() mixes, a $(l)mechanical press$() over one compacts.",
+      "title": "What to Build First"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Pumps$() and $(l)fluid pipes$() move water, lava and anything else into $(l)fluid tanks$(). No more buckets.$(br2)It's all built from blocks you know, so it looks right in any base."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "waystones:warp_stone",
+      "text": "A $(l)mixer$() stirs an ender pearl into an amethyst shard for two $(l)warp dust$(). On a belt, deployers give an $(l)amethyst block$() a pearl and some dust, a press closes it: a $(l)Warp Stone$() with no emerald and half the pearls.",
+      "title": "Roads on Wheels"
+    }
+  ]
+}

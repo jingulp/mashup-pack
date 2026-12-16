@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "minecraft:spectral_arrow"
+    },
+    "C": {
+      "item": "civilizations:greece_core"
+    },
+    "R": {
+      "item": "civilizations:artemis_rune"
+    },
+    "H": {
+      "item": "farmersdelight:ham"
+    }
+  },
+  "pattern": [
+    "#RH",
+    "RCR",
+    "HR#"
+  ],
+  "result": {
+    "item": "civilizations:artemis_core"
+  }
+}

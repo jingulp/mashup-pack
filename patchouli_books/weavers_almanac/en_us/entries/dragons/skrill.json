@@ -1,0 +1,34 @@
+{
+  "name": "Skrill",
+  "icon": "bookofdragons:skrill_scales",
+  "category": "patchouli:dragons",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "bookofdragons:skrill_scales",
+      "text": "$(l)Class:$() Strike$(br)$(l)Active:$() day$(br2)Rides lightning: appears high in the sky during thunderstorms, on frozen and jagged peaks, and over the ocean in rain squalls. Only three in a world.",
+      "title": "Skrill"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Favorite food:$() raw mutton$(br)$(l)Special treat:$() tropical fish$(br)$(l)Won't eat:$() pufferfish$(br)$(l)Hoard (gifts):$() iron ingots, copper ingots or lightning rods$(br)$(br)Loves live prey. HATES grooming. Proud and dangerous.",
+      "title": "Likes"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)1. approach slowly (crouch, don't rush it)$(li)2. defend it from whatever attacks it$(li)3. spar with it (light hits, don't kill it)$(li)4. bring it live prey (lead an animal to it)$(li)5. share a meal (its favorite food)$(li)6. rest near it while it settles",
+      "title": "Trust Ladder"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)7. walk beside it when it sets off$(li)8. hunt alongside it$(li)9. bring it treasure (an item from its hoard)$(li)10. climb on and ride out its bucking"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A Skrill is held captive by $(l)Scylla, the Storm Thief$(), caged or chained within sight of its lair. Defeat it and the Skrill breaks free.",
+      "title": "Captive"
+    }
+  ],
+  "advancement": "mashup:way/open1"
+}

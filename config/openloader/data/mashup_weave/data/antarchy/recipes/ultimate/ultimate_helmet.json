@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "TUT",
+    "TWT"
+  ],
+  "key": {
+    "U": {
+      "item": "antarchy:uranium_ingot"
+    },
+    "T": {
+      "tag": "mashup:ultimate_plating"
+    },
+    "W": {
+      "item": "mekanism:alloy_reinforced"
+    }
+  },
+  "result": {
+    "item": "antarchy:ultimate_helmet"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Tricks of the Trade",
+  "icon": "mashup:antimetal_charge",
+  "category": "patchouli:villains",
+  "sortnum": 19,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Kingpin$(): when his cane glows red he's about to fire it. Shoot it while it charges and it blows up in his hand. If he grabs someone, everyone else hit him until he lets go.$(li)$(l)Goblin$(): below a third of his health he whistles his glider in from behind you. Sidestep and it hits him. Lightning scrambles his memory.",
+      "title": "Old Enemies"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Ultron$() jumps into his sentries when his body fails, so kill them first. An $(l)Anti-Metal Charge$() eats through his plating, and whoever carries the $(l)Mind Stone$() cuts deeper.$(li)$(l)Mysterio$()'s show runs on $(l)drones$(). Shoot them down and the illusions end: he's exposed, and hits on him land harder.",
+      "title": "Their Weaknesses"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Cull Obsidian$() names a champion. While they stand, everyone else barely scratches him, unless he charges into a wall.$(li)$(l)Ebony Maw$() lets go of whoever he lifts when someone hits him. He may offer a deal: crouch beside him to take it.$(li)$(l)Thanos$(): hit him while he lunges for a Stone and you knock his newest one loose. Grab it fast."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:heroes/antimetal_charge"
+    }
+  ],
+  "advancement": "mashup:path/act1"
+}

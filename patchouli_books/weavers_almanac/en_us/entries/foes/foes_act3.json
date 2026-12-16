@@ -1,0 +1,46 @@
+{
+  "name": "Act III: Beasts, Gods",
+  "icon": "minecraft:dragon_head",
+  "category": "patchouli:foes",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Where:$() Elythia's oceans (a brown ant takes you to Elythia). It answers to ink: use eight ink sacs on a Chiseled Tidestone touching the water of an Elythian ocean to begin its summoning.",
+      "title": "The Kraken"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)The fight:$() It calls down lightning, and it can only be hurt from within sixteen blocks: you can't snipe it from the shore. Wear Respiration in case you go under."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Where:$() It climbs out of a $(l)Dimensional Tear$(): tears open in the world and close again after a while, and now and then something comes through (a Lucid, or the Nightmare).",
+      "title": "The Nightmare"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)The fight:$() It mauls. Come with friends, full health and Act III gear (netherite or steel, Protection III); the rest you learn when you meet it."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Where:$() An arena in an Elythian ocean. Your Compass points to one in Act III.$(br2)$(l)The fight:$() It leaps and crashes down in a shockwave that throws you, spins, and lobs water bombs. Arrows do half damage, and it can only be hurt from close by: fight it up close, between its leaps.",
+      "title": "The Toreterror"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Where:$() The End, through a stronghold's portal.$(br2)$(l)The fight:$() It hits harder than you remember: the Ladder puts it in Act III. Shoot the crystals on the pillars first, carry a water bucket or Slow Falling for its wing blasts, and don't sleep there.",
+      "title": "The Ender Dragon"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Where:$() Each city's god comes when its own Core is used (its tooltip names the god: Anubis, Artemis, Mercury, Wukong or Loki). A god's Core is made from the city's Core: look it up with R. Summon it somewhere with room to fight.",
+      "title": "The City Gods"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)The fight:$() Gods hit like Act III bosses. The first $(l)Anubis$() to fall drops the Soul Stone. $(l)Loki$() fights with illusions: one blow in five lands on a copy unless you see through lies (the Fishbowl Helm or Doom's mask); fire burns him worse, frost hardly at all, and Thor's hammer worst. Bring your best and bring friends."
+    }
+  ],
+  "advancement": "mashup:path/act2"
+}

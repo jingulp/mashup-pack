@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/build_act3",
+  "display": {
+    "icon": {
+      "item": "minecraft:painting"
+    },
+    "title": "Every Room Lived In",
+    "description": "Place thirty-six different pieces of furniture.",
+    "frame": "goal",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

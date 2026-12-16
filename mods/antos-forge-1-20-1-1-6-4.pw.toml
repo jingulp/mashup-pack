@@ -1,0 +1,8 @@
+name = "antos-forge-1.20.1-1.6.4"
+filename = "antos-forge-1.20.1-1.6.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/MzU6Lh9B/versions/PwQ0wtdg/antos-forge-1.20.1-1.6.4.jar"
+hash-format = "sha512"
+hash = "b7b7d9db4ef76f9de15d812b6e1cf33731891d3e8fafd10d1896141660f48aa9a0f4c0013d030b305881954aed7f8f06d484ef933d3661fc8e689bb392c3f9ff"

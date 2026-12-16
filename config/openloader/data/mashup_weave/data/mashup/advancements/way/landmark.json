@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/explore",
+  "display": {
+    "icon": {
+      "item": "antarchy:titanium_ingot"
+    },
+    "title": "Strange Country",
+    "description": "Find a castle, a lab or an orchard of the neighboring worlds.",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

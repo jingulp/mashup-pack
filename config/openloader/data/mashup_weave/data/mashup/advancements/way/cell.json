@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/make_act3",
+  "display": {
+    "icon": {
+      "item": "ae2:item_storage_cell_1k"
+    },
+    "title": "Storage Without End",
+    "description": "Make an ME storage cell.",
+    "frame": "goal",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

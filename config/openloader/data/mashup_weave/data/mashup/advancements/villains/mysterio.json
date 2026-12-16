@@ -1,0 +1,26 @@
+{
+  "parent": "mashup:villains/mysterio_lead",
+  "display": {
+    "icon": {
+      "item": "mashup:mysterio_spawn_egg"
+    },
+    "title": "The Real One",
+    "description": "Defeat Mysterio at the Grand Illusion.",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "function": "mashup:villain/mysterio",
+    "experience": 600,
+    "loot": [
+      "mashup:rewards/crate_mysterio"
+    ]
+  }
+}

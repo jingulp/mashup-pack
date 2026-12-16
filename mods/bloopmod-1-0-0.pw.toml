@@ -1,0 +1,8 @@
+name = "bloopmod-1.0.0"
+filename = "bloopmod-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/yxAJH9rG/versions/JbUN9ZqS/modid-1.0.0.jar"
+hash-format = "sha512"
+hash = "f2f28fd98eb003853fe88562384d59f64a92cdd04a4b039e34ded4907f91371b7a0e4a99e5951c9094c32588c69f289bf770dcf5a7b242175cf307053f255cc1"

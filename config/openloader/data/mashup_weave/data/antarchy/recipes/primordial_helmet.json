@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "SSS",
+    "SWS"
+  ],
+  "key": {
+    "S": {
+      "item": "antarchy:primordial_scute"
+    },
+    "W": {
+      "tag": "mashup:loom/alloy"
+    }
+  },
+  "result": {
+    "item": "antarchy:primordial_helmet"
+  }
+}

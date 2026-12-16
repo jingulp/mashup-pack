@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "legendsmod:palladium"
+    },
+    {
+      "item": "legendsmod:palladium"
+    },
+    {
+      "item": "projectred_core:electrotine_dust"
+    }
+  ],
+  "result": {
+    "item": "legends_superheroes:palladium_core",
+    "count": 1
+  }
+}

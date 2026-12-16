@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/explore_act3",
+  "display": {
+    "icon": {
+      "item": "minecraft:purpur_block"
+    },
+    "title": "The City at the End of the Game",
+    "description": "Find an End city.",
+    "frame": "goal",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

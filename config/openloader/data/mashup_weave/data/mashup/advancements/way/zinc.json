@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/mine",
+  "display": {
+    "icon": {
+      "item": "create:raw_zinc"
+    },
+    "title": "Zinc",
+    "description": "Find raw zinc.",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

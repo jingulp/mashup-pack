@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/make_act4",
+  "display": {
+    "icon": {
+      "item": "ae2:quantum_ring"
+    },
+    "title": "Quantum Bridge",
+    "description": "Link two networks by a quantum bridge.",
+    "frame": "goal",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

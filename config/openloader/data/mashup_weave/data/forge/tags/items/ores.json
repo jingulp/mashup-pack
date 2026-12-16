@@ -1,0 +1,129 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "antarchy:bluestone_ore",
+      "required": false
+    },
+    {
+      "id": "antarchy:myrmite_coal_ore",
+      "required": false
+    },
+    {
+      "id": "antarchy:rockite_coal_ore",
+      "required": false
+    },
+    {
+      "id": "antarchy:myrmite_copper_ore",
+      "required": false
+    },
+    {
+      "id": "antarchy:broodstone_copper_ore",
+      "required": false
+    },
+    {
+      "id": "antarchy:rockite_copper_ore",
+      "required": false
+    },
+    {
+      "id": "antarchy:myrmite_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "antarchy:broodstone_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "antarchy:rockite_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "antarchy:myrmite_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "antarchy:broodstone_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "antarchy:myrmite_gold_ore",
+      "required": false
+    },
+    {
+      "id": "antarchy:broodstone_gold_ore",
+      "required": false
+    },
+    {
+      "id": "antarchy:rockite_gold_ore",
+      "required": false
+    },
+    {
+      "id": "antarchy:myrmite_iron_ore",
+      "required": false
+    },
+    {
+      "id": "antarchy:broodstone_iron_ore",
+      "required": false
+    },
+    {
+      "id": "antarchy:rockite_iron_ore",
+      "required": false
+    },
+    {
+      "id": "antarchy:myrmite_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "antarchy:broodstone_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "antarchy:rockite_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "antarchy:myrmite_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "antarchy:broodstone_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "antarchy:rockite_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "antarchy:titanium_ore",
+      "required": false
+    },
+    {
+      "id": "antarchy:deepslate_titanium_ore",
+      "required": false
+    },
+    {
+      "id": "antarchy:broodstone_titanium_ore",
+      "required": false
+    },
+    {
+      "id": "antarchy:rockite_titanium_ore",
+      "required": false
+    },
+    {
+      "id": "antarchy:uranium_ore",
+      "required": false
+    },
+    {
+      "id": "antarchy:deepslate_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "antarchy:broodstone_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "antarchy:rockite_uranium_ore",
+      "required": false
+    }
+  ]
+}

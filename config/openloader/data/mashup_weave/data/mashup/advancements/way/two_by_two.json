@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/explore_act4",
+  "display": {
+    "icon": {
+      "item": "minecraft:golden_carrot"
+    },
+    "title": "Two by Two",
+    "description": "Breed every kind of animal.",
+    "frame": "goal",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

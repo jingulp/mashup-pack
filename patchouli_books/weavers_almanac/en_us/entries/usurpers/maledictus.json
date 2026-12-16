@@ -1,0 +1,30 @@
+{
+  "name": "Maledictus",
+  "icon": "cataclysm:cursed_eye",
+  "category": "patchouli:usurpers",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "cataclysm:cursed_eye",
+      "text": "A cursed commander who leads a ghost army from the frozen prison. His Speed Stinger hunts escapees in the dark.",
+      "title": "Maledictus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Where:$() Frosted Prison in the cold lands. Cursed Eye (needs a Nightmare scale from the Bedlam).$(br2)$(l)Captive:$() Speed Stinger$(br)$(l)Gift:$() Wraithsight (see Weaver Gifts)",
+      "title": "Lair"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "He fights with a phantom halberd and phantom arrows, leaps in for a flying smash, and sends shock waves through the floor. Keep your distance short and your feet moving. Act IV gear (Cataclysm or Antarchy weapons, Protection IV).",
+      "title": "The Fight"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "cataclysm:cursed_eye",
+      "text": "The eye that finds this lair."
+    }
+  ],
+  "advancement": "mashup:path/act3"
+}

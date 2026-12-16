@@ -1,0 +1,26 @@
+{
+  "parent": "mashup:weave/root",
+  "display": {
+    "icon": {
+      "item": "bookofdragons:book_of_dragons"
+    },
+    "title": "Dragon Rider",
+    "description": "Read the Dragons chapter, earn a dragon's trust and ride it. Gronckles and Nadders are friendliest.",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "ride": {
+      "trigger": "minecraft:started_riding",
+      "conditions": {
+        "player": {
+          "vehicle": {
+            "type": "#mashup:dragons"
+          }
+        }
+      }
+    }
+  }
+}

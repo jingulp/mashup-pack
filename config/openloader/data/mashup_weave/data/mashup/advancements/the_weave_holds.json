@@ -1,0 +1,102 @@
+{
+  "parent": "mashup:usurpers/root",
+  "display": {
+    "icon": {
+      "item": "rim:breach_charge"
+    },
+    "title": "The Weave Holds",
+    "description": "Defeat the Leviathan, the Queen, a god and a Kaiju; survive the Bedlam; walk the World Below; ride a dragon; raise a force field; and forge the charge that seals the Breach.",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "leviathan": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "cataclysm:the_leviathan"
+        }
+      }
+    },
+    "queen": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "antarchy:queen"
+        }
+      }
+    },
+    "god": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "#mashup:civilization_gods"
+        }
+      }
+    },
+    "kaiju": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "#mashup:kaiju"
+        }
+      }
+    },
+    "bedlam": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "sham:bedlam"
+        }
+      }
+    },
+    "below": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "alpha_below:alpha_world"
+      }
+    },
+    "dragon_rider": {
+      "trigger": "minecraft:started_riding",
+      "conditions": {
+        "player": {
+          "vehicle": {
+            "type": "#mashup:dragons"
+          }
+        }
+      }
+    },
+    "weave_shield": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mffs:projector"
+            ]
+          }
+        ]
+      }
+    },
+    "breach": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "rim:breach_charge"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 1000,
+    "loot": [
+      "mashup:rewards/weave_holds"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "type": "create:crushing",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "irons_spellbooks"
+    }
+  ],
+  "processingTime": 400,
+  "ingredients": [
+    {
+      "item": "irons_spellbooks:raw_mithril"
+    }
+  ],
+  "results": [
+    {
+      "item": "irons_spellbooks:mithril_scrap"
+    },
+    {
+      "item": "irons_spellbooks:mithril_scrap",
+      "chance": 0.35
+    },
+    {
+      "item": "create:experience_nugget",
+      "chance": 0.75
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "The Mark V Case",
+  "icon": "mashup:mark5_suitcase",
+  "category": "patchouli:workshops",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Stark's $(l)Mark V$() folds into a briefcase: a red shell, two chrome bands, a handle. Use the $(item)Mark V Suitcase$() on the ground and it stands there, facing you.$(br2)Inside is a whole suit: the $(item)Mark V Helmet$(), $(item)Mark V Chestplate$(), $(item)Mark V Leggings$() and $(item)Mark V Boots$().",
+      "title": "The Suitcase"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Wear an $(l)arc reactor$() on your chest first: in the Curios $(l)body$() slot. Legends' palladium reactor, Sym's Tier 1 or Tier 2, Stark's new one, or a nanotech housing all count. In your pocket, it doesn't.",
+      "title": "Suiting Up"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Then use the standing case. It opens at your feet and the plates climb you, boots first, helmet last. Whatever you wore goes into your pack.$(br2)No reactor on you, and the case won't open."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A little tougher than diamond, mended with titanium. With the reactor worn:$(li)$(l)Repulsor$(): Ability 1.$(li)$(l)Thrusters$(): Ability 2, a shove the way you look.$(li)Fall far and the boots fire and brake you; crouch to drop.",
+      "title": "The Mark V"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Your ability bar (beside your hotbar) shows the keys; Abilities in your inventory arranges it."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Crouch and use the ground with an empty hand: the suit folds back down into its case, dents and all. Break the case to carry it.",
+      "title": "Suit Down"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Only a Stark bench makes the case, at Malibu's fourth step, beside the Mark IV: titanium, Stark circuits, steel, a palladium core and netherite.",
+      "title": "Making It"
+    }
+  ],
+  "advancement": "mashup:path/act2"
+}

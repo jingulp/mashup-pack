@@ -1,0 +1,15 @@
+{
+  "name": "Royal Vigor",
+  "icon": "antarchy:king_scale",
+  "category": "patchouli:gifts",
+  "sortnum": 11,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "antarchy:king_scale",
+      "text": "Two extra hearts and a steadier stance. (passive)$(br2)$(l)Reclaimed from:$() The King, Tyrant of Elythia",
+      "title": "Royal Vigor"
+    }
+  ],
+  "advancement": "mashup:path/act1"
+}

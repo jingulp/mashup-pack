@@ -1,0 +1,61 @@
+{
+  "name": "The Long Way",
+  "icon": "minecraft:filled_map",
+  "category": "patchouli:weave",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Not every thread is cut with a sword. The Weave mends when you build, dig, wander and make, too.",
+      "title": "The Long Way"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The $(l)Long Way$() advancement tab keeps count of what the world has done, road by road. Do enough, give it time, and more of the world opens up: new machines, dragons in the wild, a world under this one. Even if nobody ever fights."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Build with variety: the Weave counts every kind of block you use, not how many.$(li)Furniture, Macaw's roofs and bridges, carved blocks from the Chipped benches all count.$(li)Help $(l)JP$() with what he asks for near his home: a roof, a waystone, a wheel, then a kitchen.",
+      "title": "For Builders"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)JP's town grows: lamps on the road, neighbors in the beds, a bridge; later a tower and a station.$(li)A hundred and fifty kinds of block; Loomstone from the deep geodes lights a room without a torch.$(li)Brass: clockwork bearings and windmills. A beacon over the town.",
+      "title": "Builders, Further On",
+      "advancement": "mashup:way/open1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Go deep: below the deepslate line, then further.$(li)A $(l)Dowsing Rod$() with a bit of zinc, osmium, tin or titanium in your other hand hears that ore through the stone. Silk Touch doesn't count; finds do.$(li)Diamonds, obsidian, a bucket of lava: the old deeds count too.",
+      "title": "For Miners"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Seam geodes, far down, lined with ore and thread crystals.$(li)Petrified Cobblestone: break through it into the World Below.$(li)An enrichment chamber turns one ore into two.$(li)Rock bottom.",
+      "title": "Miners, Further On",
+      "advancement": "mashup:way/open1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Crouch and use the Weaver's Compass: its $(l)silver thread$() leads to places, never to a fight. Use it again soon after for the next place.$(li)The five peoples' cities and a Shatterdome; a waystone rises at each.$(li)Dungeons, old mineshafts, Stark's outposts, the neighboring worlds' castles, and treasure.",
+      "title": "For Explorers"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Dragon roosts in the cliffs and wetlands; earn a dragon's trust and ride.$(li)A stronghold, a fortress, a bastion.$(li)Three of the five peoples.",
+      "title": "Explorers, Further On",
+      "advancement": "mashup:way/open1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Create first: andesite alloy, belts, a press, a fan, a pump.$(li)Pretty Pipes to carry it all.$(li)A cooking pot on a stove; breed animals; harvest honey without a sting.",
+      "title": "For Makers"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Brass, a mechanical arm, a deployer, steam.$(li)Mekanism steel, a metallurgic infuser, an energy cube.$(li)A tug on the river.",
+      "title": "Makers, Further On",
+      "advancement": "mashup:way/open1"
+    }
+  ]
+}

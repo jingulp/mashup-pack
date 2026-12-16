@@ -1,0 +1,8 @@
+name = "Advanced Stands MC 1.20.1 - 2.0.0 Forge"
+filename = "Advanced Stands MC 1.20.1 - 2.0.0 Forge.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/jingulp/mashup-pack/main/jars/advanced-stands-mc-1-20-1-2-0-0-forge.jar"
+hash-format = "sha256"
+hash = "eb0e73ddbfad586782cfc15ecc02298d0485e3683bd3c3471183d48d547473bd"

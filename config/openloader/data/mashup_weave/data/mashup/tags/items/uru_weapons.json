@@ -1,0 +1,29 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "mashup:mjolnir",
+      "required": false
+    },
+    {
+      "id": "mashup:stormbreaker",
+      "required": false
+    },
+    {
+      "id": "legends_superheroes:mjolnir",
+      "required": false
+    },
+    {
+      "id": "legends_superheroes:mjolnir_mcu",
+      "required": false
+    },
+    {
+      "id": "legends_superheroes:stormbreaker",
+      "required": false
+    },
+    {
+      "id": "legends_superheroes:stormbreaker_lit",
+      "required": false
+    }
+  ]
+}

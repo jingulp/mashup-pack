@@ -1,0 +1,41 @@
+{
+  "name": "First Spells",
+  "icon": "irons_spellbooks:scroll",
+  "category": "patchouli:mystic",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:scroll",
+      "text": "A $(item)scroll$() holds one spell. Use it and it casts once, then crumbles. Better to keep it: wizards' towers and huts, and the chests of old places, turn them up.",
+      "title": "Scrolls"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:inscription_table",
+      "text": "A book over two wooden slabs and fences. Set a spell book and a scroll in it and the spell is written into the book, to cast again and again. Take the scroll back out and the spell leaves with it.",
+      "title": "The Inscription Table"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:copper_spell_book",
+      "text": "Wear the book in its own slot ($(l)I$() opens the Curios slots). Then $(l)G$() casts the chosen spell, holding $(l)R$() shows the spell wheel, and $(l)Left Alt$() with the scroll wheel picks the next. Spells cost $(l)mana$(), the blue bar, which fills again by itself.",
+      "title": "The Book"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Every spell has a school: fire, ice, lightning, holy, ender, blood, evocation, nature, eldritch. Robes and staffs of a school make its spells stronger.$(br2)The first robes are $(l)Wandering Magician$() robes: leather armor and a pinch of $(item)arcane essence$(), for more mana. Robes take the armor slots a hero suit would.",
+      "title": "Schools"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Each wizard's tower is home to a wizard who won't share. Your Compass's silver thread finds a tower when the Long Way is ready for one.$(br2)The $(l)Acolyte$() moves into town once someone writes a spell into a book: Kamar-Taj's student sells ink and the day's scrolls.",
+      "title": "Where Magic Waits"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Iron's Spells' own guide book has every detail."
+    }
+  ],
+  "advancement": "mashup:way/open1"
+}

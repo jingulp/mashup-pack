@@ -1,0 +1,13 @@
+{
+  "name": "A Stand for Armor",
+  "icon": "advancedstands:armor_stand_wood",
+  "category": "patchouli:restore",
+  "sortnum": -1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Restoration Stands hold your armor, tools and weapons on display. A wooden one is just furniture.$(br2)The Weavers' stands, from copper up, slowly $(l)mend$() whatever they hold, and each of those costs an $(item)enchanted book with Mending$(). Start collecting them now: librarians, fishing and treasure chests.",
+      "title": "Restoration Stands"
+    }
+  ]
+}

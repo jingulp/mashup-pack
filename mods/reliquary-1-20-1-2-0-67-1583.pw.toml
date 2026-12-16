@@ -1,0 +1,8 @@
+name = "reliquary-1.20.1-2.0.67.1583"
+filename = "reliquary-1.20.1-2.0.67.1583.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/fQO83PId/versions/YZAdMtU3/reliquary-1.20.1-2.0.67.1583.jar"
+hash-format = "sha512"
+hash = "2012b219bae03782f788741c3661ced40057b349ab5aafd934d4adbac046122bb4d6689b805213c9200b251a36faa67f9c428a360c136368c2d78416e064ab23"

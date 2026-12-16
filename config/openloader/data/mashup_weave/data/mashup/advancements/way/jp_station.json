@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/build_act3",
+  "display": {
+    "icon": {
+      "item": "create:track_station"
+    },
+    "title": "All Aboard",
+    "description": "Build a train station within reach of JP's town.",
+    "frame": "goal",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

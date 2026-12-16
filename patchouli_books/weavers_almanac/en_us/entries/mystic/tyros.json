@@ -1,0 +1,19 @@
+{
+  "name": "The Echo of Tyros",
+  "icon": "irons_spellbooks:cinder_essence",
+  "category": "patchouli:mystic",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Where:$() $(l)The Citadel$(), a fortress in the Nether. Its armor piles are Ancient Knights asleep; break one and it wakes. Somewhere inside burns the Echo of Tyros, the First Flamebearer.",
+      "title": "Tyros"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)The fight:$() Fire, all of it: fire arrows, a scorching blast and hellfire raised from the floor. Fire Resistance, frost and ice magic, and robes against fire. Don't fight it standing in the flames.",
+      "title": "The Fight"
+    }
+  ],
+  "advancement": "mashup:way/open3"
+}

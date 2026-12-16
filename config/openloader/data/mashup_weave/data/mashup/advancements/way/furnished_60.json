@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/build_act4",
+  "display": {
+    "icon": {
+      "item": "minecraft:painting"
+    },
+    "title": "Nothing Left Bare",
+    "description": "Place sixty different pieces of furniture.",
+    "frame": "goal",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

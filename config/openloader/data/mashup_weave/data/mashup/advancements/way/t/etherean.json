@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "etherean": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "legendsmod:etherean"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "etherean"
+    ]
+  ]
+}

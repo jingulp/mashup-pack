@@ -1,0 +1,19 @@
+{
+  "name": "Sealing the Breach",
+  "icon": "rim:breach_charge",
+  "category": "patchouli:breach",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "rim:breach_charge",
+      "text": "The Breach Charge needs a Void Core, torn from the Ender Guardian."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Carry the charge down to the Breach on the ocean floor and set it. That is the end of the Weave's story, and of the Kaiju. Walk the town's shore the morning after.$(br2)Not before Act VI: until then the Breach is too strong, and a charge only sparks and dies.",
+      "title": "The End of It"
+    }
+  ],
+  "advancement": "mashup:path/act5"
+}

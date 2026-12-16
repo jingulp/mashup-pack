@@ -1,0 +1,32 @@
+{
+  "name": "Who the Usurpers Are",
+  "icon": "cataclysm:flame_eye",
+  "category": "patchouli:usurpers",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The Weavers left wardens to guard their work. Without the Weavers, the wardens went bad. Each took a Weaver $(l)Gift$() for itself and chained a dragon to guard its lair. Now they call themselves kings and tyrants, and the world's peoples tell stories about them.",
+      "title": "The Usurpers"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Each lair is found with an $(l)eye$(). Throw it like an Eye of Ender.$(li)Every eye needs a thread from another people: see each entry.$(li)Its captive is caged near it: you'll see it before the fight. Defeat the Usurper: the dragon goes free and you get its Gift back.",
+      "title": "How It Works"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Order, easiest first (see $(l)The Threat Ladder$()): Ancient Remnant and Netherite Monstrosity; Ignis, the Harbinger and the Ender Guardian; the Leviathan, Maledictus and the Queen; Scylla and the King."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Not every enemy is a Usurper. $(l)Kaiju$() come from the Breach. The $(l)gods$() of the Civilizations are summoned with cores. The $(l)Bedlam$() comes for you on thin nights. Each of those has a Gift too.",
+      "title": "Other Foes"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "And the $(l)Rogues' Gallery$() are something else entirely: villains from another world. They don't care about dragons. They want the Stones."
+    }
+  ],
+  "advancement": "mashup:path/act1"
+}

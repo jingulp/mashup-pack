@@ -1,0 +1,8 @@
+name = "wakanda-3.0"
+filename = "wakanda-3.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/5F9GsJSW/versions/sV2b33Lo/wakanda-3.0.jar"
+hash-format = "sha512"
+hash = "0dd27179b0c84bc7bb25dc4d8ee06616ae56ea63698dd3c84d5f4415a90c39ee2d6b8ddd019792244086d296ced3fbdc1f856da5b230ae28e2edf52d8ff9f49f"

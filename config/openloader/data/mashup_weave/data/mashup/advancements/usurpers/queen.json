@@ -1,0 +1,28 @@
+{
+  "parent": "mashup:usurpers/root",
+  "display": {
+    "icon": {
+      "item": "antarchy:queen_scale"
+    },
+    "title": "The Queen",
+    "description": "Free the captive Hobgobbler and reclaim the Gift Antling (its key: Almanac > Weaver Gifts). The underside of Thoraxis (ride a red ant through to Thoraxis; Antarchy's guide disk gives coordinates).",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "kill": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "antarchy:queen"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "mashup:usurper/queen",
+    "experience": 250
+  }
+}

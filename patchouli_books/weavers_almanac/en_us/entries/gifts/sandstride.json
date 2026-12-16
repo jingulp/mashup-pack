@@ -1,0 +1,15 @@
+{
+  "name": "Sandstride",
+  "icon": "minecraft:sand",
+  "category": "patchouli:gifts",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:sand",
+      "text": "You run 12% faster and jump higher. (passive)$(br2)$(l)Reclaimed from:$() The Ancient Remnant, Pharaoh of Dust",
+      "title": "Sandstride"
+    }
+  ],
+  "advancement": "mashup:path/act1"
+}

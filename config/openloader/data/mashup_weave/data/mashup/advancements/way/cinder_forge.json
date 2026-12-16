@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/mine_act3",
+  "display": {
+    "icon": {
+      "item": "minecraft:smithing_table"
+    },
+    "title": "Where the Smiths Worked",
+    "description": "Find the Cinder Forge, deep in the Nether's floor.",
+    "frame": "goal",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

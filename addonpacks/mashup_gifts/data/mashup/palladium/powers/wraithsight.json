@@ -1,0 +1,27 @@
+{
+  "name": "Wraithsight",
+  "icon": "minecraft:ender_eye",
+  "background": "minecraft:textures/block/soul_sand.png",
+  "abilities": {
+    "sight": {
+      "type": "palladium:command",
+      "commands": [
+        "effect give @s minecraft:night_vision 15 0 true"
+      ],
+      "last_tick_commands": [
+        "effect clear @s minecraft:night_vision"
+      ],
+      "conditions": {
+        "enabling": [
+          {
+            "type": "palladium:toggle",
+            "cooldown": 0
+          }
+        ]
+      },
+      "icon": "mashup:textures/gui/ability/wraithsight_sight.png",
+      "title": "Wraithsight: Sight",
+      "first_tick_commands": []
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "mekanism:enriching",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ],
+  "input": {
+    "ingredient": {
+      "item": "antarchy:deepslate_uranium_ore"
+    }
+  },
+  "output": {
+    "item": "antarchy:raw_uranium",
+    "count": 2
+  }
+}

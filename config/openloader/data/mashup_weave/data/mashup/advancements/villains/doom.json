@@ -1,0 +1,26 @@
+{
+  "parent": "mashup:villains/doom_lead",
+  "display": {
+    "icon": {
+      "item": "mashup:doom_spawn_egg"
+    },
+    "title": "Doom's Downfall",
+    "description": "Defeat Doctor Doom in Castle Doom and take back the Stones. His Latverian Sorcery passes to you (Almanac > Weaver Gifts for its key).",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "function": "mashup:villain/doom",
+    "experience": 1050,
+    "loot": [
+      "mashup:rewards/crate_doom"
+    ]
+  }
+}

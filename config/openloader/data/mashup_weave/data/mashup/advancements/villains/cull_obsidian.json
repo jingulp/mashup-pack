@@ -1,0 +1,22 @@
+{
+  "parent": "mashup:villains/root",
+  "display": {
+    "icon": {
+      "item": "mashup:cull_obsidian_spawn_egg"
+    },
+    "title": "Cull Obsidian",
+    "description": "Defeat Cull Obsidian of the Black Order.",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 200
+  }
+}

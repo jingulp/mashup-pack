@@ -1,0 +1,21 @@
+{
+  "name": "Emberheart",
+  "icon": "minecraft:blaze_powder",
+  "background": "minecraft:textures/block/magma.png",
+  "abilities": {
+    "fireproof": {
+      "type": "palladium:damage_immunity",
+      "damage_sources": [
+        "minecraft:is_fire"
+      ],
+      "icon": "mashup:textures/gui/ability/emberheart_fireproof.png",
+      "title": "Emberheart: Fireproof"
+    },
+    "burning_fists": {
+      "type": "palladium:fire_aspect",
+      "time": 4,
+      "icon": "mashup:textures/gui/ability/emberheart_burning_fists.png",
+      "title": "Emberheart: Burning Fists"
+    }
+  }
+}

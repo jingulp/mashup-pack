@@ -1,0 +1,8 @@
+name = "roadweaver-forge-2.3.2-1.20.1"
+filename = "roadweaver-forge-2.3.2-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/6jk8Pote/versions/P3MGw68X/roadweaver-forge-2.3.2-1.20.1.jar"
+hash-format = "sha512"
+hash = "1ddb9fd7fa03fc0f6c8eaa090ba79859e009a7864a1bd9bf32daedd57977b2730a7edcf62992cbdb6970c551ca1dbd3445b3642d8b0540b696248c8c8145c9b3"

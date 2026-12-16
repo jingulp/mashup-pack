@@ -1,0 +1,36 @@
+{
+  "name": "Pym Particles",
+  "icon": "mashup:pym_particles",
+  "category": "patchouli:workshops",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Pym Particles change the distance between atoms. Make them with Stark's accelerator from Antarchy's $(item)Antimetal$(), four at a time.",
+      "title": "Pym Particles"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:pym_belt",
+      "text": "$(l)Use:$() shrink to the size of an ant, with the punch of a full-grown fist, or come back to normal.$(br)$(l)Crouch-use:$() grow into Giant-Man (more reach, more health, hungry work), or, already small, keep shrinking until you fall between the atoms into $(l)Thoraxis$(), Antarchy's insect world. Use the belt there to come home."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Every change away from normal size burns one particle."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:ant_man_helmet",
+      "text": "Pym's helmet speaks to insects. Antarchy's $(l)ants and termites$() won't turn on you; they follow you and swarm whatever you fight. Shrunk, right-click an ant to ride it: it goes where you look while you walk forward."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:heroes/pym_belt"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:heroes/ant_man_helmet"
+    }
+  ],
+  "advancement": "mashup:path/act3"
+}

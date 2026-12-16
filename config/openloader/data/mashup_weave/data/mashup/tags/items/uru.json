@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "mashup:uru_ingot",
+      "required": false
+    },
+    {
+      "id": "legends_superheroes:uru_ingot",
+      "required": false
+    }
+  ]
+}

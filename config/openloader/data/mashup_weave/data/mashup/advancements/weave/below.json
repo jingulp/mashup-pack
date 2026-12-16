@@ -1,0 +1,22 @@
+{
+  "parent": "mashup:weave/titanium",
+  "display": {
+    "icon": {
+      "item": "alpha_below:ruby"
+    },
+    "title": "The Old World",
+    "description": "Break through the Petrified Cobblestone deep underground and fall into the World Below.",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "b": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "alpha_below:alpha_world"
+      }
+    }
+  }
+}

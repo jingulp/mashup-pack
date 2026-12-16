@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/build_act4",
+  "display": {
+    "icon": {
+      "item": "minecraft:chiseled_stone_bricks"
+    },
+    "title": "A Block for Everything",
+    "description": "Place four hundred different kinds of block.",
+    "frame": "goal",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

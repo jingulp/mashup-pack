@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "antarchy:titanium_ingot",
+      "required": false
+    },
+    {
+      "id": "legendsmod:titanium_ingot",
+      "required": false
+    },
+    {
+      "id": "sym_industries:titanium_ingot",
+      "required": false
+    }
+  ]
+}

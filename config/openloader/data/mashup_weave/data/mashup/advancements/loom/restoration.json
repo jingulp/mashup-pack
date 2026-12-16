@@ -1,0 +1,59 @@
+{
+  "parent": "mashup:loom/root",
+  "display": {
+    "icon": {
+      "item": "advancedstands:armor_stand_copper"
+    },
+    "title": "The Weavers' Art",
+    "description": "Craft a Restoration Stand. Every tier that mends gear costs a Mending book.",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "sarmor": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "advancedstands:armor_stand_copper"
+            ]
+          }
+        ]
+      }
+    },
+    "stool": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "advancedstands:tool_stand_copper"
+            ]
+          }
+        ]
+      }
+    },
+    "sweapon": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "advancedstands:weapon_stand_copper"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "sarmor",
+      "stool",
+      "sweapon"
+    ]
+  ]
+}

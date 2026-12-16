@@ -1,0 +1,140 @@
+{
+  "type": "minecraft:advancement_reward",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:green_shulker_box",
+          "functions": [
+            {
+              "function": "minecraft:set_name",
+              "name": {
+                "text": "Oscorp Tower: Builder's Crate",
+                "italic": false,
+                "color": "gold"
+              }
+            },
+            {
+              "function": "minecraft:set_lore",
+              "lore": [
+                {
+                  "text": "What the lair was built from. Build something better.",
+                  "italic": true,
+                  "color": "gray"
+                }
+              ]
+            },
+            {
+              "function": "minecraft:set_contents",
+              "type": "minecraft:shulker_box",
+              "entries": [
+                {
+                  "type": "minecraft:item",
+                  "name": "minecraft:white_concrete",
+                  "functions": [
+                    {
+                      "function": "minecraft:set_count",
+                      "count": 64
+                    }
+                  ]
+                },
+                {
+                  "type": "minecraft:item",
+                  "name": "minecraft:white_concrete",
+                  "functions": [
+                    {
+                      "function": "minecraft:set_count",
+                      "count": 64
+                    }
+                  ]
+                },
+                {
+                  "type": "minecraft:item",
+                  "name": "minecraft:stone",
+                  "functions": [
+                    {
+                      "function": "minecraft:set_count",
+                      "count": 64
+                    }
+                  ]
+                },
+                {
+                  "type": "minecraft:item",
+                  "name": "minecraft:stone",
+                  "functions": [
+                    {
+                      "function": "minecraft:set_count",
+                      "count": 64
+                    }
+                  ]
+                },
+                {
+                  "type": "minecraft:item",
+                  "name": "minecraft:light_blue_stained_glass",
+                  "functions": [
+                    {
+                      "function": "minecraft:set_count",
+                      "count": 64
+                    }
+                  ]
+                },
+                {
+                  "type": "minecraft:item",
+                  "name": "minecraft:light_blue_stained_glass",
+                  "functions": [
+                    {
+                      "function": "minecraft:set_count",
+                      "count": 64
+                    }
+                  ]
+                },
+                {
+                  "type": "minecraft:item",
+                  "name": "minecraft:polished_diorite",
+                  "functions": [
+                    {
+                      "function": "minecraft:set_count",
+                      "count": 64
+                    }
+                  ]
+                },
+                {
+                  "type": "minecraft:item",
+                  "name": "minecraft:polished_diorite",
+                  "functions": [
+                    {
+                      "function": "minecraft:set_count",
+                      "count": 64
+                    }
+                  ]
+                },
+                {
+                  "type": "minecraft:item",
+                  "name": "minecraft:glass",
+                  "functions": [
+                    {
+                      "function": "minecraft:set_count",
+                      "count": 64
+                    }
+                  ]
+                },
+                {
+                  "type": "minecraft:item",
+                  "name": "minecraft:glass",
+                  "functions": [
+                    {
+                      "function": "minecraft:set_count",
+                      "count": 64
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

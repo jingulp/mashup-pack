@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "R": {
+      "item": "cataclysm:ancient_metal_ingot"
+    },
+    "n": {
+      "item": "cataclysm:koboleton_bone"
+    },
+    "W": {
+      "tag": "mashup:loom/alloy"
+    }
+  },
+  "pattern": [
+    "RWR",
+    "nnn",
+    "RnR"
+  ],
+  "result": {
+    "item": "cataclysm:bone_reptile_chestplate"
+  }
+}

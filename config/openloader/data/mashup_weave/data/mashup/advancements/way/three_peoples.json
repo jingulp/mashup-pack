@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/explore_act2",
+  "display": {
+    "icon": {
+      "item": "civilizations:greece_coin"
+    },
+    "title": "Three Peoples",
+    "description": "Stand in three of the five peoples' cities.",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

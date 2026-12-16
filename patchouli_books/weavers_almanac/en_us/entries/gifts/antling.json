@@ -1,0 +1,15 @@
+{
+  "name": "Antling",
+  "icon": "antarchy:queen_scale",
+  "category": "patchouli:gifts",
+  "sortnum": 9,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "antarchy:queen_scale",
+      "text": "Toggle: shrink to the size of an ant. Fit anywhere, be seen by nobody.$(br2)$(l)Reclaimed from:$() The Queen, Exile of Elythia",
+      "title": "Antling"
+    }
+  ],
+  "advancement": "mashup:path/act1"
+}

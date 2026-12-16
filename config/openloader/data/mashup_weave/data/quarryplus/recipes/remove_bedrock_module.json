@@ -1,0 +1,39 @@
+{
+  "type": "quarryplus:workbench_recipe",
+  "conditions": [
+    {
+      "type": "quarryplus:machine_enabled",
+      "value": "remove_bedrock_module"
+    }
+  ],
+  "energy": 640000.0,
+  "ingredients": [
+    {
+      "count": 8,
+      "tag": "forge:ingots/refined_obsidian"
+    },
+    {
+      "count": 16,
+      "tag": "forge:storage_blocks/diamond"
+    },
+    {
+      "type": "quarryplus:enchantment_ingredient",
+      "checkDamage": false,
+      "checkOtherTags": false,
+      "count": 1,
+      "enchantments": [
+        {
+          "id": "minecraft:silk_touch",
+          "level": 1
+        }
+      ],
+      "item": "minecraft:diamond_pickaxe"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "item": "quarryplus:remove_bedrock_module"
+  },
+  "showInJEI": true,
+  "subType": "default"
+}

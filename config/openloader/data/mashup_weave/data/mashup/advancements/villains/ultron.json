@@ -1,0 +1,26 @@
+{
+  "parent": "mashup:villains/ultron_lead",
+  "display": {
+    "icon": {
+      "item": "mashup:ultron_spawn_egg"
+    },
+    "title": "No Strings",
+    "description": "Defeat Ultron in his Foundry.",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "function": "mashup:villain/ultron",
+    "experience": 750,
+    "loot": [
+      "mashup:rewards/crate_ultron"
+    ]
+  }
+}

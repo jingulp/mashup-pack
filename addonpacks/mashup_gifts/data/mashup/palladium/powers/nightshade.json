@@ -1,0 +1,27 @@
+{
+  "name": "Nightshade",
+  "icon": "antarchy:nightmare_scale",
+  "background": "minecraft:textures/block/black_concrete.png",
+  "abilities": {
+    "fade": {
+      "type": "palladium:command",
+      "commands": [
+        "effect give @s minecraft:invisibility 3 0 true"
+      ],
+      "last_tick_commands": [
+        "effect clear @s minecraft:invisibility"
+      ],
+      "conditions": {
+        "enabling": [
+          {
+            "type": "palladium:toggle",
+            "cooldown": 100
+          }
+        ]
+      },
+      "icon": "mashup:textures/gui/ability/nightshade_fade.png",
+      "title": "Nightshade: Fade",
+      "first_tick_commands": []
+    }
+  }
+}

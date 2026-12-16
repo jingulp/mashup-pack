@@ -1,0 +1,37 @@
+{
+  "name": "River Freight",
+  "icon": "littlelogistics:tug",
+  "category": "patchouli:loom",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "littlelogistics:tug",
+      "text": "A $(item)Steam Tug$() burns furnace fuel and pulls a line of barges along any water deep enough to float in: rivers, canals, the coast. It drives a Create $(item)propeller$(), so a press comes first.",
+      "title": "River Freight"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Chain barges behind the tug with a $(item)Vehicle Chain$(): use it on one, then the next.$(li)Mark the way with a $(item)Tug Route$(): use it on the water at each bend, then put it in the tug.",
+      "title": "Setting It Going"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Docks on the bank hold the line still while hoppers fill or empty the barges and refuel the tug. A $(item)Rapid Hopper$() works faster; a Pretty Pipes speed module can stand in for its redstone block. A $(item)fishing barge$() in the line fishes as it goes, the town's Angler's fish among the catch."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Barges and chains turn up in shipwreck chests and fishing huts. A tug only now and then.$(li)$(item)Chest$(), $(item)Fluid Tank$() and $(item)Seater$() barges carry what their names say.$(li)An $(item)Auto-Fishing Barge$() fishes wherever the line goes.$(li)An $(item)Energy Tug$() runs on power from a charger instead of fuel.",
+      "title": "Barges"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Run a chest barge through one of the five peoples' cities and they trade with it: up to eight lots a day for each city, of what it wants, for its coin (the Nordic hall pays emeralds). Spend the coin at the city's stall.$(li)Egypt: wheat, cane, gold.$(li)Rome: stone bricks, iron, glass.$(li)Greece: honey, wool, books.",
+      "title": "Trade Runs"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)China: string, bamboo, cabbage.$(li)The North: oak logs, leather, cod."
+    }
+  ]
+}

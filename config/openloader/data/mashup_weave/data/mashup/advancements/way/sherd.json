@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/explore",
+  "display": {
+    "icon": {
+      "item": "minecraft:brush"
+    },
+    "title": "Respecting the Remnants",
+    "description": "Brush a pottery sherd out of suspicious sand or gravel.",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

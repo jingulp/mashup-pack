@@ -1,0 +1,11 @@
+{
+  "type": "reliquary:inject_loot",
+  "conditions": [
+    {
+      "condition": "forge:loot_table_id",
+      "loot_table_id": "antarchy:chests/underside_ruins/treasure"
+    }
+  ],
+  "loot_table": "mashup:inject/antarchy_castle",
+  "loot_table_to_inject_into": "antarchy:chests/underside_ruins/treasure"
+}

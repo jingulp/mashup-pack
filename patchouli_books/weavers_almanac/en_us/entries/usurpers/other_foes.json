@@ -1,0 +1,18 @@
+{
+  "name": "Kaiju, Gods, Bedlam",
+  "icon": "rim:kaiju_tooth",
+  "category": "patchouli:usurpers",
+  "sortnum": 20,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Kaiju$(): any Kaiju killed returns $(l)Drift Blood$().$(br2)$(l)Civilization gods$(): summoned with that god's Core, made from the city's Core and an offering it likes: bones for Anubis, ham for Artemis, Lucky Blocks for Loki, warp dust for Mercury, blaze burners for Wukong. Defeat one to reclaim $(l)Godspark$().",
+      "title": "Lesser Gifts"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)The Bedlam$(): destroy one to reclaim $(l)Nightshade$(). It smashes torches and lanterns; in a lit $(l)Bat-Signal$()'s reach it burns."
+    }
+  ],
+  "advancement": "mashup:path/act1"
+}

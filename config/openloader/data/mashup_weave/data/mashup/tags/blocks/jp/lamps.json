@@ -1,0 +1,257 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "minecraft:lantern",
+      "required": false
+    },
+    {
+      "id": "minecraft:soul_lantern",
+      "required": false
+    },
+    {
+      "id": "minecraft:sea_lantern",
+      "required": false
+    },
+    {
+      "id": "minecraft:redstone_lamp",
+      "required": false
+    },
+    {
+      "id": "minecraft:shroomlight",
+      "required": false
+    },
+    {
+      "id": "minecraft:glowstone",
+      "required": false
+    },
+    {
+      "id": "minecraft:end_rod",
+      "required": false
+    },
+    {
+      "id": "minecraft:pearlescent_froglight",
+      "required": false
+    },
+    {
+      "id": "minecraft:verdant_froglight",
+      "required": false
+    },
+    {
+      "id": "minecraft:ochre_froglight",
+      "required": false
+    },
+    {
+      "id": "projectred_illumination:black_illumar_lamp",
+      "required": false
+    },
+    {
+      "id": "projectred_illumination:black_inverted_illumar_lamp",
+      "required": false
+    },
+    {
+      "id": "projectred_illumination:blue_illumar_lamp",
+      "required": false
+    },
+    {
+      "id": "projectred_illumination:blue_inverted_illumar_lamp",
+      "required": false
+    },
+    {
+      "id": "projectred_illumination:brown_illumar_lamp",
+      "required": false
+    },
+    {
+      "id": "projectred_illumination:brown_inverted_illumar_lamp",
+      "required": false
+    },
+    {
+      "id": "projectred_illumination:cyan_illumar_lamp",
+      "required": false
+    },
+    {
+      "id": "projectred_illumination:cyan_inverted_illumar_lamp",
+      "required": false
+    },
+    {
+      "id": "projectred_illumination:gray_illumar_lamp",
+      "required": false
+    },
+    {
+      "id": "projectred_illumination:gray_inverted_illumar_lamp",
+      "required": false
+    },
+    {
+      "id": "projectred_illumination:green_illumar_lamp",
+      "required": false
+    },
+    {
+      "id": "projectred_illumination:green_inverted_illumar_lamp",
+      "required": false
+    },
+    {
+      "id": "projectred_illumination:illumar_smart_lamp",
+      "required": false
+    },
+    {
+      "id": "projectred_illumination:light_blue_illumar_lamp",
+      "required": false
+    },
+    {
+      "id": "projectred_illumination:light_blue_inverted_illumar_lamp",
+      "required": false
+    },
+    {
+      "id": "projectred_illumination:light_gray_illumar_lamp",
+      "required": false
+    },
+    {
+      "id": "projectred_illumination:light_gray_inverted_illumar_lamp",
+      "required": false
+    },
+    {
+      "id": "projectred_illumination:lime_illumar_lamp",
+      "required": false
+    },
+    {
+      "id": "projectred_illumination:lime_inverted_illumar_lamp",
+      "required": false
+    },
+    {
+      "id": "projectred_illumination:magenta_illumar_lamp",
+      "required": false
+    },
+    {
+      "id": "projectred_illumination:magenta_inverted_illumar_lamp",
+      "required": false
+    },
+    {
+      "id": "projectred_illumination:orange_illumar_lamp",
+      "required": false
+    },
+    {
+      "id": "projectred_illumination:orange_inverted_illumar_lamp",
+      "required": false
+    },
+    {
+      "id": "projectred_illumination:pink_illumar_lamp",
+      "required": false
+    },
+    {
+      "id": "projectred_illumination:pink_inverted_illumar_lamp",
+      "required": false
+    },
+    {
+      "id": "projectred_illumination:purple_illumar_lamp",
+      "required": false
+    },
+    {
+      "id": "projectred_illumination:purple_inverted_illumar_lamp",
+      "required": false
+    },
+    {
+      "id": "projectred_illumination:red_illumar_lamp",
+      "required": false
+    },
+    {
+      "id": "projectred_illumination:red_inverted_illumar_lamp",
+      "required": false
+    },
+    {
+      "id": "projectred_illumination:white_illumar_lamp",
+      "required": false
+    },
+    {
+      "id": "projectred_illumination:white_inverted_illumar_lamp",
+      "required": false
+    },
+    {
+      "id": "projectred_illumination:yellow_illumar_lamp",
+      "required": false
+    },
+    {
+      "id": "projectred_illumination:yellow_inverted_illumar_lamp",
+      "required": false
+    },
+    {
+      "id": "refurbished_furniture:black_lamp",
+      "required": false
+    },
+    {
+      "id": "refurbished_furniture:blue_lamp",
+      "required": false
+    },
+    {
+      "id": "refurbished_furniture:brown_lamp",
+      "required": false
+    },
+    {
+      "id": "refurbished_furniture:cyan_lamp",
+      "required": false
+    },
+    {
+      "id": "refurbished_furniture:dark_ceiling_light",
+      "required": false
+    },
+    {
+      "id": "refurbished_furniture:gray_lamp",
+      "required": false
+    },
+    {
+      "id": "refurbished_furniture:green_lamp",
+      "required": false
+    },
+    {
+      "id": "refurbished_furniture:light_blue_lamp",
+      "required": false
+    },
+    {
+      "id": "refurbished_furniture:light_ceiling_light",
+      "required": false
+    },
+    {
+      "id": "refurbished_furniture:light_gray_lamp",
+      "required": false
+    },
+    {
+      "id": "refurbished_furniture:lime_lamp",
+      "required": false
+    },
+    {
+      "id": "refurbished_furniture:magenta_lamp",
+      "required": false
+    },
+    {
+      "id": "refurbished_furniture:orange_lamp",
+      "required": false
+    },
+    {
+      "id": "refurbished_furniture:pink_lamp",
+      "required": false
+    },
+    {
+      "id": "refurbished_furniture:purple_lamp",
+      "required": false
+    },
+    {
+      "id": "refurbished_furniture:red_lamp",
+      "required": false
+    },
+    {
+      "id": "refurbished_furniture:white_lamp",
+      "required": false
+    },
+    {
+      "id": "refurbished_furniture:yellow_lamp",
+      "required": false
+    },
+    {
+      "id": "mashup:loomstone",
+      "required": false
+    },
+    {
+      "id": "mashup:loomstone_bricks",
+      "required": false
+    }
+  ]
+}

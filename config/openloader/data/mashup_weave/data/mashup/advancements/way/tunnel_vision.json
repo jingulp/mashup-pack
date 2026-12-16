@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/mine_act4",
+  "display": {
+    "icon": {
+      "item": "mashup:resonant_pickaxe"
+    },
+    "title": "Tunnel Vision",
+    "description": "Wear a Resonant Pickaxe half down.",
+    "frame": "goal",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

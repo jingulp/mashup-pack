@@ -1,0 +1,32 @@
+{
+  "type": "create:crushing",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "irons_spellbooks"
+    }
+  ],
+  "processingTime": 150,
+  "ingredients": [
+    {
+      "item": "irons_spellbooks:scroll"
+    }
+  ],
+  "results": [
+    {
+      "item": "irons_spellbooks:arcane_essence"
+    },
+    {
+      "item": "irons_spellbooks:arcane_essence",
+      "chance": 0.5
+    },
+    {
+      "item": "minecraft:paper",
+      "chance": 0.5
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Ignis",
+  "icon": "cataclysm:flame_eye",
+  "category": "patchouli:usurpers",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "cataclysm:flame_eye",
+      "text": "A blacksmith-king who forged a crown from dragonfire. He keeps a Monstrous Nightmare chained in his arena to stoke the flames.",
+      "title": "Ignis"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Where:$() Burning Arena in the Nether. Flame Eye (needs a Monstrous Nightmare scale).$(br2)$(l)Captive:$() Monstrous Nightmare$(br)$(l)Gift:$() Emberheart (see Weaver Gifts)",
+      "title": "Lair"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "He heals by the blows he lands, so don't trade hits with him. Like every Cataclysm boss he can only lose so much health a second: a steady fight does more than a burst. His arena is in the Nether: bring Fire Resistance, and Act III gear (netherite or steel, Protection III).",
+      "title": "The Fight"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "cataclysm:flame_eye",
+      "text": "The eye that finds this lair."
+    }
+  ],
+  "advancement": "mashup:path/act2"
+}

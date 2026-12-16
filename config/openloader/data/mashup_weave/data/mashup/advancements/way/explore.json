@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/root",
+  "display": {
+    "icon": {
+      "item": "minecraft:compass"
+    },
+    "title": "Explorers",
+    "description": "Walk the roads to the cities, the roosts and the places at the edge of the map.",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

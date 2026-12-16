@@ -1,0 +1,19 @@
+{
+  "display": {
+    "icon": {
+      "item": "mashup:infinity_gauntlet"
+    },
+    "title": "The Rogues' Gallery",
+    "description": "Six villains came through the Breach, hunting six Stones. Each is found its own way: read the Almanac.",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false,
+    "background": "minecraft:textures/block/purpur_block.png"
+  },
+  "criteria": {
+    "start": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

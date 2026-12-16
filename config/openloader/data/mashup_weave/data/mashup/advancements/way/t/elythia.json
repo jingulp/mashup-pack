@@ -1,0 +1,15 @@
+{
+  "criteria": {
+    "to": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "antarchy:elythia"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "to"
+    ]
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:stonecutting",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "civilizations"
+    }
+  ],
+  "ingredient": {
+    "tag": "create:stone_types/limestone"
+  },
+  "result": "civilizations:limestone",
+  "count": 1
+}

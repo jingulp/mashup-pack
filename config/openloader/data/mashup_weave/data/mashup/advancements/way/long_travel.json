@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/explore_act4",
+  "display": {
+    "icon": {
+      "item": "create:track_station"
+    },
+    "title": "Riding the Rails",
+    "description": "Travel a long way by train.",
+    "frame": "goal",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "parent": "mashup:villains/ultron",
+  "display": {
+    "icon": {
+      "item": "mashup:space_stone"
+    },
+    "title": "All Six",
+    "description": "Hold all six Stones at once. Then use the Space Stone.",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "time_stone": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mashup:time_stone"
+            ]
+          }
+        ]
+      }
+    },
+    "mind_stone": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mashup:mind_stone"
+            ]
+          }
+        ]
+      }
+    },
+    "reality_stone": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mashup:reality_stone"
+            ]
+          }
+        ]
+      }
+    },
+    "space_stone": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mashup:space_stone"
+            ]
+          }
+        ]
+      }
+    },
+    "power_stone": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mashup:power_stone"
+            ]
+          }
+        ]
+      }
+    },
+    "soul_stone": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mashup:soul_stone"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

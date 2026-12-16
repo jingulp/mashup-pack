@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "cataclysm:lionfish",
+      "required": false
+    },
+    {
+      "id": "cataclysm:amethyst_crab_meat",
+      "required": false
+    },
+    {
+      "id": "antarchy:kraken_tentacle",
+      "required": false
+    },
+    {
+      "id": "legendsmod:shark_raw",
+      "required": false
+    }
+  ]
+}

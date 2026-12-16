@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "forge:ingots/osmium"
+    },
+    {
+      "tag": "forge:ingots/osmium"
+    },
+    {
+      "item": "projectred_core:electrotine_dust"
+    }
+  ],
+  "result": {
+    "item": "legends_superheroes:palladium_core",
+    "count": 1
+  }
+}

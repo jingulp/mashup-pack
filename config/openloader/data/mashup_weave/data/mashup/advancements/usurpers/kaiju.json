@@ -1,0 +1,28 @@
+{
+  "parent": "mashup:usurpers/root",
+  "display": {
+    "icon": {
+      "item": "rim:kaiju_tooth"
+    },
+    "title": "Drift Blood",
+    "description": "Kill any Kaiju that comes out of the Breach. Reclaims the Gift Drift Blood (its key: Almanac > Weaver Gifts).",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "kill": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "#mashup:kaiju"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "mashup:usurper/kaiju",
+    "experience": 100
+  }
+}

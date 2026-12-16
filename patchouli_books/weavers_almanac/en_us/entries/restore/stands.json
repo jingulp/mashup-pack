@@ -1,0 +1,44 @@
+{
+  "name": "Restoration Stands",
+  "icon": "advancedstands:armor_stand_netherite",
+  "category": "patchouli:restore",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Stands hold your armor, tools and weapons, and from copper up they slowly $(l)mend$() what they hold. Mending is the Weavers' art, so every tier that mends costs an $(item)enchanted book with Mending$(): five books for one netherite stand, fifteen for a full set.$(br2)Wood stands are decoration only.",
+      "title": "Stands"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "advancedstands:armor_stand_copper_upgrade",
+      "text": "Copper: Jaeger plating and an anvil."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "advancedstands:armor_stand_iron_upgrade",
+      "text": "Iron: Antarchy titanium and a Jaeger repair kit."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "advancedstands:armor_stand_gold_upgrade",
+      "text": "Gold: Below rubies and a Kaiju tooth."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "advancedstands:armor_stand_diamond_upgrade",
+      "text": "Diamond: Ancient Metal and a Bloop heart."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "advancedstands:armor_stand_netherite_upgrade",
+      "text": "Netherite: Ignitium and the Antarchy Queen's scale."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Mending books come from librarians, fishing, Voyager shrines in the World Below, and treasure chests. No machine or talisman can make one.",
+      "title": "Finding Mending"
+    }
+  ],
+  "advancement": "mashup:way/open1"
+}

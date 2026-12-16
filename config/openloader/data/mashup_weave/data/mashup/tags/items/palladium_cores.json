@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "mashup:palladium_core",
+      "required": false
+    },
+    {
+      "id": "legends_superheroes:palladium_core",
+      "required": false
+    }
+  ]
+}

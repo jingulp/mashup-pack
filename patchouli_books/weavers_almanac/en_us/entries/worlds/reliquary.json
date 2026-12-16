@@ -1,0 +1,38 @@
+{
+  "name": "Relics",
+  "icon": "reliquary:mob_charm_fragment",
+  "category": "patchouli:worlds",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Monsters carry odd parts: a $(item)Zombie Heart$(), a $(item)Rib Bone$(), a $(item)Bat Wing$(), a $(item)Slime Pearl$(). Keep them. $(l)Reliquary$() makes them into relics, and Cataclysm treasure chests and Lucky Blocks sometimes hold a finished one.",
+      "title": "Relics"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(item)Hunter's Handgun$(): a pistol built from a barrel, grip and hammer assembly; it fires magazines you make.$(li)$(item)Phoenix Down$(): carried, it saves you from one death.$(li)$(item)Sojourner's Staff$(): places your torches from afar.$(li)$(item)Harvest Rod$(): bonemeal and harvest from a distance.",
+      "title": "Worth Making"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Look any of them up with R in the item list for its recipe."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "reliquary:rending_gale",
+      "text": "The wind drifts anyone flying under open sky. Hold a $(item)Rending Gale$() and it can't: the wind is yours. Fly with it at your back and it carries you; turn into it and it lets you be."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Reliquary's $(item)Apothecary Mortar$() grinds two or three things into a potion's essence. Beyond the old list it takes the world's own: tomatoes, cabbage, onions, rice and ham from the kitchen; venison, crab meat and kraken tentacle; a ruby; cinder flour; a nightmare scale. Two that share an effect brew it.",
+      "title": "The Mortar"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Not every part has to become a relic. A $(item)Molten Core$() does for cinder flour in a Create blaze cake. A $(item)Nebulous Heart$() and an amethyst shard in a mixer make four warp dust. $(item)Fertile Essence$() with dirt, straw and bone meal makes two organic compost.",
+      "title": "Spare Parts"
+    }
+  ],
+  "advancement": "mashup:way/open2"
+}

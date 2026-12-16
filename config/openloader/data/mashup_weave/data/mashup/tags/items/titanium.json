@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#forge:ingots/titanium",
+      "required": false
+    },
+    {
+      "id": "antarchy:titanium_ingot",
+      "required": false
+    },
+    {
+      "id": "sym_industries:titanium_ingot",
+      "required": false
+    },
+    {
+      "id": "legendsmod:titanium_ingot",
+      "required": false
+    },
+    {
+      "id": "palladium:titanium_ingot",
+      "required": false
+    }
+  ]
+}

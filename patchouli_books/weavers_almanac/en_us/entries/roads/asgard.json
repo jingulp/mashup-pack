@@ -1,0 +1,94 @@
+{
+  "name": "The Asgard Road",
+  "icon": "minecraft:lightning_rod",
+  "category": "patchouli:roads",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The storm: thunderclaps, lightning on call, flight with an axe or hammer in hand, and the Bifrost home.$(br2)Bench: $(l)The Asgardian Anvil$().",
+      "title": "Asgard"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Mead of Asgard$(): One more heart, and you are harder to knock back.$(br)$(li)Warriors' Training: Axes hit harder in your hands (+2.5).",
+      "title": "Step 0"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Thunderclap$(): A road key: a clap that throws foes back (3 damage; 5 in a storm).$(br)$(li)Battle Cry: A road key: you and every player within 8 blocks get Strength and Resistance for 10 seconds.",
+      "title": "Step I"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Asgardian Steel: A superheated Mixer: two iron, a gold, a blaze powder. Anyone can make it. (Made on Create's machines: the bench's How? plays the build.)",
+      "title": "Step II",
+      "advancement": "mashup:path/act1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Storm Shard: An amethyst shard charged under a Tesla Coil (20,000 FE). Anyone can make it. (Made on Create's machines: the bench's How? plays the build.)$(br)$(l)Storm Rune$(): Call Lightning (a road key) on the spot you look at, under open sky: 6 damage. Under a roof it arcs from your hand: 4.$(br)$(li)Child of the Storm: Lightning can't hurt you.",
+      "advancement": "mashup:path/act1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Bifrost Gate: Heimdall's gate, for the whole team: Bifrost Shards bring anyone home to it, and later it sends you out to runestones (free when an Asgardian works it or Create turns it, a shard otherwise).$(br)$(li)Bifrost Shards: Hand them out: anyone can use one under open sky to ride the Bifrost home to the Gate, with whoever stands beside them.",
+      "advancement": "mashup:path/act1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Casket of Ancient Winters: Odin's casket. Around you, still water freezes to ice and still lava to obsidian (a bridge, a way across the Nether), and every creature within 6 blocks is frozen and slowed. 48 uses; anyone can use it. A frozen core (draugr carry them) is its heart.",
+      "title": "Step III",
+      "advancement": "mashup:path/act2"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Jarnbjorn$(): Thor's axe before the hammer. Flight (jump twice) while you hold it, Mjolnir or Stormbreaker; slow at first, and only a thunderstorm can't push you about.",
+      "advancement": "mashup:path/act2"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Bifrost Call$(): Bifrost (a road key): home to your Anvil from open sky, once every 5 minutes.$(br)$(li)Asgardian Healing Stone: The Soul Forge's healing table, for the base: whoever stands on it mends (Regeneration I). Anyone can use it.",
+      "title": "Step IV",
+      "advancement": "mashup:path/act3"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Bifrost Runestones: Set one anywhere (name it in an anvil first): the Bifrost Gate can send the whole team there. Warp dust, the waystones' own, tunes the stone.$(br)$(li)Storm-Caller: Crouch and Call Lightning: a thunderstorm rolls in for two minutes (every 30 minutes).",
+      "advancement": "mashup:path/act3"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Uru: Forged with a star's heat under a mountain's weight: a superheated Basin under a Press makes the billet; a line of Press, Spout and Deployer hammers it into two ingots. (Made on Create's machines: the bench's How? plays the build.)$(br)$(l)Worthy$(): Mjolnir and Stormbreaker answer you: a blow with either may bring the lightning down (+4).",
+      "title": "Step V",
+      "advancement": "mashup:path/act4"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Storm-Born: In a thunderstorm you are stronger and quicker.",
+      "advancement": "mashup:path/act4"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Godblast$(): A road key: the whole storm at once, all around you. 14 damage within 8 blocks.$(br)$(li)The Odinsleep: Once a Minecraft day, a killing blow leaves you standing instead.",
+      "title": "Step VI",
+      "advancement": "mashup:path/act5"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Asgardian Steel$(): a superheated mixer: two iron, a gold, a blaze powder. Or Mekanism's Metallurgic Infuser: two iron in gold.$(br)$(li)$(l)Storm Shard$(): an amethyst shard charged on a Tesla coil with 20,000 FE.",
+      "title": "Parts and Add-ons",
+      "advancement": "mashup:path/act1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Uru Billet$(): a Basin over a superheated Blaze Burner, under a Mechanical Press: a netherite ingot, two storm shards, two Asgardian steel and 1,000 mB of lava. Then Press, Spout (water), Deployer (a Lightning Bottle), Press, twice round: two Uru ingots.$(br2)$(li)$(l)Dwarven Crucible$(): for Jarnbjorn and Worthy. Mechanical Crafters: gold, a storm shard, Asgardian steel, a basin, a blaze burner.",
+      "advancement": "mashup:path/act1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Set an add-on within 4 blocks of your bench. Benches and add-ons are big: with no room they stay packed in a crate.",
+      "advancement": "mashup:path/act1"
+    }
+  ]
+}

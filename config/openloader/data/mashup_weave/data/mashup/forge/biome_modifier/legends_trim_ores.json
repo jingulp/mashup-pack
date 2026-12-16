@@ -1,0 +1,20 @@
+{
+  "type": "forge:remove_features",
+  "biomes": {
+    "type": "forge:any"
+  },
+  "features": [
+    "legends_superheroes:gamma_placed",
+    "legends_superheroes:kryptonite_cluster_placed",
+    "legends_superheroes:uru_ore_placed",
+    "legends_superheroes:vibranium_ore_placed",
+    "legends_superheroes:x_kryptonite_cluster_placed",
+    "legendsmod:cassiterite_ore_placed",
+    "legendsmod:red_diamond_ore_placed",
+    "legendsmod:ruby_ore_placed",
+    "legendsmod:sapphire_ore_placed",
+    "legendsmod:silver_ore_placed",
+    "legendsmod:sphalerite_ore_placed",
+    "legendsmod:titanium_ore_placed"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "type": "refurbished_furniture:oven_baking",
+  "category": "food",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "farmersdelight"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "refurbished_furniture"
+    }
+  ],
+  "ingredient": {
+    "tag": "forge:dough"
+  },
+  "result": "minecraft:bread",
+  "time": 200
+}

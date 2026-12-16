@@ -1,0 +1,15 @@
+{
+  "name": "Voidstep",
+  "icon": "minecraft:ender_pearl",
+  "category": "patchouli:gifts",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:ender_pearl",
+      "text": "Blink seven blocks forward. Look where you're going. Ability key, 8 s cooldown.$(br2)$(l)Reclaimed from:$() The Ender Guardian, Warden of the Void Cage",
+      "title": "Voidstep"
+    }
+  ],
+  "advancement": "mashup:path/act1"
+}

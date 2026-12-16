@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "HI ",
+    "G  ",
+    "   "
+  ],
+  "key": {
+    "H": {
+      "item": "minecraft:black_dye"
+    },
+    "G": {
+      "item": "palladium:black_fabric"
+    },
+    "I": {
+      "tag": "forge:plates/iron"
+    }
+  },
+  "result": {
+    "item": "wakanda:tri_polymer_black",
+    "count": 1
+  }
+}

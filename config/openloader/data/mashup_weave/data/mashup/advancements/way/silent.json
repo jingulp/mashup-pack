@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/mine_act4",
+  "display": {
+    "icon": {
+      "item": "minecraft:sculk_sensor"
+    },
+    "title": "Sneak 100",
+    "description": "Sneak past a sculk sensor or shrieker without a sound.",
+    "frame": "goal",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

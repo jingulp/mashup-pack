@@ -1,0 +1,28 @@
+{
+  "parent": "mashup:weave/titanium",
+  "display": {
+    "icon": {
+      "item": "mekanism:metallurgic_infuser"
+    },
+    "title": "The Loomworks Wake",
+    "description": "Build your first Mekanism machine. (Almanac: The Loomworks)",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "m": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mekanism:metallurgic_infuser"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

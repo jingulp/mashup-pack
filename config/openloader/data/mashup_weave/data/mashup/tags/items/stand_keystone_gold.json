@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "rim:kaiju_tooth",
+      "required": false
+    },
+    {
+      "id": "minecraft:echo_shard",
+      "required": false
+    }
+  ]
+}

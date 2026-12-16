@@ -1,0 +1,69 @@
+{
+  "name": "The Queens Road",
+  "icon": "minecraft:cobweb",
+  "category": "patchouli:roads",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Agility: webs that pin and pull, walls you climb, and a sense that warns you first.$(br2)Bench: $(l)Parker's Desk$().",
+      "title": "Queens"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Web Shooter$(): Webs a creature in place for 3 seconds (a boss for 1). 64 shots; make another when it runs dry.$(br)$(li)Spider-Tracers: Thrown, a tracer sticks to a creature: you see it through walls for a minute.",
+      "title": "Step 0"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Radioactive Spider$(): Wall crawl: walk into a wall and you climb it. Crouch to cling.$(br)$(li)Spider-Sense: The moment something picks you as its target, you feel it: it shows itself, and your feet quicken.",
+      "title": "Step I"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Web Cartridge: A Mixer: two string, a slimeball, an iron nugget and a little water. Anyone can make it. (Made on Create's machines: the bench's How? plays the build.)$(br)$(l)Web-Zip Cartridges$(): Web Zip (a road key): swing to the block you look at, up to 32 away. Chain them to travel. A fluid pipe feeds the web fluid to the nozzle.",
+      "title": "Step II",
+      "advancement": "mashup:path/act1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Impact Webbing: A road key: a burst that pins everything it splashes for 4 seconds.$(br)$(li)Web Line Anchors: For the whole team: set two anchors and string them with your Web Shooter (48 blocks, nothing between); then anyone who uses one rides the strand across.",
+      "advancement": "mashup:path/act1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Web Wings$(): Web Wings (a road key turns them on or off): falling, you glide. Crouch to drop.$(br)$(li)Web Shield: A road key: a web wall in front of you. 4 seconds of Resistance II and nothing knocks you back.",
+      "title": "Step III",
+      "advancement": "mashup:path/act2"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Cocoon Webbing$(): Cocoon (a road key): one creature wrapped tight for 4 seconds (a boss for 1).$(br)$(li)The Black Suit: Your blows land harder (+2) and you heal a little on each. Sonic charges hurt you more.",
+      "title": "Step IV",
+      "advancement": "mashup:path/act3"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Web Storm$(): Crouch and Cocoon: every foe within 8 is webbed for 3 seconds.$(br)$(li)Proportional Agility: Falls never hurt you, and you jump higher.",
+      "title": "Step V",
+      "advancement": "mashup:path/act4"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Spider-Sense Overdrive$(): One blow in four simply misses you.$(br)$(li)Maximum Spider: Below half health: stronger blows (+3) and quicker feet.",
+      "title": "Step VI",
+      "advancement": "mashup:path/act5"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Web Cartridge$(): a mixer: two string, a slimeball, an iron nugget and a little water (makes two). Or Mekanism's Reaction Chamber: string, water, ethylene (makes four).$(br2)$(li)$(l)Chemistry Set$(): for steps III to V. Mechanical Crafters: bottles, a web cartridge, fluid tanks, a brewing stand, a basin.",
+      "title": "Parts and Add-ons",
+      "advancement": "mashup:path/act1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Set an add-on within 4 blocks of your bench. Benches and add-ons are big: with no room they stay packed in a crate.",
+      "advancement": "mashup:path/act1"
+    }
+  ]
+}

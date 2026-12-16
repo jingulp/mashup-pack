@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/mine_act4",
+  "display": {
+    "icon": {
+      "item": "minecraft:decorated_pot"
+    },
+    "title": "Careful Restoration",
+    "description": "Make a decorated pot from four pottery sherds.",
+    "frame": "goal",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

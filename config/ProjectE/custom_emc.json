@@ -1,0 +1,44 @@
+{
+  "entries": [
+    {
+      "item": "#mashup:emc_banned",
+      "emc": 0
+    },
+    {
+      "item": "minecraft:enchanted_book",
+      "emc": 0
+    },
+    {
+      "item": "minecraft:nether_star",
+      "emc": 0
+    },
+    {
+      "item": "minecraft:dragon_egg",
+      "emc": 0
+    },
+    {
+      "item": "minecraft:dragon_head",
+      "emc": 0
+    },
+    {
+      "item": "minecraft:wither_skeleton_skull",
+      "emc": 0
+    },
+    {
+      "item": "minecraft:totem_of_undying",
+      "emc": 0
+    },
+    {
+      "item": "minecraft:elytra",
+      "emc": 0
+    },
+    {
+      "item": "minecraft:enchanted_golden_apple",
+      "emc": 0
+    },
+    {
+      "item": "projecte:arcana_ring",
+      "emc": 0
+    }
+  ]
+}

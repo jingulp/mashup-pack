@@ -1,0 +1,24 @@
+{
+  "name": "Robes and Runes",
+  "icon": "irons_spellbooks:magic_cloth",
+  "category": "patchouli:mystic",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:magic_cloth",
+      "text": "Eight arcane essence round a wool. Cloth makes the plain wizard's robes, the lesser spell slot upgrade and the gold spell book's pages (with hogskin, from the Nether's hoglins).",
+      "title": "Magic Cloth"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A school's robes are wizard's robes and a $(l)rune$() of that school: a pyromancer's coat, a cryomancer's, an electromancer's, a priest's... Every school's wizard drops runes of their own.",
+      "title": "Runes"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The $(item)Scroll Forge$() writes new scrolls: ink for the rarity, paper, and a focus for the school. The $(item)Alchemist Cauldron$() brews ink a rung higher and turns old scrolls into ink."
+    }
+  ],
+  "advancement": "mashup:way/open1"
+}

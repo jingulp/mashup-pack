@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:villains/mysterio",
+  "display": {
+    "icon": {
+      "item": "minecraft:compass"
+    },
+    "title": "Signal Found",
+    "description": "Take a Signal Core from one of Ultron's sentries.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

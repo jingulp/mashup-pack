@@ -1,0 +1,27 @@
+{
+  "parent": "mashup:villains/root",
+  "display": {
+    "icon": {
+      "item": "mashup:soul_stone"
+    },
+    "title": "A Soul for a Soul",
+    "description": "Defeat Anubis, god of the Egyptian city. He kept the Soul Stone.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "kill": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "civilizations:boss_anubis"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "mashup:villain/stone_soul"
+  }
+}

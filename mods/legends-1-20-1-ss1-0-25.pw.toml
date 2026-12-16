@@ -1,0 +1,8 @@
+name = "Legends-1.20.1-ss1.0.25"
+filename = "Legends-1.20.1-ss1.0.25.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/TfKZ50GD/versions/kCUYqPqz/Legends-1.20.1-ss1.0.25.jar"
+hash-format = "sha512"
+hash = "95107f051ee8cf966e7ad3e0d0387db53dd4499dd543af3fa8049ced03b47d37f1e871e83406949edc86b994a2edee821356d3b0e2340e695d454dc05126c5fe"

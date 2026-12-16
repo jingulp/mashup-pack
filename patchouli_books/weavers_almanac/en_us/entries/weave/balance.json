@@ -1,0 +1,22 @@
+{
+  "name": "No Thread Rules Alone",
+  "icon": "minecraft:scaffolding",
+  "category": "patchouli:weave",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Every people of this world carries one piece of the answer, and no single one carries all of it. That's deliberate.",
+      "title": "Balance"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Each Usurper's eye needs a thread from someone else: dragon scales, Kaiju parts, Below rubies, coins.$(li)Jaeger cores run on Antarchy uranium.$(li)Ultimate armor and the MekaSuit need Cataclysm alloys."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Boss drops, Mending books, Kaiju parts, dragon scales and coins can't be bought or copied: you earn them.$(li)Repairs are precious: only Mending and the Restoration Stands mend gear.$(li)Gifts are modest on purpose. Many small powers, from many places, add up."
+    }
+  ],
+  "advancement": "mashup:path/act1"
+}

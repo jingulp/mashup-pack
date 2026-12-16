@@ -1,0 +1,32 @@
+{
+  "name": "Your First Days",
+  "icon": "minecraft:compass",
+  "category": "patchouli:weave",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Follow a road.$() Roads (RoadWeaver) join villages, the five Civilization cities, Shatterdomes and castles. Signposts tell you how far.$(li)Waystones stand in villages: a road's end. Warping costs a little experience.$(li)$(l)Streams$() flow downhill to the sea; follow one if you're lost.",
+      "title": "Arrival"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Your minimap is a diorama: press $(l)M$() for the map, $(l)B$() for a waypoint and $(l)U$() for the list, to mark roosts and cities.$(li)$(l)Chest Tracker$() remembers what's in every chest you open; search it from your inventory.$(li)$(l)Inventory Tabs$() lets you hop between nearby containers.",
+      "title": "Tools of the Trade"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Glass shows the weather: rain streaks, frost and sand. Watch your windows."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)A $(l)Building Wand$() places a whole row or wall of blocks at once.$(li)Chests in ruins and dungeons hold their own loot for each of you: everyone gets to open them.$(li)If you die, your things stay with your $(l)grave$() where you fell. Walk back and open it; nothing despawns.",
+      "title": "Friends and Graves"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Sleeping$() speeds the night up instead of skipping it: the monsters out there get their night too.$(li)On a $(l)full or new moon$() your bed might not be your bed. See $(l)The Bedlam$().$(li)$(l)Lucky Blocks$() hide anywhere. Break them for something wonderful, or something terrible.",
+      "title": "Nights"
+    }
+  ]
+}

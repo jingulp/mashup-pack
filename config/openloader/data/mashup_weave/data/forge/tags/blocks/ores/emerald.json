@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "antarchy:myrmite_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "antarchy:broodstone_emerald_ore",
+      "required": false
+    }
+  ]
+}

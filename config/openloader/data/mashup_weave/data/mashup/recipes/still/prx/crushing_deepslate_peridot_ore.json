@@ -1,0 +1,38 @@
+{
+  "type": "create:crushing",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "projectred_exploration"
+    }
+  ],
+  "ingredients": [
+    {
+      "item": "projectred_exploration:deepslate_peridot_ore"
+    }
+  ],
+  "processingTime": 350,
+  "results": [
+    {
+      "item": "projectred_core:peridot",
+      "count": 1
+    },
+    {
+      "item": "projectred_core:peridot",
+      "count": 1,
+      "chance": 0.75
+    },
+    {
+      "item": "create:experience_nugget",
+      "chance": 0.75
+    },
+    {
+      "item": "minecraft:cobbled_deepslate",
+      "chance": 0.125
+    }
+  ]
+}

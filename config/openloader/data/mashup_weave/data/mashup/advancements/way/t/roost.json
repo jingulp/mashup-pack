@@ -1,0 +1,63 @@
+{
+  "criteria": {
+    "roost_barrens": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "bookofdragons:roost_barrens"
+          }
+        }
+      }
+    },
+    "roost_cave": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "bookofdragons:roost_cave"
+          }
+        }
+      }
+    },
+    "roost_cliff": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "bookofdragons:roost_cliff"
+          }
+        }
+      }
+    },
+    "roost_glade": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "bookofdragons:roost_glade"
+          }
+        }
+      }
+    },
+    "roost_wetland": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "bookofdragons:roost_wetland"
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "roost_barrens",
+      "roost_cave",
+      "roost_cliff",
+      "roost_glade",
+      "roost_wetland"
+    ]
+  ]
+}

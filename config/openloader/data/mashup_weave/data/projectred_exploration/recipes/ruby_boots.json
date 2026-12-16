@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "M": {
+      "tag": "forge:gems/ruby"
+    },
+    "W": {
+      "tag": "mashup:loom/plate"
+    }
+  },
+  "pattern": [
+    "MWM",
+    "M M"
+  ],
+  "result": {
+    "item": "projectred_exploration:ruby_boots",
+    "nbt": "{Damage:0}"
+  }
+}

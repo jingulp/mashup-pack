@@ -1,0 +1,30 @@
+{
+  "criteria": {
+    "pyromancer_tower": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "irons_spellbooks:pyromancer_tower"
+          }
+        }
+      }
+    },
+    "mountain_tower": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "irons_spellbooks:mountain_tower"
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "pyromancer_tower",
+      "mountain_tower"
+    ]
+  ]
+}

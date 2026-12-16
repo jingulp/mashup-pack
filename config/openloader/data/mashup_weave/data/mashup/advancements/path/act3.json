@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:path/act2",
+  "display": {
+    "icon": {
+      "item": "minecraft:netherite_sword"
+    },
+    "title": "Act III: Netherite",
+    "description": "Ignis, the Harbinger or the Ender Guardian. Their ingots are the alloys of Ultimate armor and the MekaSuit.",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

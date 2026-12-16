@@ -1,0 +1,15 @@
+{
+  "name": "Emberheart",
+  "icon": "minecraft:blaze_powder",
+  "category": "patchouli:gifts",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:blaze_powder",
+      "text": "Fire and lava can't burn you, and your bare fists set things alight. (passive)$(br2)$(l)Reclaimed from:$() Ignis, the Forge Tyrant",
+      "title": "Emberheart"
+    }
+  ],
+  "advancement": "mashup:path/act1"
+}

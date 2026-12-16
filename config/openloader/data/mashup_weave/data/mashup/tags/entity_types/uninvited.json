@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "#mashup:kaiju",
+    {
+      "id": "legends_superheroes:symbiote",
+      "required": false
+    },
+    {
+      "id": "legends_superheroes:viltrumite_male",
+      "required": false
+    },
+    {
+      "id": "legends_superheroes:viltrumite_female",
+      "required": false
+    }
+  ]
+}

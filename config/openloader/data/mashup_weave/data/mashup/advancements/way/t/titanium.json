@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "raw_titanium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "antarchy:raw_titanium"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "raw_titanium"
+    ]
+  ]
+}

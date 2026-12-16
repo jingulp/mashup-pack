@@ -1,0 +1,30 @@
+{
+  "name": "Ink by Machine",
+  "icon": "irons_spellbooks:common_ink",
+  "category": "patchouli:mystic",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:arcane_essence",
+      "text": "Blow $(item)lapis lazuli$() through a soul-fire fan (Create's haunting) and half of it comes out as arcane essence. Crushing wheels turn a scroll you don't want back into essence and paper.",
+      "title": "Essence"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:uncommon_ink",
+      "text": "Inks are liquids. In a heated Basin a Mixer stirs water, an ink sac and essence into common ink; a Spout bottles it. Common ink and a copper ingot make uncommon; uncommon ink and an iron ingot, superheated, make rare.",
+      "title": "Ink"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Epic and legendary inks come from the Alchemist Cauldron and the wizards' strongholds."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Mithril and arcane debris go through crushing wheels like any ore: a scrap with the chance of another, or salvage with a pinch of essence.",
+      "title": "The Ores"
+    }
+  ],
+  "advancement": "mashup:way/open1"
+}

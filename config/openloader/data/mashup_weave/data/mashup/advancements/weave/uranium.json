@@ -1,0 +1,28 @@
+{
+  "parent": "mashup:weave/titanium",
+  "display": {
+    "icon": {
+      "item": "antarchy:uranium_ingot"
+    },
+    "title": "Hot Rocks",
+    "description": "Mine Antarchy uranium: the only uranium there is. Jaeger turbines and fission reactors burn it.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "u": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "antarchy:uranium_ingot"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

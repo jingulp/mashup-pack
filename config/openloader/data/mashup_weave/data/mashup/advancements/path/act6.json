@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:path/act5",
+  "display": {
+    "icon": {
+      "item": "mashup:doom_mask"
+    },
+    "title": "Act VI: Doom",
+    "description": "Doctor Doom, or the Breach itself. Beat them and the Weave holds.",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

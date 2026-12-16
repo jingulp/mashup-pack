@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "civilizations:limestone",
+      "required": false
+    },
+    {
+      "id": "civilizations:rough_limestone",
+      "required": false
+    }
+  ]
+}

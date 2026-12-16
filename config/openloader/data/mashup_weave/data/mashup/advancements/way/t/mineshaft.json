@@ -1,0 +1,151 @@
+{
+  "criteria": {
+    "mineshaft_acacia": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "bettermineshafts:mineshaft_acacia"
+          }
+        }
+      }
+    },
+    "mineshaft_desert": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "bettermineshafts:mineshaft_desert"
+          }
+        }
+      }
+    },
+    "mineshaft_dripstone": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "bettermineshafts:mineshaft_dripstone"
+          }
+        }
+      }
+    },
+    "mineshaft_ice": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "bettermineshafts:mineshaft_ice"
+          }
+        }
+      }
+    },
+    "mineshaft_jungle": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "bettermineshafts:mineshaft_jungle"
+          }
+        }
+      }
+    },
+    "mineshaft_lush": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "bettermineshafts:mineshaft_lush"
+          }
+        }
+      }
+    },
+    "mineshaft_mesa": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "bettermineshafts:mineshaft_mesa"
+          }
+        }
+      }
+    },
+    "mineshaft_mushroom": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "bettermineshafts:mineshaft_mushroom"
+          }
+        }
+      }
+    },
+    "mineshaft_oak": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "bettermineshafts:mineshaft_oak"
+          }
+        }
+      }
+    },
+    "mineshaft_overgrown": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "bettermineshafts:mineshaft_overgrown"
+          }
+        }
+      }
+    },
+    "mineshaft_red_desert": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "bettermineshafts:mineshaft_red_desert"
+          }
+        }
+      }
+    },
+    "mineshaft_spruce": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "bettermineshafts:mineshaft_spruce"
+          }
+        }
+      }
+    },
+    "mineshaft_spruce_snowy": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "bettermineshafts:mineshaft_spruce_snowy"
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "mineshaft_acacia",
+      "mineshaft_desert",
+      "mineshaft_dripstone",
+      "mineshaft_ice",
+      "mineshaft_jungle",
+      "mineshaft_lush",
+      "mineshaft_mesa",
+      "mineshaft_mushroom",
+      "mineshaft_oak",
+      "mineshaft_overgrown",
+      "mineshaft_red_desert",
+      "mineshaft_spruce",
+      "mineshaft_spruce_snowy"
+    ]
+  ]
+}

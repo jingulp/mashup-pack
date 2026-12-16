@@ -1,0 +1,14 @@
+{
+  "name": "Drift Blood",
+  "icon": "rim:kaiju_blue_vial",
+  "background": "minecraft:textures/block/light_blue_concrete.png",
+  "abilities": {
+    "regen": {
+      "type": "palladium:healing",
+      "frequency": 100,
+      "amount": 1,
+      "icon": "mashup:textures/gui/ability/drift_blood_regen.png",
+      "title": "Drift Blood: Regen"
+    }
+  }
+}

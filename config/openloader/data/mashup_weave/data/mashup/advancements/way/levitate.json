@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/explore_act4",
+  "display": {
+    "icon": {
+      "item": "minecraft:shulker_shell"
+    },
+    "title": "Great View From Up Here",
+    "description": "Float fifty blocks up on a shulker's levitation.",
+    "frame": "goal",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

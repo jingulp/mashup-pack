@@ -1,0 +1,124 @@
+{
+  "parent": "mashup:weave/plating",
+  "display": {
+    "icon": {
+      "item": "cataclysm:flame_eye"
+    },
+    "title": "The Eyes Open",
+    "description": "Craft any Usurper eye. Each one needs a thread from another people. (Almanac: The Usurpers)",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "flame_eye": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "cataclysm:flame_eye"
+            ]
+          }
+        ]
+      }
+    },
+    "monstrous_eye": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "cataclysm:monstrous_eye"
+            ]
+          }
+        ]
+      }
+    },
+    "desert_eye": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "cataclysm:desert_eye"
+            ]
+          }
+        ]
+      }
+    },
+    "mech_eye": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "cataclysm:mech_eye"
+            ]
+          }
+        ]
+      }
+    },
+    "cursed_eye": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "cataclysm:cursed_eye"
+            ]
+          }
+        ]
+      }
+    },
+    "storm_eye": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "cataclysm:storm_eye"
+            ]
+          }
+        ]
+      }
+    },
+    "abyss_eye": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "cataclysm:abyss_eye"
+            ]
+          }
+        ]
+      }
+    },
+    "void_eye": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "cataclysm:void_eye"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "flame_eye",
+      "monstrous_eye",
+      "desert_eye",
+      "mech_eye",
+      "cursed_eye",
+      "storm_eye",
+      "abyss_eye",
+      "void_eye"
+    ]
+  ]
+}

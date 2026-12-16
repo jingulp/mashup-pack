@@ -1,0 +1,30 @@
+{
+  "name": "The Leviathan",
+  "icon": "cataclysm:abyss_eye",
+  "category": "patchouli:usurpers",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "cataclysm:abyss_eye",
+      "text": "Devourer of tides, ruler of the sunken city. A Hideous Zippleback is kept in the drowned halls, both heads muzzled.",
+      "title": "The Leviathan"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Where:$() Sunken City in the deep ocean. Abyss Eye (needs Kaiju Blue).$(br2)$(l)Captive:$() Hideous Zippleback$(br)$(l)Gift:$() Tidebreaker (see Weaver Gifts)",
+      "title": "Lair"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "It takes no damage out of the water: you fight it in its own element. $(l)Water Breathing$() (or a Conduit), Respiration and Depth Strider. It bites, rushes, lashes its tail and tentacles, and fires abyss blasts and orbs and opens rifts. Act IV gear (Cataclysm or Antarchy weapons, Protection IV).",
+      "title": "The Fight"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "cataclysm:abyss_eye",
+      "text": "The eye that finds this lair."
+    }
+  ],
+  "advancement": "mashup:path/act3"
+}

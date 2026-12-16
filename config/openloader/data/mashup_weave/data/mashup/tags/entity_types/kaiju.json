@@ -1,0 +1,37 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "rim:karloff",
+      "required": false
+    },
+    {
+      "id": "rim:spineback",
+      "required": false
+    },
+    {
+      "id": "rim:knifehead",
+      "required": false
+    },
+    {
+      "id": "rim:leatherback",
+      "required": false
+    },
+    {
+      "id": "rim:otachi",
+      "required": false
+    },
+    {
+      "id": "rim:raiju",
+      "required": false
+    },
+    {
+      "id": "rim:scunner",
+      "required": false
+    },
+    {
+      "id": "rim:slattern",
+      "required": false
+    }
+  ]
+}

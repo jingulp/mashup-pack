@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "#": {
+      "item": "mekanism:atomic_disassembler"
+    },
+    "A": {
+      "item": "mekanism:pellet_polonium"
+    },
+    "C": {
+      "tag": "forge:circuits/ultimate"
+    },
+    "E": {
+      "item": "mekanism:basic_induction_cell"
+    },
+    "o": {
+      "item": "mekanism:configurator"
+    },
+    "U": {
+      "tag": "mashup:ultimate_plating"
+    }
+  },
+  "pattern": [
+    "CoC",
+    "U#U",
+    "AEA"
+  ],
+  "result": {
+    "item": "mekanism:meka_tool"
+  }
+}

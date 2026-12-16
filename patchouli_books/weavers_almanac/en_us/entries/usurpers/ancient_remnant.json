@@ -1,0 +1,30 @@
+{
+  "name": "The Ancient Remnant",
+  "icon": "cataclysm:desert_eye",
+  "category": "patchouli:usurpers",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "cataclysm:desert_eye",
+      "text": "A pharaoh who refused to stay dead. He buried a Whispering Death beneath his pyramid to dig his tunnels.",
+      "title": "The Ancient Remnant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Where:$() Cursed Pyramid in the desert. Desert Eye (needs an Egyptian coin).$(br2)$(l)Captive:$() Whispering Death$(br)$(l)Gift:$() Sandstride (see Weaver Gifts)",
+      "title": "Lair"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "He charges, stomps and shakes the ground in earthquakes, and raises the desert's stone steles against you. Keep to open floor and out of the line of his charge. Act II gear (diamond or titanium, Protection).",
+      "title": "The Fight"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "cataclysm:desert_eye",
+      "text": "The eye that finds this lair."
+    }
+  ],
+  "advancement": "mashup:path/act1"
+}

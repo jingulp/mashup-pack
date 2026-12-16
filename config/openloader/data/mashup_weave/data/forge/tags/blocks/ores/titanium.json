@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "antarchy:titanium_ore",
+      "required": false
+    },
+    {
+      "id": "antarchy:deepslate_titanium_ore",
+      "required": false
+    },
+    {
+      "id": "antarchy:broodstone_titanium_ore",
+      "required": false
+    },
+    {
+      "id": "antarchy:rockite_titanium_ore",
+      "required": false
+    }
+  ]
+}

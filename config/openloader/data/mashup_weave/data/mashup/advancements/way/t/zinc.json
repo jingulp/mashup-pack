@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "raw_zinc": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "create:raw_zinc"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "raw_zinc"
+    ]
+  ]
+}

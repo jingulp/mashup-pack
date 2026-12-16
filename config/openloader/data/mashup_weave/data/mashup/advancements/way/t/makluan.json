@@ -1,0 +1,96 @@
+{
+  "criteria": {
+    "makluan_temple": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "sym_industries:makluan_temple"
+          }
+        }
+      }
+    },
+    "makluan_temple_caves": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "sym_industries:makluan_temple_caves"
+          }
+        }
+      }
+    },
+    "makluan_temple_end": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "sym_industries:makluan_temple_end"
+          }
+        }
+      }
+    },
+    "makluan_temple_nether": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "sym_industries:makluan_temple_nether"
+          }
+        }
+      }
+    },
+    "makluan_temple_sand": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "sym_industries:makluan_temple_sand"
+          }
+        }
+      }
+    },
+    "makluan_temple_sand_surface": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "sym_industries:makluan_temple_sand_surface"
+          }
+        }
+      }
+    },
+    "makluan_temple_surface": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "sym_industries:makluan_temple_surface"
+          }
+        }
+      }
+    },
+    "makluan_temple_underwater": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "sym_industries:makluan_temple_underwater"
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "makluan_temple",
+      "makluan_temple_caves",
+      "makluan_temple_end",
+      "makluan_temple_nether",
+      "makluan_temple_sand",
+      "makluan_temple_sand_surface",
+      "makluan_temple_surface",
+      "makluan_temple_underwater"
+    ]
+  ]
+}

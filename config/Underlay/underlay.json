@@ -1,0 +1,24 @@
+{
+  "overlay_blocks": [
+    "minecraft:grass",
+    "minecraft:fern",
+    "minecraft:moss_carpet",
+    "mashup:ward_rug"
+  ],
+  "exclude_blocks": [],
+  "target_exclude_blocks": [
+    "lucky:lucky_block",
+    "rim:jaeger_bay",
+    "rim:warning_siren",
+    "advancedstands:armor_stand_wood",
+    "advancedstands:armor_stand_copper",
+    "advancedstands:armor_stand_iron",
+    "advancedstands:armor_stand_gold",
+    "advancedstands:armor_stand_diamond",
+    "advancedstands:armor_stand_netherite"
+  ],
+  "commands_op_level": 4,
+  "options": {
+    "place_on_replaceable_blocks": false
+  }
+}

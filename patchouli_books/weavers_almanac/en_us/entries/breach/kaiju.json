@@ -1,0 +1,26 @@
+{
+  "name": "Kaiju",
+  "icon": "rim:kaiju_tooth",
+  "category": "patchouli:breach",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Kaiju climb out of the Breach. Most of the time the sea keeps them. Once in a long while one comes ashore anyway, and the night before, you'll hear it roaring far out past the waves: keep off the coast, or be ready.",
+      "title": "Kaiju"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "They come in earnest when the world calls them: when a Usurper falls, when someone rings a Shatterdome's siren on purpose (crouch and use it), or Drifts with a Kaiju's brain. Then sirens and a darkening sky give you a minute's warning, and they come with storms."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A Kaiju that came on its own hunts anything near it, you included. One the world called goes for the people who chose the fight: whoever struck a boss lately, or carries a Stone or a villain's lead. Standing in its way is another matter.",
+      "title": "Who They Come For"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Ordinary weapons barely scratch them. Jaegers and dragons help.$(li)They don't destroy chests, so your stores survive.$(li)Their parts (bone, teeth, hide, $(item)Kaiju Blue$()) feed Cataclysm eyes and Restoration Stands, and more later on."
+    }
+  ]
+}

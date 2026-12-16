@@ -1,0 +1,34 @@
+{
+  "name": "The Green Goblin",
+  "icon": "mashup:green_goblin_spawn_egg",
+  "category": "patchouli:villains",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:green_goblin_spawn_egg",
+      "text": "$(l)The Storm Rider$()$(br)Act 2: Diamond  (350 health)$(br2)Flies, throws pumpkin bombs, and swoops in for the kill.",
+      "title": "The Green Goblin"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "He rides the storm on his glider. After the Kingpin falls, use a $(item)Tempest Vane$() $(l)during a thunderstorm$(): you'll hear his cackle on the wind, and from then on the Vane points to Oscorp Tower. He waits on the roof.",
+      "title": "Finding Him"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Lair:$() Oscorp Tower$(br2)$(l)Bring:$() a diamond or titanium sword (8-10) and diamond armor with some Protection.$(br2)$(l)Prize:$() the Mind Stone.",
+      "title": "The Lair"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Douse the green vents on the roof with a shovel or water: he heals in their gas. They relight unless someone breaks the gas tank in the Oz lab downstairs. When a lightning rod crackles, get him near it: the strike knocks him out of the sky. A plain bomb blinks before it blows: hit it, and it flies where you look (at him, if you're looking his way).",
+      "title": "How to Win"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "His bombs aren't all the same: some blind, some let out razor bats, and some leave a Lucky Block behind. Once he's badly hurt and knocked down dazed, it's Norman for a moment: weaken him with a splash potion and feed him a golden apple, the way you'd cure a zombie villager, and the Goblin is gone for good."
+    }
+  ],
+  "advancement": "mashup:path/act1"
+}

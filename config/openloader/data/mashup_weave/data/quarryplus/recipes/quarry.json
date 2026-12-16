@@ -1,0 +1,46 @@
+{
+  "type": "quarryplus:workbench_recipe",
+  "conditions": [
+    {
+      "type": "quarryplus:machine_enabled",
+      "value": "quarry"
+    }
+  ],
+  "energy": 320000.0,
+  "ingredients": [
+    {
+      "count": 32,
+      "tag": "forge:gems/diamond"
+    },
+    {
+      "count": 32,
+      "tag": "forge:ingots/gold"
+    },
+    {
+      "count": 64,
+      "tag": "forge:ingots/iron"
+    },
+    {
+      "count": 16,
+      "tag": "forge:dusts/redstone"
+    },
+    {
+      "count": 4,
+      "tag": "forge:ender_pearls"
+    },
+    {
+      "count": 16,
+      "item": "antarchy:titanium_ingot"
+    },
+    {
+      "count": 4,
+      "item": "create:precision_mechanism"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "item": "quarryplus:quarry"
+  },
+  "showInJEI": true,
+  "subType": "default"
+}

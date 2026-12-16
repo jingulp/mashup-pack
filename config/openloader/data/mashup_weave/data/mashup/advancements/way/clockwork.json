@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/build_act2",
+  "display": {
+    "icon": {
+      "item": "create:clockwork_bearing"
+    },
+    "title": "Clockwork",
+    "description": "Build a clockwork bearing.",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

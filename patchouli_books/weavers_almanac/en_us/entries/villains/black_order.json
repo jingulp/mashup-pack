@@ -1,0 +1,69 @@
+{
+  "name": "The Black Order",
+  "icon": "mashup:titan_alloy",
+  "category": "patchouli:villains",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Thanos's generals. Carry $(l)three Stones$() and they come for them, one at a time, through a portal that tears open beside you, with a pack of $(l)Outriders$(): many-limbed hounds that climb walls. Thanos calls them into his Sanctuary too.",
+      "title": "His Children"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Their portal can't open inside a running $(l)MFFS force field$(): stand in your projected field and it shatters against it."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:cull_obsidian_spawn_egg",
+      "text": "The brute. Ground pounds when you're close, a bull charge when you're not, and a chain hook that drags you back in.",
+      "title": "Cull Obsidian"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:proxima_midnight_spawn_egg",
+      "text": "The fastest blade. Her spear of starlight splits into three tracking beams, and she leaps on you.",
+      "title": "Proxima Midnight"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:corvus_glaive_spawn_egg",
+      "text": "He can't die while his glaive endures. When he falls, the glaive drops glowing beside him: take it within ten seconds or he gets back up.",
+      "title": "Corvus Glaive"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:ebony_maw_spawn_egg",
+      "text": "Frail, and never close. He lifts you into the air and hurls you, drops stone on your head, and whispers until the world spins.",
+      "title": "Ebony Maw"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:supergiant_spawn_egg",
+      "text": "She never speaks with her own mouth. She takes the creatures around her and talks through them; her thralls glow, crowd you and hold you, and when violet light crawls from her eyes to yours, get behind something or your hand goes to the wrong hotbar slot.",
+      "title": "Supergiant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Hit her body and every thrall drops free. Doom's Mask or the Fishbowl Helm keeps her out of your head."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:titan_alloy",
+      "text": "Titan Alloy, the Order's armor metal: an Ultimate-armor alloy, and a Mekanism Combiner turns one with reinforced alloy into two atomic alloy."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:proxima_spear",
+      "text": "Proxima's Spear, if she lets it fall: a blade of netherite weight that is quick in the hand, and that fire can't burn.",
+      "title": "Proxima's Spear"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:corvus_glaive_item",
+      "text": "Corvus's Glaive: take it from beside him in the ten seconds he lies still, and it's yours. Heavier and slower than any sword you've swung, and it hits harder. When he draws it back, a ring shows how far it reaches: step out.",
+      "title": "Corvus's Glaive"
+    }
+  ],
+  "advancement": "mashup:path/act3"
+}

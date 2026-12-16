@@ -1,0 +1,30 @@
+{
+  "name": "Gronckle",
+  "icon": "bookofdragons:gronckle_scales",
+  "category": "patchouli:dragons",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "bookofdragons:gronckle_scales",
+      "text": "$(l)Class:$() Boulder$(br)$(l)Active:$() day$(br2)Hills, mountains, stony shores and dripstone caves, usually in shallow caves near ore veins. Sleeps in heaps.",
+      "title": "Gronckle"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Favorite food:$() raw mutton$(br)$(l)Special treat:$() gold ore (yes, really)$(br)$(l)Won't eat:$() pufferfish$(br)$(l)Hoard (gifts):$() raw iron, iron ore or cobblestone$(br)$(br)Likes grooming; dislikes live prey. The easiest dragon to tame.",
+      "title": "Likes"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)1. pet it (use an empty hand)$(li)2. share a meal (its favorite food)$(li)3. rest near it while it settles$(li)4. walk beside it when it sets off$(li)5. bring it treasure (an item from its hoard)$(li)6. climb on and ride out its bucking",
+      "title": "Trust Ladder"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A Gronckle is held captive by $(l)The Netherite Monstrosity, Jailer of the Deep Forge$(), caged or chained within sight of its lair. Defeat it and the Gronckle breaks free.",
+      "title": "Captive"
+    }
+  ],
+  "advancement": "mashup:way/open1"
+}

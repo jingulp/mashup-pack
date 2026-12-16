@@ -1,0 +1,19 @@
+{
+  "type": "refurbished_furniture:frying_pan_cooking",
+  "category": "food",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "farmersdelight"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "refurbished_furniture"
+    }
+  ],
+  "ingredient": {
+    "item": "farmersdelight:salmon_slice"
+  },
+  "result": "farmersdelight:cooked_salmon_slice",
+  "time": 200
+}

@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CMC",
+    "RSR",
+    "CKC"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:gold_block"
+    },
+    "M": {
+      "type": "forge:partial_nbt",
+      "item": "minecraft:enchanted_book",
+      "nbt": "{StoredEnchantments:[{id:\"minecraft:mending\"}]}"
+    },
+    "R": {
+      "item": "alpha_below:ruby"
+    },
+    "S": {
+      "item": "advancedstands:weapon_stand_iron"
+    },
+    "K": {
+      "tag": "mashup:stand_keystone_gold"
+    }
+  },
+  "result": {
+    "item": "advancedstands:weapon_stand_gold",
+    "count": 1
+  }
+}

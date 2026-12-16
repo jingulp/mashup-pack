@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "cooking_pot": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "farmersdelight:cooking_pot"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "cooking_pot"
+    ]
+  ]
+}

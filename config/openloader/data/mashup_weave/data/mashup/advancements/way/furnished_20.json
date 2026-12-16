@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/build_act2",
+  "display": {
+    "icon": {
+      "item": "minecraft:lantern"
+    },
+    "title": "A Home, Not a House",
+    "description": "Place twenty different pieces of furniture.",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}
