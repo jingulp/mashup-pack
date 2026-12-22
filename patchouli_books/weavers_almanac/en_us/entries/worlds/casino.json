@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Build a casino: roulette, blackjack, poker, slots, the fortune wheel, Plinko and the duck derby. Hire a croupier (a villager) to deal.$(br2)$(l)House rules:$() you can bet $(l)any amount of any single item$(): coins, diamonds, dragon scales, enchanted books, a stack of dirt.",
+      "text": "Build a casino: roulette, blackjack, poker, slots, the fortune wheel, Plinko and the duck derby. Hire a croupier (a villager) to deal. Inside: a circuit in the slots, a cogwheel under the ducks.$(br2)$(l)House rules:$() you can bet $(l)any amount of any single item$(): coins, diamonds, dragon scales, enchanted books, a stack of dirt.",
       "title": "The Casino"
     },
     {

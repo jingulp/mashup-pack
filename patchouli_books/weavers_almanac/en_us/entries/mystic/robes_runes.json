@@ -18,6 +18,15 @@
     {
       "type": "patchouli:text",
       "text": "The $(item)Scroll Forge$() writes new scrolls: ink for the rarity, paper, and a focus for the school. The $(item)Alchemist Cauldron$() brews ink a rung higher and turns old scrolls into ink."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A blank rune takes eight of a school's $(l)focus$(). Iron's own: blaze rods, frozen bones, ender pearls...",
+      "title": "Where Foci Come From"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The world keeps more: a $(item)rotten tomato$() off the vine or a spider's chelicerae for nature, a stray's frozen core for ice, a molten core, a dying ember or a ruby for fire, an enderman's nebulous heart, a charged creeper's eye of the storm, a blood crystal shard."
     }
   ],
   "advancement": "mashup:way/open1"

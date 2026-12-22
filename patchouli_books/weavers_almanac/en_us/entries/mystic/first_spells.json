@@ -28,6 +28,22 @@
       "title": "Schools"
     },
     {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:ice",
+      "text": "Cast a spell of $(l)ice$() over still water and a path of frost ice runs ahead of you, three wide, that melts away behind. A river is no wall to a cryomancer.",
+      "title": "Ice and Fire"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A spell of $(l)fire$() thaws it, melts the snow in its way and lights the campfires and candles it passes. Higher-level spells reach further."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:lightning_rod",
+      "text": "Cast a spell of $(l)lightning$() at a block that stores power (an accumulator, an energy cube, an ME cell) and it takes a charge. Sneak to cast a scroll at a machine.$(br2)A spell of $(l)nature$() quickens the crops ahead of you, a dozen at a time.",
+      "title": "Storm and Green"
+    },
+    {
       "type": "patchouli:text",
       "text": "Each wizard's tower is home to a wizard who won't share. Your Compass's silver thread finds a tower when the Long Way is ready for one.$(br2)The $(l)Acolyte$() moves into town once someone writes a spell into a book: Kamar-Taj's student sells ink and the day's scrolls.",
       "title": "Where Magic Waits"

@@ -22,7 +22,8 @@
     {
       "type": "patchouli:spotlight",
       "item": "mashup:ember_lamp",
-      "text": "Take the lamp to a smithing table with a netherite ingot and an upgrade template. The Ember Lamp digs faster still, its glint reaches further, and it works in the Nether, where ancient debris smolders in its light."
+      "text": "Take the lamp to a smithing table with a netherite ingot and an upgrade template. The Ember Lamp digs faster still, its glint reaches further, and it works in the Nether, where ancient debris smolders in its light.",
+      "advancement": "mashup:way/open2"
     },
     {
       "type": "patchouli:text",
@@ -51,12 +52,35 @@
     {
       "type": "patchouli:spotlight",
       "item": "mashup:old_works_map",
-      "text": "The Prospector's survey of the Old Works (from Act II). Open it in the Overworld and it becomes a map with the nearest one marked."
+      "text": "The Prospector's survey of the Old Works (from Act II). Open it in the Overworld and it becomes a map with the nearest one marked.",
+      "advancement": "mashup:way/open1"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:banded_deepslate",
+      "text": "The Old Works' roof came down on the drift, but the foreman's office stood: he'd lined it in $(item)Banded Deepslate$(), eight deepslate bricks strapped round one steel ingot. A creeper or TNT can't break it; a charged creeper or a wither still will. Stairs, slabs and a wall too (a stonecutter cuts them).",
+      "advancement": "mashup:way/open1"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:banded_deepslate_stairs",
+      "advancement": "mashup:way/open1"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:banded_deepslate_slab",
+      "advancement": "mashup:way/open1"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:banded_deepslate_wall",
+      "advancement": "mashup:way/open1"
     },
     {
       "type": "patchouli:spotlight",
       "item": "mashup:cinder_forge_map",
-      "text": "The Prospector's chart of the Cinder Forge (from Act III). It only opens in the Nether, and marks the nearest forge."
+      "text": "The Prospector's chart of the Cinder Forge (from Act III). It only opens in the Nether, and marks the nearest forge.",
+      "advancement": "mashup:way/open2"
     },
     {
       "type": "patchouli:spotlight",
@@ -122,6 +146,12 @@
       "type": "patchouli:spotlight",
       "item": "mashup:broken_ring_map",
       "text": "The Prospector's survey of the Broken Ring (from Act V). Open it in the End and it marks the nearest piece, high over the islands.",
+      "advancement": "mashup:way/open4"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:ringwalkers_broth",
+      "text": "Two chorus fruit, a popped one and a phantom membrane in a cooking pot, with a bowl: $(item)Ringwalker's Broth$(). Drink it before the jump between islands, and for three minutes you fall like a feather.",
       "advancement": "mashup:way/open4"
     },
     {

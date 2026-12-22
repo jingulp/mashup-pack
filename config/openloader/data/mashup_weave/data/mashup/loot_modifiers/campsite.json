@@ -1,0 +1,11 @@
+{
+  "type": "reliquary:inject_loot",
+  "conditions": [
+    {
+      "condition": "forge:loot_table_id",
+      "loot_table_id": "artifacts:chests/campsite_barrel"
+    }
+  ],
+  "loot_table": "mashup:inject/campsite",
+  "loot_table_to_inject_into": "artifacts:chests/campsite_barrel"
+}

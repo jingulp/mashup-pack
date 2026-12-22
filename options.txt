@@ -16,5 +16,12 @@ key_key.mashup.ability_4:key.keyboard.y
 key_key.mashup.ability_5:key.keyboard.comma
 key_key.irons_spellbooks.spellbook_cast:key.keyboard.g
 key_key.curios.open.desc:key.keyboard.i
+key_key.diorama.open_map:key.keyboard.m
+key_legendsmod.key.ability_12:key.keyboard.period
+key_legendsmod.key.mastery:key.keyboard.0
+key_legendsmod.key.ability_11:key.keyboard.right.alt
+key_legendsmod.key.guild:key.keyboard.f6
+key_key.corpse.death_history:key.keyboard.right.shift
+key_key.palladium.open_equipment:key.keyboard.f8
 renderDistance:10
 simulationDistance:8

@@ -20,7 +20,12 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(l)Ender Storage$(): an $(item)Ender Chest$() or $(item)Ender Tank$() with three colors on its lid shares its contents with every other one set to the same colors, anywhere in the world. An $(item)Ender Pouch$() opens it from your pocket. Agree your colors with your friends.",
+      "text": "Your Create works can run the network's supply. A $(item)Mixer$() over water stirs charged certus, redstone and quartz into two $(item)fluix$(). A line finishes $(l)processors$(): printed silicon on the belt, a deployer adds the printed circuit, another redstone, then a press. The Inscriber still prints them.",
+      "title": "Fluix on a Line"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Ender Storage$(): an $(item)Ender Chest$() or $(item)Ender Tank$() with three colors on its lid shares its contents with every other one set to the same colors, anywhere in the world. An $(item)Ender Pouch$(), sewn round an ender rune, opens it from your pocket. Agree your colors with your friends. Strongholds hide a few.",
       "title": "Ender Storage"
     },
     {

@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "$(l)M$() map  $(l)B$() new waypoint  $(l)U$() waypoints  $(l)+/-$() zoom$(br)$(l)H$() road map (RoadWeaver)$(br)$(l)`$() Chest Tracker search  $(l)Y$() find an item nearby$(br)$(l)I$() Curios slots  $(l)G$() dragon inventory$(br)$(l)F7$() light overlay (where mobs can spawn)$(br)$(l)R$() / $(l)U$() in JEI: recipe / uses",
+      "text": "$(l)M$() map  $(l)B$() new waypoint  $(l)U$() waypoints  $(l)+/-$() zoom$(br)$(l)H$() road map (RoadWeaver)$(br)$(l)`$() Chest Tracker search  $(l)Y$() find an item nearby$(br)$(l)I$() Curios slots  $(l)G$() dragon inventory$(br)$(l)F7$() light overlay (where mobs can spawn)$(br)$(l)Right Shift$() where you died (Corpse)$(br)$(l)R$() / $(l)U$() in JEI: recipe / uses",
       "title": "Exploring"
     },
     {

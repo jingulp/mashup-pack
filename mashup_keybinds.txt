@@ -46,3 +46,19 @@ key_key.mashup.ability_5:key.keyboard.comma
 # shares it). The spell wheel stays on R (Iron's default; its clashes need a suit, a mount or a wand in hand).
 key_key.irons_spellbooks.spellbook_cast:key.keyboard.g
 key_key.curios.open.desc:key.keyboard.i
+# --- v7 (2026-12-16): actions that work anywhere, sharing a key with another that works anywhere. Each press fired
+# both, and the menu that opened last won (Legends' Extra Equipment beat the map on M). From v7 on, the glue mod
+# applies new blocks in game too (KeyFixes), so the friends' feed updates get them without a new options.txt.
+# The map goes back on M (the Almanac's key); "=" is the minimap zoom again.
+key_key.diorama.open_map:key.keyboard.m
+# Legends' menus move to keys nothing else uses anywhere: Extra Equipment to "." (only Wands' stair toggle, with a
+# wand in hand), Mastery to 0 (` is Chest Tracker), Social off O (the shader menu) to Right Alt, Guild off J (Show Me
+# Your Skin's toggle) to F6.
+key_legendsmod.key.ability_12:key.keyboard.period
+key_legendsmod.key.mastery:key.keyboard.0
+key_legendsmod.key.ability_11:key.keyboard.right.alt
+key_legendsmod.key.guild:key.keyboard.f6
+# Corpse's death history (U) opened with the waypoint list: Right Shift. Palladium's equipment screen opened with
+# chat on "/": F8.
+key_key.corpse.death_history:key.keyboard.right.shift
+key_key.palladium.open_equipment:key.keyboard.f8

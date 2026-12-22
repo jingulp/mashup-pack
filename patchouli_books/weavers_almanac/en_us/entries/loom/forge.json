@@ -24,7 +24,8 @@
     },
     {
       "type": "patchouli:crafting",
-      "recipe": "antarchy:ultimate/ultimate_chestplate"
+      "recipe": "antarchy:ultimate/ultimate_chestplate",
+      "advancement": "mashup:way/open3"
     },
     {
       "type": "patchouli:crafting",

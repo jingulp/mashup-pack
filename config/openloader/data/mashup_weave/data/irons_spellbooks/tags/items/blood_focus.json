@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "antarchy:blood_crystal_shard",
+      "required": false
+    },
+    {
+      "id": "cataclysm:blood_clot",
+      "required": false
+    }
+  ]
+}

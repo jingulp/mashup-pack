@@ -1,0 +1,11 @@
+{
+  "type": "reliquary:inject_loot",
+  "conditions": [
+    {
+      "condition": "forge:loot_table_id",
+      "loot_table_id": "minecraft:chests/end_city_treasure"
+    }
+  ],
+  "loot_table": "mashup:inject/ender_city",
+  "loot_table_to_inject_into": "minecraft:chests/end_city_treasure"
+}

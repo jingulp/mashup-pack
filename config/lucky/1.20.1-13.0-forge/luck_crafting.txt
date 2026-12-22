@@ -46,4 +46,5 @@ waystones:warp_dust=4
 reliquary:zombie_heart=-5
 reliquary:catalyzing_gland=-10
 reliquary:withered_rib=-15
+roulettecasino:slot_machine_reel=20
 

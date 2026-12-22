@@ -86,6 +86,20 @@
       "advancement": "mashup:path/act3"
     },
     {
+      "type": "patchouli:spotlight",
+      "item": "palladium:heart_shaped_herb",
+      "text": "The Kingpin keeps a $(l)heart-shaped herb$() in his vault. Plant it in Farmer's Delight $(item)rich soil$() and feed it bone meal: now and then another sprouts on rich soil beside it. In a bowl it's the potion of kings, and the one who drinks it sees the Ancestral Plane.",
+      "title": "The Garden Regrown",
+      "advancement": "mashup:path/act3"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "wakanda:black_panther_necklace",
+      "text": "Vibranium drinks sound. With the $(l)Black Panther$() suit open, your steps, landings and the blocks you break make no vibrations: sculk sensors, shriekers and the $(l)Warden$() never hear you. The Warden can still smell you up close: walk through, don't linger.",
+      "title": "Silent Steps",
+      "advancement": "mashup:path/act3"
+    },
+    {
       "type": "patchouli:text",
       "text": "Arrzee's $(l)Chemical Composer$() mixes the world's reagents:$(li)electrum for a conductive serum$(li)a blaze's molten core for heat$(li)spider fangs for a neural mutagen$(li)a Bedlam's nightmare scale to phase$(li)a slime pearl to steady a mix",
       "title": "The Composer's Shelf",
@@ -100,7 +114,8 @@
       "type": "patchouli:spotlight",
       "item": "legends_superheroes:gamma_dust",
       "text": "A $(l)Mekanism Enrichment Chamber$() turns a polonium pellet into two gamma dust. Polonium comes from nuclear waste in a Solar Neutron Activator; a Chemical Crystallizer makes it into pellets.",
-      "title": "Gamma Dust"
+      "title": "Gamma Dust",
+      "advancement": "mashup:path/act3"
     },
     {
       "type": "patchouli:crafting",

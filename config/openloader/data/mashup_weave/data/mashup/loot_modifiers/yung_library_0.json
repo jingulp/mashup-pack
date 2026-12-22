@@ -1,0 +1,11 @@
+{
+  "type": "reliquary:inject_loot",
+  "conditions": [
+    {
+      "condition": "forge:loot_table_id",
+      "loot_table_id": "betterstrongholds:chests/grand_library"
+    }
+  ],
+  "loot_table": "mashup:inject/yung_library",
+  "loot_table_to_inject_into": "betterstrongholds:chests/grand_library"
+}

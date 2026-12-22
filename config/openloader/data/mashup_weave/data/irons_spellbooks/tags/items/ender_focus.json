@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "reliquary:nebulous_heart",
+      "required": false
+    }
+  ]
+}

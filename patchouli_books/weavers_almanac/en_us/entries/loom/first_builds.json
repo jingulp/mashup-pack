@@ -25,7 +25,8 @@
       "type": "patchouli:spotlight",
       "item": "create:brass_ingot",
       "text": "4. A $(l)blaze burner$() under a $(l)basin$() under a $(l)mechanical mixer$(): copper and zinc become $(l)brass$(), the door to Act II. Wear $(l)goggles$() to see how fast things turn and how much load your wheels can carry.",
-      "title": "4. Brass"
+      "title": "4. Brass",
+      "advancement": "mashup:way/open1"
     },
     {
       "type": "patchouli:text",

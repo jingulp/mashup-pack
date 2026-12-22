@@ -57,38 +57,38 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(l)Case Files$(): Fight a boss and the Batcomputer opens a file on its kind: from then on you hit that kind a quarter harder, and it hits you a fifth softer.$(br)$(li)Synthetic Kryptonite: Radioactive, and it answers only to Gotham. Burns whatever came from beyond Earth; a Kryptonian near it loses their powers.",
+      "text": "$(l)Case Files$(): Fight a boss and the Batcomputer opens a file on its kind: from then on you hit that kind a quarter harder, and it hits you a fifth softer. (Needs the Batcomputer's Mainframe within 5 blocks: How? shows it.)",
       "title": "Step IV",
       "advancement": "mashup:path/act3"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)Kryptonite Batarang: 6 damage, twice that to anything from beyond Earth (the Black Order, Thanos, the End's creatures). Metropolis goes dark for 8 seconds.$(br)$(li)Speed-Force Bola: Ties down whatever it hits for 5 seconds: a runaway horse, a boss. Anyone can throw it; Central City goes dark for 8.",
+      "text": "$(li)Synthetic Kryptonite: Radioactive, and it answers only to Gotham. Burns whatever came from beyond Earth; a Kryptonian near it loses their powers.$(br)$(li)Kryptonite Batarang: 6 damage, twice that to anything from beyond Earth (the Black Order, Thanos, the End's creatures). Metropolis goes dark for 8 seconds.",
       "advancement": "mashup:path/act3"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)Sonic Charge: Sonar: everything alive within 24 blocks shows through the walls for 10 seconds. Floors spiders, bugs and symbiotes. Anyone can throw it; Queens goes dark for 8 seconds.$(br)$(li)EMP Charge: Disarms traps (TNT within 4 blocks drops, tripwires are cut); golems, drones and machines stop in their tracks. Anyone can throw it; Malibu goes dark for 8 seconds.",
+      "text": "$(li)Speed-Force Bola: Ties down whatever it hits for 5 seconds: a runaway horse, a boss. Anyone can throw it; Central City goes dark for 8.$(br)$(li)Sonic Charge: Sonar: everything alive within 24 blocks shows through the walls for 10 seconds. Floors spiders, bugs and symbiotes. Anyone can throw it; Queens goes dark for 8 seconds.",
       "advancement": "mashup:path/act3"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)Grounding Spike: Grounds a fire out, defuses a charged creeper and drains a witch. Anyone can throw it; Asgard goes dark for 8 seconds.$(br)$(li)Batwing Remote: With the Autopilot module fitted, the Batwing flies to you.$(br)$(li)Bat-Missiles: For the Batwing's Missile Pods (16 a load). A blast that hurts foes, never blocks: 8 damage.",
+      "text": "$(li)EMP Charge: Disarms traps (TNT within 4 blocks drops, tripwires are cut); golems, drones and machines stop in their tracks. Anyone can throw it; Malibu goes dark for 8 seconds.$(br)$(li)Grounding Spike: Grounds a fire out, defuses a charged creeper and drains a witch. Anyone can throw it; Asgard goes dark for 8 seconds.$(br)$(li)Batwing Remote: With the Autopilot module fitted, the Batwing flies to you.",
       "advancement": "mashup:path/act3"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)Kryptonite Bat-Missiles: The blast carries kryptonite: twice the harm to anything from beyond Earth, and Metropolis goes dark for 8 seconds.$(br)$(li)Incendiary Bat-Missiles: Everything around where it lands catches fire (5 damage).$(br)$(li)Cryo Bat-Missiles: Everything around where it lands is frosted and slowed to a crawl (4 damage).",
+      "text": "$(li)Bat-Missiles: For the Batwing's Missile Pods (16 a load). A blast that hurts foes, never blocks: 8 damage.$(br)$(li)Kryptonite Bat-Missiles: The blast carries kryptonite: twice the harm to anything from beyond Earth, and Metropolis goes dark for 8 seconds.$(br)$(li)Incendiary Bat-Missiles: Everything around where it lands catches fire (5 damage).",
       "advancement": "mashup:path/act3"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)Seeker Bat-Missiles: Turns toward the nearest hostile creature ahead of it (7 damage).$(br)$(li)EMP Bat-Missiles: Golems, drones and machines stop where it lands; Malibu goes dark for 8 seconds.$(br)$(li)Smoke Bat-Missiles: A blinding cloud where it lands: whatever was after you loses you.$(br)$(li)Net Bat-Missiles: Pins everything where it lands for 5 seconds.",
+      "text": "$(li)Cryo Bat-Missiles: Everything around where it lands is frosted and slowed to a crawl (4 damage).$(br)$(li)Seeker Bat-Missiles: Turns toward the nearest hostile creature ahead of it (7 damage).$(br)$(li)EMP Bat-Missiles: Golems, drones and machines stop where it lands; Malibu goes dark for 8 seconds.$(br)$(li)Smoke Bat-Missiles: A blinding cloud where it lands: whatever was after you loses you.",
       "advancement": "mashup:path/act3"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)Utility Belt: Legends' belt, cut for the Batman suits.",
+      "text": "$(li)Net Bat-Missiles: Pins everything where it lands for 5 seconds.$(br)$(li)Utility Belt: Legends' belt, cut for the Batman suits.",
       "advancement": "mashup:path/act3"
     },
     {
@@ -149,7 +149,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Forensics Lab$(): for Case Files and Prep Time. Mechanical Crafters: steel, a spyglass, logic processors, an advanced computer, precision mechanisms.$(br)$(li)$(l)Kryptonite Synthesizer$(): for Synthetic Kryptonite. Mechanical Crafters: steel, plastic, tinted glass, a polonium pellet, advanced circuits.",
+      "text": "$(li)$(l)Forensics Lab$(): for Prep Time. Mechanical Crafters: steel, a spyglass, logic processors, an advanced computer, precision mechanisms.$(br)$(li)$(l)Kryptonite Synthesizer$(): for Synthetic Kryptonite. Mechanical Crafters: steel, plastic, tinted glass, a polonium pellet, advanced circuits.",
       "advancement": "mashup:path/act1"
     },
     {

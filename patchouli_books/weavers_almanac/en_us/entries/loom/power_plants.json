@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Alternators on water wheels run a workshop. A base needs a power plant.$(li)$(item)Heat Generator$(): burns wood or coal, and draws more from lava around it.$(li)$(item)Solar$() and $(item)Wind Generators$(): free, slow; wind is better the higher it stands, and in a storm (twice in rain, two and a half times in thunder).",
+      "text": "Alternators on water wheels run a workshop. A base needs a power plant.$(li)$(item)Heat Generator$(): burns wood or coal, and draws more from lava around it.$(li)$(item)Solar$() (silicon under glass) and $(item)Wind Generators$(): free, slow; wind is better the higher it stands, and in a storm (twice in rain, two and a half times in thunder).",
       "title": "Mekanism Generators"
     },
     {

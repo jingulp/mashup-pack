@@ -502,13 +502,15 @@ type=item,ID=mashup:prospector_pan@luck=0
 type=item,ID=mashup:tempest_vane@luck=1
 type=item,ID=mashup:ward_rug,amount=#rand(1,2)@luck=1
 
-/ ==== MASHUP: the heroes' leftovers (no out-of-act monsters: Lucky Blocks are early-game, design §22) ====
-type=item,ID=mashup:pumpkin_bomb,amount=#rand(2,4)@luck=0
-type=item,ID=mashup:smoke_bomb,amount=#rand(1,2)@luck=1
-type=item,ID=mashup:kingpin_cane@luck=2@chance=0.1
+/ ==== MASHUP: something to throw (no out-of-act monsters: Lucky Blocks are early-game, design §22) ====
+/ (2026-12-16 sweep: the Goblin's pumpkin bombs and Mysterio's smoke bombs left: they are their villains' own, found on
+/ them and in their lairs, never before the villain shows up)
+type=item,ID=minecraft:fire_charge,amount=#rand(2,4)@luck=0
+type=item,ID=minecraft:splash_potion,NBTTag=(Potion="minecraft:slowness"),amount=#rand(1,2)@luck=1
 type=item,ID=legends_superheroes:palladium_core@luck=1@chance=0.4
-type=item,ID=mashup:pym_particles,amount=#rand(1,2)@luck=2@chance=0.15
-type=item,ID=mashup:accelerator_conduit,amount=#rand(4,8)@luck=1@chance=0.4
+/ (2026-12-16 sweep) no story pieces: the Kingpin's cane is his alone, and Pym Particles and conduit come from the
+/ accelerator you build (§20.4). Its raw antimetal is fair game: you still need the machine.
+type=item,ID=antarchy:antimetal,amount=#rand(2,4)@luck=1@chance=0.4
 
 / ==== MASHUP: the Long Way (§42.7): a kitchen, and a little treasure ====
 type=item,ID=artifacts:snorkel@luck=1

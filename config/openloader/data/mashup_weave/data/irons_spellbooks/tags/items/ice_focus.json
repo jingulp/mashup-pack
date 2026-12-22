@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "reliquary:frozen_core",
+      "required": false
+    }
+  ]
+}

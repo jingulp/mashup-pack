@@ -30,6 +30,12 @@
       "text": "Someone ready to come with no room free waits by the fire till dark. Finish a room before dusk and they take it."
     },
     {
+      "type": "patchouli:spotlight",
+      "item": "create:schematicannon",
+      "text": "The $(l)Tinker$() sells a $(item)Schematic$() of a settler's cottage: a room with everything a house needs and a few cozy touches. Place it, then give it to a $(item)Schematicannon$() with gunpowder and the blocks, and the cannon builds it.$(br2)What the settler likes is up to you.",
+      "title": "A House by Cannon"
+    },
+    {
       "type": "patchouli:text",
       "text": "Later on, others come looking for a town like yours:$(li)the $(l)Engineer$(), once someone carries steel;$(li)the $(l)Dragon Keeper$(), once a dragon of your own flies near;$(li)the $(l)Quartermaster$(), once someone holds a piece of a Kaiju.$(br2)Each needs a house of their own, like the rest.",
       "title": "Later Arrivals"
@@ -59,6 +65,11 @@
     },
     {
       "type": "patchouli:text",
+      "text": "Beat one of the great foes and he presses its song onto a record for anyone who wants one.",
+      "advancement": "mashup:way/open2"
+    },
+    {
+      "type": "patchouli:text",
       "text": "Once someone writes a spell into a book, or casts one, the $(l)Acolyte$() comes from Kamar-Taj to see who. They sell ink, arcane essence, the Inscription Table, a copper spell book and three scrolls of the day, and buy paper, ink sacs, lapis and scrolls. An inscription table, scroll forge, cauldron or anvil of the Mystic Arts near their bed makes it home.",
       "title": "The Acolyte",
       "advancement": "mashup:way/open1"
@@ -77,13 +88,41 @@
     },
     {
       "type": "patchouli:text",
+      "text": "Once someone carries $(l)fluix$() or a computer, the Department of Damage Control sends a $(l)Salvage Agent$() to catalog it. They sell cable, blank patterns, certus, sky stone, a $(item)Meteorite Compass$(), disks and a holographic display, and buy quartz, redstone, spare fluix, printed pages and Stark circuits.",
+      "title": "The Salvage Agent",
+      "advancement": "mashup:way/open2"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Anything of AE2 or ComputerCraft, a holographic display or a Stark Computer near their bed makes it home.",
+      "advancement": "mashup:way/open2"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Once someone stands on the $(l)Broken Ring$() over the End's islands, $(l)Eitri$(), the last smith of Nidavellir, comes to see who. He sells ringmetal, an anvil and smithing templates (the Starfall trim, a netherite upgrade) and buys raw Uru, netherite scrap and gold. An anvil, a smithing table or a blast furnace near his bed makes it home.",
+      "title": "Eitri",
+      "advancement": "mashup:way/open4"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Once someone downs one of $(l)Ultron's sentries$(), $(l)Dr. Cho$(), who built his body in Seoul, comes to mend what he breaks. She sells healing potions, golden apples and carrots, glistering melon and a brewing stand, and buys spider eyes, phantom membranes, ghast tears and rabbit's feet. A brewing stand or an alchemist's cauldron near her bed makes it home.",
+      "title": "Dr. Cho",
+      "advancement": "mashup:way/open3"
+    },
+    {
+      "type": "patchouli:text",
       "text": "Once someone carries a piece of a $(l)fallen star$(), a $(l)Ravager$() follows it down. He sells rockets, a spyglass, $(item)Star Charts$(), sky stone and shulker shells, and buys diamonds, netherite scrap and gold. Starglass or ringmetal near his bunk makes it home.",
       "title": "The Ravager",
       "advancement": "mashup:way/open4"
     },
     {
       "type": "patchouli:text",
-      "text": "When Doom has fallen, $(l)Free Latveria$() sends its $(l)Envoy$() to the town that freed it. He sells Latverian Steel and salvaged Doombot Cores, bells and banners, and buys iron and wheat to rebuild. A bell near his bed makes it home: in Doomstadt they ring them now just to hear them.",
+      "text": "Each day he has one $(l)contract$(): a piece of salvage from somewhere far. Bring it in your hand. Keep at it and he cuts you in on something rare.",
+      "advancement": "mashup:way/open4"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "When Doom has fallen, $(l)Free Latveria$() sends its $(l)Envoy$() to the town that freed it. He sells bells, banners and lanterns, and buys iron and wheat to rebuild, and Latverian Steel and Doombot Cores to melt Doom's war machine into plows. A bell near his bed makes it home: in Doomstadt they ring them now just to hear them.",
       "title": "The Envoy",
       "advancement": "mashup:villains/doom"
     },
@@ -95,6 +134,11 @@
     {
       "type": "patchouli:text",
       "text": "The others will tell you what they miss, if you listen."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A trader who is at home and has a cozy room (rugs, flowers, lanterns, shelves, candles) is happy, and a happy trader sells a $(item)Waystone$(), one a day, cut from a stone that suits them. Set it wherever you roam: it's a way back to town.",
+      "title": "A Way Home"
     },
     {
       "type": "patchouli:text",
@@ -148,7 +192,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Tesla Coils and barbed wire hurt anything that comes near, but never the townsfolk: they know where not to stand. Set a coil by each door, power it from the Hearth's comparator, and the raid meets a wall of sparks. Barbed wire around the walls slows whatever climbs them.",
+      "text": "Tesla Coils and barbed wire hurt anything that comes near, but never the townsfolk: they know where not to stand. Set a coil by each door, power it from the Hearth's comparator, and the raid meets a wall of sparks (its crown is wound from Project Red gold coils). Barbed wire around the walls slows whatever climbs them.",
       "title": "Coils and Wire",
       "advancement": "mashup:way/open1"
     },
@@ -178,19 +222,19 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Set a Reliquary $(item)Interdiction Torch$() beside the Hearth and raiders can't come near the fire to put it out, though they still shoot from where they stand. It holds Mysterio's drones off. Doom's machines walk straight through it, and no villain or Kaiju cares for it.",
+      "text": "Set a Reliquary $(item)Interdiction Torch$() beside the Hearth and raiders can't come near the fire to put it out, though they still shoot from where they stand. It holds Mysterio's drones and Ultron's sentries off. Doom's machines walk straight through it, and no villain or Kaiju cares for it.",
       "title": "A Torch for the Fire",
       "advancement": "mashup:way/open2"
     },
     {
       "type": "patchouli:text",
-      "text": "Put a computer beside the Hearth and it becomes a peripheral:$(li)getTown(): lit, raid, day, act, and every trader: living here, at home, lost, or ready to come$(li)isRaid()$(li)getCatch(): the Angler's catch of the day$(li)ring(): the bell, as an alarm",
+      "text": "Put a computer beside the Hearth and it becomes a peripheral:$(li)getTown(): lit, raid, day, act, and every trader: living here, at home, lost, or ready to come$(li)isRaid()$(li)getCatch(): the Angler's catch of the day$(li)getContract(): the Ravager's",
       "title": "Hearth and Computers",
       "advancement": "mashup:way/open2"
     },
     {
       "type": "patchouli:text",
-      "text": "A raid starting or ending sends the event hearth_raid.",
+      "text": "$(li)ring(): the bell, as an alarm$(br2)A raid starting or ending sends the event hearth_raid.",
       "advancement": "mashup:way/open2"
     },
     {

@@ -3,7 +3,7 @@ version = 1
 biomeColorRain = true
 
 [biomes]
-mushroomSporeDensity = 0.5
+mushroomSporeDensity = 0.0
 mushroomSporeBiomes = [
     "minecraft:mushroom_fields"
 ]

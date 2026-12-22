@@ -12,13 +12,19 @@
     {
       "type": "patchouli:spotlight",
       "item": "create:blaze_burner",
-      "text": "Uru: a basin over a $(l)superheated$() burner, under a press, makes a billet; a line of press, spout and deployer hammers it into two ingots. The $(l)palladium arc reactor$() and the $(l)Phantom Projector$() are assembled on lines too.",
+      "text": "Uru: a basin over a $(l)superheated$() burner, under a press, makes a billet; a line of press, spout and deployer hammers it into two ingots. The $(l)palladium arc reactor$() is assembled on a line too, and so are some of the roads' later gear.",
       "title": "Forged"
     },
     {
       "type": "patchouli:text",
       "text": "The $(l)Batwing$() needs a hangar beside the Batcomputer: a turning turntable on a black pad, a tank of fuel, a mechanical arm. The $(l)Mark I$() needs a cave workshop: blast furnace, anvil, a hand-cranked press, a barrel. The $(l)accelerator$() runs only while Create spins its emitter at 64 RPM.",
       "title": "Hangars and Caves"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Case Files$() needs the Batcomputer's mainframe: a powered $(l)ME Controller$() and an $(l)ME Drive$() (Applied Energistics), and a big screen of six $(l)Advanced Monitors$() with an $(l)Advanced Computer$() (ComputerCraft), all within 5 blocks of the bench.",
+      "title": "The Mainframe",
+      "advancement": "mashup:path/act3"
     }
   ],
   "advancement": "mashup:path/act1"

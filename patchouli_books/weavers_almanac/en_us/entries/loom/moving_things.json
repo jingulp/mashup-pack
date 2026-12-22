@@ -15,8 +15,12 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Project Red$(): red alloy wire runs redstone anywhere, bundled cable carries sixteen signals in one line, and its logic gates (timers, counters, latches) save you building them from torches. A sequencer gate makes a Sequenced Gearshift, a timer gate a Pulse Timer.$(br2)For moving things by water, see $(l)River Freight$().",
+      "text": "$(li)$(l)Project Red$(): red alloy wire runs redstone anywhere, bundled cable carries sixteen signals in one line, and its logic gates (timers, counters, latches) save you building them from torches. A sequencer gate makes a Sequenced Gearshift, a timer gate a Pulse Timer; a segment display glows through polished rose quartz.",
       "title": "Wires"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "For moving things by water, see $(l)River Freight$()."
     }
   ]
 }

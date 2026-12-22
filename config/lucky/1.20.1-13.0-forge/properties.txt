@@ -1,1 +1,2 @@
 doDropsOnRightClick=false
+showUpdateMessage=false

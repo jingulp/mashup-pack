@@ -27,11 +27,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(l)Blue-white arcs (science):$() he flies on jet boots, fires charged gauntlet blasts (step aside when he glows), blasts you back if you crowd him, and his force field throws arrows back as energy, so close in once it drops."
+      "text": "$(l)Blue-white arcs (science):$() he flies on jet boots, fires charged gauntlet blasts (step aside when he glows), blasts you back if you crowd him, and his force field throws arrows back as energy (spells pass through), so close in once it drops."
     },
     {
       "type": "patchouli:text",
-      "text": "$(l)Green runes (sorcery):$() that power comes from the sanctum above the laboratory. Four candles burn there round a ring of soul fire, and threads of blue flame run from them down to him. Snuff the candles and he sends fewer demons; snuff all four and his spirit can't leave his body. He relights them from the soul fire, so put that out too. And when Doom says kneel... kneel."
+      "text": "$(l)Green runes (sorcery):$() that power comes from the sanctum above the laboratory. Four candles burn there round a ring of soul fire, and threads of blue flame run from them down to him. Snuff the candles and he sends fewer demons; snuff all four and his spirit can't leave his body. He relights them from the soul fire, so put that out too. His runes catch spells: use steel. And when Doom says kneel... kneel."
     }
   ],
   "advancement": "mashup:path/act5"

@@ -20,7 +20,8 @@
     },
     {
       "type": "patchouli:crafting",
-      "recipe": "mashup:heroes/antimetal_charge"
+      "recipe": "mashup:heroes/antimetal_charge",
+      "advancement": "mashup:path/act2"
     }
   ],
   "advancement": "mashup:path/act1"

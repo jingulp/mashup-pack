@@ -1,0 +1,11 @@
+{
+  "type": "reliquary:inject_loot",
+  "conditions": [
+    {
+      "condition": "forge:loot_table_id",
+      "loot_table_id": "pantheonsent:chest/dig_site_barrels"
+    }
+  ],
+  "loot_table": "mashup:inject/dig_site",
+  "loot_table_to_inject_into": "pantheonsent:chest/dig_site_barrels"
+}

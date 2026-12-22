@@ -16,7 +16,7 @@
     {
       "type": "patchouli:spotlight",
       "item": "createaddition:alternator",
-      "text": "An $(l)alternator$() on a turning shaft makes electricity (Forge Energy). A water wheel and an alternator are enough to run one machine.",
+      "text": "An $(l)alternator$() on a turning shaft makes electricity (Forge Energy). A water wheel and an alternator are enough to run one machine. Its twin, the $(l)electric motor$(), runs the other way, power in and turning out, with a Project Red motor at its heart.",
       "title": "Power from a Wheel"
     },
     {

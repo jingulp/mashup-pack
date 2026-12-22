@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "alpha_below:ruby",
+      "required": false
+    },
+    {
+      "id": "legendsmod:ruby",
+      "required": false
+    }
+  ]
+}

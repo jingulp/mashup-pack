@@ -27,7 +27,8 @@
     {
       "type": "patchouli:spotlight",
       "item": "mashup:adamantium_plating",
-      "text": "From Ultron: hold a tool or armor piece in your off-hand and use the plating: it never breaks again."
+      "text": "From Ultron: hold a tool or armor piece in your off-hand and use the plating: it never breaks again.",
+      "advancement": "mashup:path/act2"
     },
     {
       "type": "patchouli:spotlight",
@@ -42,7 +43,8 @@
     {
       "type": "patchouli:spotlight",
       "item": "mashup:thanos_sword",
-      "text": "Thanos's double-edged sword: an Act V blade. Use it to spin and cut everything around you."
+      "text": "Thanos's double-edged sword: an Act V blade. Use it to spin and cut everything around you.",
+      "advancement": "mashup:path/act4"
     },
     {
       "type": "patchouli:spotlight",
@@ -52,45 +54,54 @@
     {
       "type": "patchouli:spotlight",
       "item": "mashup:fishbowl_helm",
-      "text": "Mysterio's own dome: invisible creatures and decoys within 16 blocks glow, and Loki's illusions can't fool you. From Mysterio."
+      "text": "Mysterio's own dome: invisible creatures and decoys within 16 blocks glow, and Loki's illusions can't fool you. From Mysterio.",
+      "advancement": "mashup:path/act2"
     },
     {
       "type": "patchouli:spotlight",
       "item": "mashup:norn_stone",
-      "text": "Three seconds unseen, and every monster near you forgets you. Once a minute. From Loki, when he finally falls."
+      "text": "Three seconds unseen, and every monster near you forgets you. Once a minute. From Loki, when he finally falls.",
+      "advancement": "mashup:path/act3"
     },
     {
       "type": "patchouli:spotlight",
       "item": "mashup:doom_mask",
-      "text": "Doom's Mask: a helmet a little better than netherite. See in the dark; blindness, darkness and nausea can't touch you. Mend it with Latverian Steel."
+      "text": "Doom's Mask: a helmet a little better than netherite. See in the dark; blindness, darkness and nausea can't touch you. Mend it with Latverian Steel.",
+      "advancement": "mashup:path/act5"
     },
     {
       "type": "patchouli:spotlight",
       "item": "mashup:latverian_steel",
-      "text": "Latverian Steel: works as an Ultimate-armor alloy (Antarchy) and mends Doom's Mask. From Doom, his Doombots and his castle. Once Latveria is free, Doomstadt's smiths forge it for emeralds."
+      "text": "Latverian Steel: works as an Ultimate-armor alloy (Antarchy) and mends Doom's Mask. From Doom, his Doombots and his castle. Once Latveria is free, Doomstadt's smiths forge it for emeralds.",
+      "advancement": "mashup:path/act5"
     },
     {
       "type": "patchouli:spotlight",
       "item": "mashup:doombot_core",
-      "text": "Doombot Core: makes a Mekanism Teleportation Core, and later machines will burn it too. From Doombots, and once Latveria is free, from Doomstadt's scholars. Create's crushing wheels strip one for iron, gold and redstone, now and then an emerald or a scrap of Latverian steel."
+      "text": "Doombot Core: makes a Mekanism Teleportation Core, and later machines will burn it too. From Doombots, and once Latveria is free, from Doomstadt's scholars. Create's crushing wheels strip one for iron, gold and redstone, now and then an emerald or a scrap of Latverian steel.",
+      "advancement": "mashup:path/act5"
     },
     {
       "type": "patchouli:crafting",
-      "recipe": "mashup:compat/teleportation_core_from_doombot"
+      "recipe": "mashup:compat/teleportation_core_from_doombot",
+      "advancement": "mashup:path/act5"
     },
     {
       "type": "patchouli:spotlight",
       "item": "mashup:time_platform",
-      "text": "Doom's Time Platform, built: crouch-use a lodestone compass on it to set where it goes (any world), feed it a million FE, and right-click with an empty hand. Everyone standing on it goes."
+      "text": "Doom's Time Platform, built: crouch-use a lodestone compass on it to set where it goes (any world), feed it a million FE, and right-click with an empty hand. Everyone standing on it goes.",
+      "advancement": "mashup:path/act5"
     },
     {
       "type": "patchouli:crafting",
-      "recipe": "mashup:heroes/time_platform"
+      "recipe": "mashup:heroes/time_platform",
+      "advancement": "mashup:path/act5"
     },
     {
       "type": "patchouli:spotlight",
       "item": "mashup:infinity_gauntlet",
-      "text": "Use: shockwave. Sneak-use: dawn and clear skies. Use on a creature: it fights for you a while. Carried: cheat death every 20 minutes. Deliberately not a weapon."
+      "text": "Use: shockwave. Sneak-use: dawn and clear skies. Use on a creature: it fights for you a while. Carried: cheat death every 20 minutes. Deliberately not a weapon.",
+      "advancement": "mashup:path/act4"
     }
   ],
   "advancement": "mashup:path/act1"

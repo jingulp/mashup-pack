@@ -74,4 +74,15 @@
 	#that a structure's chests, frames and armor stands were built holding wait in the chest until their act opens.
 	#The villains' lairs and their rewards are not touched.
 	lootByAct = true
+	#A settler who is ready to move in calls out in chat now and then (design §49.47), the way Terraria's townsfolk
+	#do: what a room needs when no house is free, or that they'll come in the morning. Their arrival is called to
+	#everyone too. Off: they only speak to players near the fire, and JP mentions them once a day.
+	settlerCalls = true
+	#A player who respawns, teleports or joins gets the chunks around them first, then the rest outward
+	#(vanilla sends them row by row, so on a slow connection the ground under you came halfway through). Design §54.2.
+	chunksNearestFirst = true
+	#Powers a hero mod hands out for a deed (struck by lightning under the right potions, phantoms slain, a blast
+	#taken in lava: Arrzee's Speedforce, Impasse, Napturgy, Nuclear Fusion and the rest) keep to The Path (design §33.10):
+	#until the mod's act is open, the deed does nothing. A command typed by an op still grants any power.
+	powersByAct = true
 

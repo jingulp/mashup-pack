@@ -11,7 +11,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(item)Hunter's Handgun$(): a pistol built from a barrel, grip and hammer assembly; it fires magazines you make.$(li)$(item)Phoenix Down$(): carried, it saves you from one death.$(li)$(item)Sojourner's Staff$(): places your torches from afar.$(li)$(item)Harvest Rod$(): bonemeal and harvest from a distance.",
+      "text": "$(li)$(item)Hunter's Handgun$(): a pistol built from a steel barrel, a grip and a hammer; it fires magazines you make.$(li)$(item)Phoenix Down$(): carried, it saves you from one death.$(li)$(item)Sojourner's Staff$(): places your torches from afar.$(li)$(item)Harvest Rod$(): bonemeal and harvest from a distance.",
       "title": "Worth Making"
     },
     {
@@ -21,7 +21,7 @@
     {
       "type": "patchouli:spotlight",
       "item": "reliquary:rending_gale",
-      "text": "The wind drifts anyone flying under open sky. Hold a $(item)Rending Gale$() and it can't: the wind is yours. Fly with it at your back and it carries you; turn into it and it lets you be."
+      "text": "The wind drifts anyone flying under open sky. Hold a $(item)Rending Gale$(), a rod round a Create propeller, and it can't: the wind is yours. Fly with it at your back and it carries you; turn into it and it lets you be."
     },
     {
       "type": "patchouli:text",
