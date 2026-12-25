@@ -375,7 +375,7 @@ hash = "a5ba22e63061c1fb67f0f895f17681351eaeccc225faef966c29ee630593275e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "566091527de7ec53e786200f2f8efbf1c34087393a52813ca7a1154c8e616c4b"
+hash = "9a5d818106900d12b3950614ac36370aa0a08e54ce05274b7dd127b4ef25e1c6"
 
 [[files]]
 file = "config/farmersdelight-client.toml"
@@ -4566,7 +4566,7 @@ hash = "347eee3037808a91e15687d92756981ac6954eef76d8a5c2b708044bd5fac2d6"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "5c5dc949856e668a705a1c172016cbb08b5d22c0e77eb9af2020ad90f9e5ed2d"
+hash = "a0f8211f385c499a11675e8d7198722d984f6971f4d4ef7311f15ead5c10b02f"
 
 [[files]]
 file = "config/palladium-client.toml"
@@ -4822,11 +4822,11 @@ hash = "483f1a0209c8509c1505b15bed44108ee57e8b233152dafa1be0311c686d941a"
 
 [[files]]
 file = "config/showmeyourskin.json"
-hash = "38370e85f7811da85df77d5b2bac9217343dfccd86a08452b562fae5d50e229f"
+hash = "242b4fdba1d0ff3fa53db71e3bc15e5902827ba80dd9469d177336749b38afab"
 
 [[files]]
 file = "config/sizeable_foliage.properties"
-hash = "5ba365b22f90789a556a36f457cfdcb05d48c35ab22525f4dd5ad906c3b10105"
+hash = "c090279c725f517eb75b153b98436687ced80116e01425541369ab8944661726"
 
 [[files]]
 file = "config/skinlayers.json"
@@ -5399,7 +5399,7 @@ metafile = true
 
 [[files]]
 file = "mods/mashup.pw.toml"
-hash = "748c523ea357896715df5e2061c7493646c827364fe672cd04ba63ec14e4f627"
+hash = "b2c9143b7300e763651089369b55d3222f22249e515c22041fa59b9408f2f816"
 metafile = true
 
 [[files]]
@@ -6086,11 +6086,11 @@ hash = "84bf5dbf5ba45e452cd773f45d9a4242142ef54bdebd2c22222ca0902bb9b3a8"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/villains/kingpin.json"
-hash = "41c466a0d1bc56f372204fcca84896e972d863cd010a223d0f7283fa61797a1e"
+hash = "a36e9edb9f24633af980fe443b93811518c3a008deabaf97d56921635a9a8b24"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/villains/latveria.json"
-hash = "729adf3efc78de36e4dff6b7827002085720cb66ac5b3e4c4d41f540edb16a0b"
+hash = "ae35e1b5df406cc4705f387329d47074e8d30a4fc997b7326f21ebd39b07597f"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/villains/mysterio.json"

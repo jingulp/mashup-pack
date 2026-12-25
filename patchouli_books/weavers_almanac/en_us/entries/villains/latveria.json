@@ -45,6 +45,23 @@
       "type": "patchouli:text",
       "text": "The first Doom is a Doombot. Machines can't work magic, so it fights with science alone. The real one can, and when you hit him hard he may swap places with a Doombot.",
       "title": "Which Doom?"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:latverian_stone",
+      "text": "Once Latveria is free, Doomstadt's $(l)masons$() sell what the town was built on: $(item)Latverian Stone$(), blackstone seamed with Latverian Steel. A $(item)beacon$() stands on it as it does on iron. Stairs, slabs and walls too (a stonecutter cuts them)."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:latverian_stone_stairs"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:latverian_stone_slab"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:latverian_stone_wall"
     }
   ],
   "advancement": "mashup:path/act5"

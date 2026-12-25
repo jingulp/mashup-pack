@@ -5,4 +5,4 @@ side = "both"
 [download]
 url = "https://raw.githubusercontent.com/jingulp/mashup-pack/main/jars/mashup.jar"
 hash-format = "sha256"
-hash = "dbbaf07f42326d68f4eb7dc0bc8e645c6e4d8465a390fd38aa4b1ce1167d062f"
+hash = "4fc04bfac04bcb8fb802bc81f4c88209e9aaccf4fa3af9b4dbe202deef9b32d6"

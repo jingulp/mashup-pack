@@ -31,7 +31,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Stay out of reach when he crouches (the cane sweep), sidestep the bull rush, and when the bell rings at the stair, his men are coming up."
+      "text": "Stay out of reach when he crouches (the cane sweep), sidestep the bull rush, and when the bell rings at the stair, his men are coming up. They have a price too: use $(item)emeralds$() on one and he goes home. Buy every man he calls and he loses his temper."
     }
   ]
 }
