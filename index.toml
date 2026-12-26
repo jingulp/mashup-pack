@@ -375,7 +375,7 @@ hash = "a5ba22e63061c1fb67f0f895f17681351eaeccc225faef966c29ee630593275e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "9a5d818106900d12b3950614ac36370aa0a08e54ce05274b7dd127b4ef25e1c6"
+hash = "6eea11c03c14ee39f5bd14b8f2d12821e4a5a6ffd314278745683a91b69d4451"
 
 [[files]]
 file = "config/farmersdelight-client.toml"
@@ -4566,7 +4566,7 @@ hash = "347eee3037808a91e15687d92756981ac6954eef76d8a5c2b708044bd5fac2d6"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "a0f8211f385c499a11675e8d7198722d984f6971f4d4ef7311f15ead5c10b02f"
+hash = "8d439894e95893b4732b815c6655232d1bec75f54f7088afff2bbf4ceb75e4bb"
 
 [[files]]
 file = "config/palladium-client.toml"
@@ -4822,11 +4822,11 @@ hash = "483f1a0209c8509c1505b15bed44108ee57e8b233152dafa1be0311c686d941a"
 
 [[files]]
 file = "config/showmeyourskin.json"
-hash = "242b4fdba1d0ff3fa53db71e3bc15e5902827ba80dd9469d177336749b38afab"
+hash = "483052a30f622f60c63c8c0277dd4f2315a6d236e71c3f088c78778e84e107ed"
 
 [[files]]
 file = "config/sizeable_foliage.properties"
-hash = "c090279c725f517eb75b153b98436687ced80116e01425541369ab8944661726"
+hash = "c0c0750cb6319cd077db15ff0562b420128dbffa577f0d9691ff2b81d71e4acc"
 
 [[files]]
 file = "config/skinlayers.json"
@@ -5399,7 +5399,7 @@ metafile = true
 
 [[files]]
 file = "mods/mashup.pw.toml"
-hash = "b2c9143b7300e763651089369b55d3222f22249e515c22041fa59b9408f2f816"
+hash = "d1f383acd8939b04deb17fb9811c02383c86d4f098d2c9bf36a37d226c461c28"
 metafile = true
 
 [[files]]
@@ -6226,7 +6226,7 @@ hash = "8db1460bde5ddd2b86937d0418025375966c45833da139fe5bf440e80c41343d"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/worlds/deep_places.json"
-hash = "df5d28b9fc09c4115f4e64267cfb6151f057dda0ac392e689dabc2525f6ccf1b"
+hash = "b507ede1eb521565ef318b322058708edecbf0bc557d3918f0370de5d9ba516e"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/worlds/fallen_stars.json"

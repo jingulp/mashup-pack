@@ -11,6 +11,12 @@
     },
     {
       "type": "patchouli:crafting",
+      "recipe": "mashup:boom_rod",
+      "text": "Point it at something up to 100 blocks away and use it: lightning strikes there. It leaves you, villagers and pets alone. It does set fires.",
+      "advancement": "mashup:way/open1"
+    },
+    {
+      "type": "patchouli:crafting",
       "recipe": "mashup:dowsing_rod",
       "text": "Hold a bit of a metal in your other hand (raw, ingot, nugget or dust) and use the rod. If that metal's ore lies within twenty blocks, a silver thread runs to it through the stone, and the chime rises the closer it is. It hears the Weave's metals: zinc, osmium, tin, titanium and the rest. Iron, gold and diamonds you find the old way."
     },
