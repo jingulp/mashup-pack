@@ -6,12 +6,12 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "$(l)Craft first:$() A $(item)Coercion Deriver$(), a $(item)Force Field Projector$() and a shape for it ($(item)Cube Mode$(), $(item)Sphere Mode$(), Tube, Pyramid...). Scale Modules make the field bigger; a $(item)Fortron Capacitor$() spreads the energy to more projectors.",
+      "text": "$(l)Craft first:$() A $(item)Coercion Deriver$(), a $(item)Force Field Projector$() and a shape for it ($(item)Cube Mode$(), $(item)Sphere Mode$(), Tube, Pyramid...). Scale Modules make the field bigger. A $(item)Fortron Capacitor$() between them hands the energy on.",
       "title": "How to Start"
     },
     {
       "type": "patchouli:text",
-      "text": "$(l)Powered by:$() Electricity (FE) into the Coercion Deriver, which turns it into $(l)Fortron$(), the field's own energy.$(br2)$(l)Makes:$() A wall of force round whatever you love. Nothing walks through it; Kaiju tear through it, slowly."
+      "text": "$(l)Powered by:$() Electricity (FE) into the Coercion Deriver, which turns it into $(l)Fortron$(), and a lever on all three: red is off, blue is on.$(br2)$(l)Makes:$() A wall of force round whatever you love. Nothing walks through it; Kaiju tear through it, slowly."
     },
     {
       "type": "patchouli:text",

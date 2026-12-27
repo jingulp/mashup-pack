@@ -30,7 +30,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(l)Craft first:$() A $(item)Workbench Plus$() first (iron, gold and diamond blocks and redstone): the quarry is made in it, from 32 diamonds, 32 gold, 64 iron, 16 redstone and 4 ender pearls, and so is the $(item)Marker Plus$(). Set markers round the square you want dug.",
+      "text": "$(l)Craft first:$() A $(item)Workbench Plus$() first (iron, gold and diamond blocks and redstone): the quarry is made in it, from 32 diamonds, 32 gold, 64 iron, 16 redstone and 4 ender pearls, and so is the $(item)Marker Plus$(). Three markers in an L, click the corner one, and set the quarry down touching one of them.",
       "title": "How to Start"
     },
     {

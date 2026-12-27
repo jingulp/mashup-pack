@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Dragons are not pets you buy. Each one has moods, a home, favorite foods and a $(l)trust ladder$() you climb step by step. Your $(item)Book of Dragons$() records what you learn about each species and shows which step a dragon wants next.",
+      "text": "Dragons are not pets you buy. Each one has moods, a home, favorite foods and a $(l)trust ladder$() you climb step by step. The $(item)Book of Dragons$() (in this book's Index, under Dragons) records what you learn about each species and shows which step a dragon wants next.",
       "title": "Dragons"
     },
     {

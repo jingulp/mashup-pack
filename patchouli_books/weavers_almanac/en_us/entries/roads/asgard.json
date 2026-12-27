@@ -82,7 +82,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Uru Billet$(): a Basin over a superheated Blaze Burner, under a Mechanical Press: a netherite ingot, two storm shards, two Asgardian steel and 1,000 mB of lava. Then Press, Spout (water), Deployer (a Lightning Bottle), Press, twice round: two Uru ingots.$(br2)$(li)$(l)Dwarven Crucible$(): for Jarnbjorn and Worthy. Mechanical Crafters: gold, a storm shard, Asgardian steel, a basin, a blaze burner.",
+      "text": "$(li)$(l)Uru Billet$(): a Basin over a superheated Blaze Burner, under a Mechanical Press: a netherite ingot, two storm shards, two Asgardian steel and 1,000 mB of lava. Then Press, Spout (water), Deployer (a Bottle o' Lightning), Press, twice round: two Uru ingots.$(br2)$(li)$(l)Dwarven Crucible$(): for Jarnbjorn and Worthy. Mechanical Crafters: gold, a storm shard, Asgardian steel, a basin, a blaze burner.",
       "advancement": "mashup:path/act1"
     },
     {

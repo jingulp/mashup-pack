@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Create shows you how, block by block. Hover over any Create block in your inventory or in JEI and $(l)hold W$(): its $(l)Ponder$() scene plays the machine being built, with notes. Press $(l)Esc$(), click the $(l)goggles$() beside Give Feedback, then $(l)Ponder Index$() to browse them all.",
+      "text": "Create shows you how, block by block. Look at any Create block and press $(k:mashup.about), then $(l)Watch it built$(). Or point at it in your inventory or JEI and $(l)hold W$(): its $(l)Ponder$() scene plays the machine being built, with notes. Press $(l)Esc$(), click the $(l)goggles$() beside Give Feedback, then $(l)Ponder Index$() to browse them all.",
       "title": "Watch First"
     },
     {

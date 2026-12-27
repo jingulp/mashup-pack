@@ -11,12 +11,12 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(l)Powered by:$() Electricity (FE) through Mekanism's $(item)Universal Cables$(). Your first supply: an $(item)Alternator$() turned by a water wheel (see below), or by a diesel engine once you have oil.$(br2)$(l)Makes:$() More metal from every ore: three raw ores make four dusts, and an ore block (mined with Silk Touch) makes two. Smelt the dusts into ingots. It also makes flint from gravel."
+      "text": "$(l)Powered by:$() Electricity (FE) through Mekanism's $(item)Universal Cables$(). Your first supply: an $(item)Alternator$() turned by two water wheels and some cogs (see below), or by a diesel engine once you have oil.$(br2)$(l)Makes:$() More metal from every ore: three raw ores make four dusts, and an ore block (mined with Silk Touch) makes two. Smelt the dusts into ingots. It also makes flint from gravel."
     },
     {
       "type": "patchouli:spotlight",
       "item": "createaddition:alternator",
-      "text": "An $(l)alternator$() on a turning shaft makes electricity (Forge Energy). A water wheel and an alternator are enough to run one machine. Its twin, the $(l)electric motor$(), runs the other way, power in and turning out, with a Project Red motor at its heart.",
+      "text": "An $(l)alternator$() on a turning shaft makes electricity (Forge Energy). It needs 30 RPM; a water wheel makes 8. Two wheels, then a big cog onto a small one, twice over, will run one machine. Its twin, the $(l)electric motor$(), runs the other way, power in and turning out, with a Project Red motor at its heart.",
       "title": "Power from a Wheel"
     },
     {

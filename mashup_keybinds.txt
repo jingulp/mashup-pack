@@ -62,3 +62,7 @@ key_legendsmod.key.guild:key.keyboard.f6
 # chat on "/": F8.
 key_key.corpse.death_history:key.keyboard.right.shift
 key_key.palladium.open_equipment:key.keyboard.f8
+# --- v8 (2026-12-25, design §55): O is the guide's key ("What's this?" on anything you look at or point at). The shader
+# menu gives it up; it stays a click away in Video Settings.
+key_iris.keybind.shaderPackSelection:key.keyboard.unknown
+key_key.mashup.about:key.keyboard.o

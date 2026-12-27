@@ -17,7 +17,16 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)The $(l)Bookmaker$() once someone has played at a casino.$(li)The $(l)Prospector$() once someone has dug down into the deepslate.$(li)The $(l)Angler$() once someone has caught a few fish."
+      "text": "$(li)The $(l)Bookmaker$() once someone has played at a casino.$(li)The $(l)Prospector$() once someone has dug down into the deepslate.$(li)The $(l)Angler$() once someone has caught a few fish.$(li)The $(l)Carpenter$() once JP has a roof over him."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Everyone who moves in knows one part of this world, and likes to show it: the $(l)Tinker$() Create, the $(l)Carpenter$() chisels, roofs and furniture, the $(l)Engineer$() Mekanism. Talk to them. They ask for one small thing at a time, and pay with what the next one needs.",
+      "title": "Neighbors Who Teach"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "What you've been asked is on this book's $(l)To Do$() page. There's no hurry, and they'll trade with you either way."
     },
     {
       "type": "patchouli:spotlight",
