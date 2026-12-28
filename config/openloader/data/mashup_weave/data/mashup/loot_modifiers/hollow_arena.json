@@ -1,0 +1,11 @@
+{
+  "type": "reliquary:inject_loot",
+  "conditions": [
+    {
+      "condition": "forge:loot_table_id",
+      "loot_table_id": "foolish:chests/kolosseum_chests"
+    }
+  ],
+  "loot_table": "mashup:inject/hollow_arena",
+  "loot_table_to_inject_into": "foolish:chests/kolosseum_chests"
+}

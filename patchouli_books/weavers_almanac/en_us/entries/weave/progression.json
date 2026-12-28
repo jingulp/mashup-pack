@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "$(l)Arrival$() (days 1-5): roads, villages, Civilization trade, Lucky Blocks, your first dragon sighting.$(br2)$(l)Settler$() (5-20): titanium and uranium (Antarchy), tame your first dragon, first machines, a roar out at sea some night, your first copper Restoration Stand.",
+      "text": "$(l)Arrival$() (days 1-5): roads, villages, Civilization trade, Lucky Blocks, your first dragon sighting.$(br2)$(l)Settler$() (5-20): titanium and uranium (Antarchy), tame your first dragon, first machines, your first copper Restoration Stand.",
       "title": "Tiers"
     },
     {

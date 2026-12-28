@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "dimdoors:gold_door"
+    },
+    {
+      "item": "minecraft:ender_pearl"
+    },
+    {
+      "item": "dimdoors:world_thread"
+    },
+    {
+      "item": "dimdoors:world_thread"
+    },
+    {
+      "item": "dimdoors:world_thread"
+    },
+    {
+      "item": "dimdoors:world_thread"
+    },
+    {
+      "item": "dimdoors:world_thread"
+    },
+    {
+      "item": "dimdoors:world_thread"
+    },
+    {
+      "item": "create:precision_mechanism"
+    }
+  ],
+  "result": {
+    "item": "dimdoors:item_ag_dim_dimdoors_gold_door",
+    "count": 1
+  }
+}

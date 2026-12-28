@@ -1,12 +1,8 @@
 {
-  "type": "minecraft:crafting_shapeless",
-  "category": "misc",
-  "ingredients": [
-    {
-      "item": "alpha_below:ruby"
-    }
-  ],
-  "result": {
-    "item": "projectred_core:ruby"
-  }
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "alpha_below:ruby"
+  },
+  "result": "projectred_core:ruby",
+  "count": 1
 }

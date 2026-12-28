@@ -1,0 +1,48 @@
+{
+  "name": "Twelve Eyes",
+  "icon": "endrem:old_eye",
+  "category": "patchouli:worlds",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A portal to the End takes $(l)twelve eyes$(), and it won't take two of a kind. Sixteen kinds exist, so you can skip four.$(br2)A frame that already holds an eye counts. An eye of ender lights no empty frame until somebody has been to the End.",
+      "title": "The Way to the End"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Throw any of the sixteen and it flies toward a stronghold."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Old$(): desert pyramids, by chest or brush.$(li)$(l)Black$(): buried treasure, or a very lucky fishing line.$(li)$(l)Rogue$(): jungle temples and great treehouses.$(li)$(l)Cold$(): igloos and frosted prisons.$(li)$(l)Lost$(): mineshafts, a Voyager's shrine, the caves under the caves.",
+      "title": "Dig and Explore"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Corrupted$(): outposts and raider camps.$(li)$(l)Nether$(): fortresses.$(li)$(l)Cursed$(): bastions, or a pocket behind a lone door.$(li)$(l)Evil$(): a master Cleric sells one, and later Wong does.$(li)$(l)Cryptic$(): sometimes the enchanting table hands you one.$(li)$(l)Witch$(): a witch's pupil and an eye of ender.",
+      "title": "Trade and Trouble"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "endrem:exotic_eye",
+      "text": "Mixed hot, in Create's mixer."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:undead_eye_garden",
+      "text": "Grown, more or less. A skeleton horse's soul makes one too."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:magical_eye_library",
+      "text": "Written, more or less. Evokers carry one."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The $(l)Guardian$() eye is an Elder Guardian's, and the $(l)Wither$() eye is the Wither's. You never need either.",
+      "title": "The Two You Can Skip"
+    }
+  ],
+  "advancement": "mashup:way/open1"
+}

@@ -1,0 +1,19 @@
+{
+  "criteria": {
+    "fortune_flats": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mashup:fortune_flats"
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "fortune_flats"
+    ]
+  ]
+}

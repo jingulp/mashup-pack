@@ -1,0 +1,23 @@
+{
+  "display": {
+    "background": "foolish:textures/screens/new_piskel-3.png_1.png",
+    "icon": {
+      "item": "foolish:foolish_logo"
+    },
+    "title": {
+      "translate": "advancements.ab_foolish.title"
+    },
+    "description": {
+      "translate": "advancements.ab_foolish.descr"
+    },
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "ab_foolish_0": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

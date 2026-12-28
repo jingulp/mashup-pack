@@ -1,0 +1,11 @@
+{
+  "type": "reliquary:inject_loot",
+  "conditions": [
+    {
+      "condition": "forge:loot_table_id",
+      "loot_table_id": "dungeons_arise:chests/monastery/monastery_map"
+    }
+  ],
+  "loot_table": "mashup:inject/da_monastery",
+  "loot_table_to_inject_into": "dungeons_arise:chests/monastery/monastery_map"
+}

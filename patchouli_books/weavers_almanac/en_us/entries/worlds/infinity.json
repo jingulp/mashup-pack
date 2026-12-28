@@ -1,0 +1,24 @@
+{
+  "name": "Infinity Caves",
+  "icon": "minecraft:amethyst_shard",
+  "category": "patchouli:worlds",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The Overworld ends in bedrock. Under it are caves nobody has a map of: amethyst halls, frozen lakes, a limestone town, rivers of fire.",
+      "title": "Below the Bedrock"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:climbing_rope",
+      "text": "Hang it on the ground at the bottom of the Overworld, near bedrock. Use it and wait a moment: you climb down. The other end climbs home, and friends may use it."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lost your rope? Find an $(l)amethyst altar$(), use it and stay inside. It takes you up to daylight.$(br2)Down there are wither skeletons and blazes, and weapons that do things. Bring food and a way to see.",
+      "title": "Coming Home"
+    }
+  ],
+  "advancement": "mashup:way/open2"
+}

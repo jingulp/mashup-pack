@@ -20,6 +20,99 @@
       "title": "Reworking a Spare"
     },
     {
+      "type": "patchouli:text",
+      "text": "Two that belong together can become one, worn in one slot and as good as both. The $(l)Goblin Tinkerer$() turns up once somebody has found an artifact and there's a free house, and sells the bench for it. A first join costs an evening's gathering; a great one is a project for everybody.",
+      "title": "Better Together"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:tinkerers_workbench",
+      "text": "Use it and the whole tree is there: click a piece to see its parts and its price. The parts go in from your own pockets, coins and all."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:trailrunner_boots",
+      "text": "Running Shoes and Bunny Hoppers. The Tinkerer trades in odd artifacts too, two at a time, others every few days, if you're one short."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:tidewalker_boots",
+      "text": "Aqua Dashers and Flippers: run on the water, or swim like you live there."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:trinity_pendant",
+      "text": "Flame, Thorn and Shock. Whoever hits you gets all three in turn."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:sentinels_cross",
+      "text": "The Cross and the Panic Necklace: a longer breath after a blow, and quick feet to use it."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:miners_grips",
+      "text": "Digging Claws and a Pickaxe Heater. Ore comes out of the wall already smelted."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:divers_goggles",
+      "text": "Snorkel and Night Vision Goggles, for shipwrecks and flooded caves."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:winterstride_boots",
+      "text": "Snowshoes and Steadfast Spikes: snow and ice are only ground, and nothing shoves you off it."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:squall_in_a_jar",
+      "text": "A Cloud in a Bottle and a Helium Flamingo. Jump again, or swim off through the air.",
+      "advancement": "mashup:way/open1"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:obsidian_reliquary",
+      "text": "The Obsidian Skull and the Antidote Vessel: fire and poison both take their time.",
+      "advancement": "mashup:way/open1"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:brawlers_gauntlet",
+      "text": "Feral Claws and a Pocket Piston: hit faster, and send them further.",
+      "advancement": "mashup:way/open1"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:stormstride_boots",
+      "text": "Trailrunner and Winterstride in one, with bottled lightning in the heel. Joined pieces join again.",
+      "advancement": "mashup:way/open1"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:terrastride_boots",
+      "text": "Every pair there is: run, leap, fall soft, cross snow, ice, water and lava, and feed off the grass you walk on.",
+      "advancement": "mashup:way/open2"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:ankh_charm",
+      "text": "The Egyptians wore it against the small miseries. Six creatures give one each, and each keeps its own cure: zombie, squid, slime, guardian, witch, spider. A Relic Hunter sells some.",
+      "advancement": "mashup:way/open2"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:firebrand_gauntlet",
+      "text": "Claws, piston, fire and a thirst for blood on one hand, which leaves the other free.",
+      "advancement": "mashup:way/open2"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:ankh_aegis",
+      "text": "The charm set in a shield with the reliquary, the cross and all three pendants. It wards off wither too, and gives four armor and firm footing.",
+      "advancement": "mashup:way/open3"
+    },
+    {
       "type": "patchouli:spotlight",
       "item": "cataclysm:azure_seastone_mural_sea",
       "text": "The sunken city's walls tell its gods' stories in carved $(item)Azure Seastone$(). Eight stone round a Lacrima make the stone; three make blank panels. Put a $(l)chisel$() to a blank and carve any of the ten scenes: Scylla's storm, the Clawdian, the harvest, the smithy.",

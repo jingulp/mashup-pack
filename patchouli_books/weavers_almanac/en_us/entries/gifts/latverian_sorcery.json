@@ -7,8 +7,12 @@
     {
       "type": "patchouli:spotlight",
       "item": "mashup:doom_mask",
-      "text": "Doom's own sorcery: a mystic bolt (ability key, 2 s) and a ward of green light (8 absorption hearts for 20 s, every 45 s).$(br2)$(l)Reclaimed from:$() Doctor Doom, Monarch of Latveria",
+      "text": "Not the Mystic Arts: no book, no mana, nothing to learn. It feeds on its owner. The $(l)bolt$() (ability key, 2 s) hits harder the more you're hurt, near death almost three times as hard. The $(l)ward$() is 8 absorption hearts for 20 s, every 45 s. Spells are for every day; this is for the worst one.",
       "title": "Latverian Sorcery"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Reclaimed from:$() Doctor Doom, Monarch of Latveria"
     }
   ],
   "advancement": "mashup:path/act5"

@@ -6,6 +6,21 @@
   "pages": [
     {
       "type": "patchouli:text",
+      "text": "There's a town out in the desert that never turns its lights off: $(l)Fortune Flats$(). A hotel with a casino under it, a black glass pyramid, a big wheel, a chapel, a motel. Every machine works, and there's a bed upstairs when you've lost enough.$(br2)It's a long way off. Go together.",
+      "title": "Fortune Flats"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:flats_flyer",
+      "text": "Any city's elder sells one for coins, and so does the Bookmaker. Use it in the Overworld and it turns into a map with the nearest Fortune Flats marked."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The $(l)Pit Boss$() finds you soon after you arrive, and is always short of something a desert hasn't got: ice, tropical fish, bamboo. They pay in silver. Use a coin on the Pit Boss and the gift shop opens.",
+      "title": "The Pit Boss"
+    },
+    {
+      "type": "patchouli:text",
       "text": "Build a casino: roulette, blackjack, poker, slots, the fortune wheel, Plinko and the duck derby. Hire a croupier (a villager) to deal. Inside: a circuit in the slots, a cogwheel under the ducks.$(br2)$(l)House rules:$() you can bet $(l)any amount of any single item$(): coins, diamonds, dragon scales, enchanted books, a stack of dirt.",
       "title": "The Casino"
     },

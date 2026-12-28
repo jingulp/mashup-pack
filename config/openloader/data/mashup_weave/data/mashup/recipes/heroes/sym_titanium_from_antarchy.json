@@ -1,5 +1,5 @@
 {
-  "type": "minecraft:crafting_shapeless",
+  "type": "minecraft:stonecutting",
   "category": "misc",
   "conditions": [
     {
@@ -11,12 +11,9 @@
       "modid": "antarchy"
     }
   ],
-  "ingredients": [
-    {
-      "item": "antarchy:titanium_ingot"
-    }
-  ],
-  "result": {
-    "item": "sym_industries:titanium_ingot"
-  }
+  "ingredient": {
+    "item": "antarchy:titanium_ingot"
+  },
+  "result": "sym_industries:titanium_ingot",
+  "count": 1
 }

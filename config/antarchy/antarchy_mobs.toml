@@ -216,9 +216,9 @@ antsStealFromChests = true
 	#Range: 0.0 ~ 1024.0
 	attackDamage = 20.0
 	#If true, a player killing a Missile Squid has a 1/100 chance to spawn a single Kraken nearby.
-	squidSpawnEnabled = true
+	squidSpawnEnabled = false
 	#If true, a player killing a Missile Squid has a 1/500 chance to spawn 10 Krakens. Independent from the single spawn.
-	massSpawnEnabled = true
+	massSpawnEnabled = false
 	#If true, the killer must have Bad Omen to summon a single Kraken; chance scales with Bad Omen level. Mass spawn is unaffected by level but still requires Bad Omen when this is on.
 	requireBadOmenToSummon = true
 	#If true, using Ink Sacs on a Chiseled Tidestone touching water in an Elythia ocean biome begins the Kraken summoning ritual.

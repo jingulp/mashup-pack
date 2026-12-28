@@ -1,5 +1,5 @@
 {
-  "type": "minecraft:crafting_shapeless",
+  "type": "minecraft:stonecutting",
   "category": "misc",
   "conditions": [
     {
@@ -11,12 +11,9 @@
       "modid": "alpha_below"
     }
   ],
-  "ingredients": [
-    {
-      "item": "alpha_below:ruby"
-    }
-  ],
-  "result": {
-    "item": "legendsmod:ruby"
-  }
+  "ingredient": {
+    "item": "alpha_below:ruby"
+  },
+  "result": "legendsmod:ruby",
+  "count": 1
 }

@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/explore_act3",
+  "display": {
+    "icon": {
+      "item": "mashup:terrastride_boots"
+    },
+    "title": "Seven Pairs, Two Feet",
+    "description": "Join every pair of boots into the Terrastride Boots.",
+    "frame": "goal",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

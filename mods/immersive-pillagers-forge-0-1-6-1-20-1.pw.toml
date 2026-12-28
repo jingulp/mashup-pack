@@ -1,0 +1,8 @@
+name = "immersive_pillagers-forge-0.1.6+1.20.1"
+filename = "immersive_pillagers-forge-0.1.6+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/oFiblXl3/versions/ReKe2yq3/immersive_pillagers-forge-0.1.6%2B1.20.1.jar"
+hash-format = "sha512"
+hash = "e6bf5f63dd34d00ce4fa3263b5356f216b131dd2e2f548ef4f174c23fb5fcc62e2f5c7a5902940ceb37a0a6f2bcf78177b07bd770a581e14a824303959cdbedd"

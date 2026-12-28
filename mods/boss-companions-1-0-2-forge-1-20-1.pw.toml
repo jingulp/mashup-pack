@@ -1,0 +1,8 @@
+name = "boss_companions-1.0.2-forge-1.20.1"
+filename = "boss_companions-1.0.2-forge-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Akl6TajK/versions/eBhknJtd/boss_companions-1.0.2-forge-1.20.1.jar"
+hash-format = "sha512"
+hash = "583479593286e66c0f6939d33c20fbf9f1496f94ce997682b2902be4c30d2bd2321d69f68caf23d0edc7ab4db2b5f40c82d489dd5b1931bd3e86c6dcdaac78d5"

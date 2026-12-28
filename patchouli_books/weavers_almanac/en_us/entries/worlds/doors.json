@@ -1,0 +1,36 @@
+{
+  "name": "Other Worlds",
+  "icon": "mashup:rotunda_gateway",
+  "category": "patchouli:worlds",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Doctor Strange$() moves in once someone has walked in another world, or his Acolyte has written home. He sends you through them in order. Some doors have six legs: use the insect with an $(l)empty hand$().$(br2)A lodestone, an enchanting table or a gateway near his bed makes it home.",
+      "title": "The Doors"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:rotunda_gateway",
+      "text": "$(l)Use$() it to turn the window to the next world you've stood in, then walk through: you come out where you last stood. A ring of sparks there takes you home. Friends can follow whoever opened it.",
+      "title": "The Window",
+      "advancement": "mashup:path/act1"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:rotunda_gateway",
+      "text": "Wood from Elythia, rubies from the World Below, Create's brass.",
+      "advancement": "mashup:path/act1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Elythia$(), by a $(l)brown ant$() (woods and plains). Meadows, warm seas, floating forests: titanium, truffles, Ouranwood.$(br2)$(l)The World Below$(), through the $(l)Petrified Cobblestone$() deep underground: rubies. The window never opens on it. You climb out.",
+      "title": "The Kind Ones"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Cavaryn$(), by a $(l)termite$() (the same woods). A hive: noise, killing and broken eggs wake a horde, moving on calms it.$(br2)$(l)Thoraxis$(), by a $(l)red ant$() (the Nether; they bite). Gravity turns over there. The Queen lives on its underside.",
+      "title": "The Others"
+    }
+  ]
+}

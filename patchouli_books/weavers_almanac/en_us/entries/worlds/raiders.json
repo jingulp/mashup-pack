@@ -1,0 +1,29 @@
+{
+  "name": "Raiders",
+  "icon": "immersive_pillagers:rusty_key",
+  "category": "patchouli:worlds",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Pillagers keep $(l)camps$() now, and labs in the desert, in the snow and under the dark woods. Search their old ruins, and brush the gravel there, for a $(l)rusty key$(): it opens a reinforced chest. Open one and its owners know your name.",
+      "title": "Raider Camps"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Kill a pillager and you're wanted.$() Once the Kingpin has fallen, riders come for whoever is wanted and dressed for a fight, every few weeks: on foot, on spiders, by boat. Never in a village.$(br2)Kill none, leave their locked chests shut, and nobody comes looking for you. The ones you meet still shoot.",
+      "title": "Wanted"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "immersive_pillagers:wanted_poster",
+      "text": "Use it to pay off your own bounty."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "immersive_pillagers:crude_totem_of_undying",
+      "text": "Hold it in your off hand and finish one of them. It wakes up as the real thing."
+    }
+  ],
+  "advancement": "mashup:path/act1"
+}

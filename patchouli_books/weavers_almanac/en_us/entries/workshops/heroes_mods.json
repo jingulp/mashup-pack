@@ -122,8 +122,9 @@
       "recipe": "mashup:heroes/spider_dna_from_oz_formula"
     },
     {
-      "type": "patchouli:crafting",
-      "recipe": "mashup:heroes/legends_vibranium_from_wakanda"
+      "type": "patchouli:spotlight",
+      "item": "legends_superheroes:vibranium",
+      "text": "Cut a $(item)vibranium ingot$() at a $(l)stonecutter$() for the heroes' own kind. Titanium and rubies trade places there too."
     },
     {
       "type": "patchouli:crafting",

@@ -1,0 +1,28 @@
+{
+  "name": "The Stellar Hollow",
+  "icon": "foolish:stardust",
+  "category": "patchouli:worlds",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "In far-off woods stands a cold gate of pale brick. With a $(l)Stellar Lighter$() it opens on the $(l)Stellar Hollow$(): a burnt sky, and countries under it that never heard of each other.$(br2)Nothing in there follows you out.",
+      "title": "The Stellar Hollow"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:stellar_lighter",
+      "text": "Lightning in a bottle, an echo, and a spark. Use it inside the gate."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "An explorer's cabin in the aspen woods still has a $(l)Starforge$(). Fill one with eight treasures and it calls $(l)Astralis$(), if you want that fight.$(br2)Beat Astralis and it leaves $(l)star shards$(). After that, stellar ore grows in parts of the Hollow nobody has seen yet.",
+      "title": "Star Shards"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A shard breaks into nine stardust by hand, and more under crushing wheels. Shards also turn diamond or netherite gear stellar at a smithing table. The templates lie in the Hollow's old libraries."
+    }
+  ],
+  "advancement": "mashup:path/act4"
+}

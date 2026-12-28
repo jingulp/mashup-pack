@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/explore",
+  "display": {
+    "icon": {
+      "item": "roulettecasino:slot_machine"
+    },
+    "title": "What Happens in the Flats",
+    "description": "Stand in Fortune Flats, the gambling town in the desert.",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

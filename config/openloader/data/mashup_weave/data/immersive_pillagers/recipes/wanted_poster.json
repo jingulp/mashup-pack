@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:paper"
+    },
+    {
+      "item": "minecraft:black_dye"
+    },
+    {
+      "item": "mashup:silver_coin"
+    },
+    {
+      "item": "mashup:silver_coin"
+    },
+    {
+      "item": "mashup:silver_coin"
+    }
+  ],
+  "result": {
+    "item": "immersive_pillagers:wanted_poster",
+    "count": 1
+  }
+}

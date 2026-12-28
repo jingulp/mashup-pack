@@ -1,0 +1,34 @@
+{
+  "name": "Pets That Stay",
+  "icon": "domesticationinnovation:collar_tag",
+  "category": "patchouli:worlds",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A $(l)collar tag$() takes enchantments at an anvil or table, and gives them to the pet that wears it: more health, fireproof fur, a bite that freezes.$(br2)A pet with a $(l)bed$() that dies wakes up in it the next morning.",
+      "title": "Pets That Stay"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "domesticationinnovation:collar_tag",
+      "text": "Use it on a pet you've tamed."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "domesticationinnovation:pet_bed_white",
+      "text": "Any color of wool. Your pet has to step in once to make it its own."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "domesticationinnovation:drum",
+      "text": "Beat it to tell every pet that hears to stay, follow or wander."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "New villages may have a $(l)pet shop$(). The $(l)Dragon Keeper$() sells tags too. Dragons need none of this. They have opinions.",
+      "title": "Where To Start"
+    }
+  ],
+  "advancement": "mashup:way/open1"
+}

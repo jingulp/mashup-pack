@@ -1,0 +1,39 @@
+{
+  "name": "Lone Doors",
+  "icon": "dimdoors:world_thread",
+  "category": "patchouli:worlds",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Out in the wild stands a dark gateway with nothing behind it. Step through and you're in a $(l)pocket$(): a room, or a maze, or a joke somebody built.$(br2)Every way on goes deeper. The chests hold $(l)world thread$(), the black string that every door of your own is sewn with.",
+      "title": "A Door With No House"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "dimdoors:oak_dimensional_door",
+      "text": "Set one inside a pocket and it's the way out."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "dimdoors:iron_dimensional_door",
+      "text": "Set it anywhere and a room opens behind it. Set it on a rift and it leads where the rift does."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "dimdoors:rift_signature",
+      "text": "Use it in one place, then in another: the two are joined by a pair of rifts."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "dimdoors:quartz_dimensional_door",
+      "text": "Your own room. Nobody else's door leads there."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Fall out of a pocket and you land in $(l)Limbo$(): gray, quiet, and full of tall things that stare. They can't hurt you. Wait a little. A pool of $(l)eternal fluid$() wells up nearby, with light rising from it. Step in: it takes you back to where the world began.",
+      "title": "Limbo"
+    }
+  ],
+  "advancement": "mashup:way/open1"
+}

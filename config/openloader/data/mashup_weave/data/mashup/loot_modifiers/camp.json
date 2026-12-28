@@ -1,0 +1,11 @@
+{
+  "type": "reliquary:inject_loot",
+  "conditions": [
+    {
+      "condition": "forge:loot_table_id",
+      "loot_table_id": "immersive_pillagers:chests/camp_reinforced"
+    }
+  ],
+  "loot_table": "mashup:inject/camp",
+  "loot_table_to_inject_into": "immersive_pillagers:chests/camp_reinforced"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "The Snug",
+  "icon": "mashup:warm_ladle",
+  "category": "patchouli:worlds",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:warm_ladle",
+      "text": "Use it on an $(l)empty cauldron$(). Now there's a room in there: a bed, a stove, a shelf, a window. It's yours.$(br2)Use the cauldron with an $(l)empty hand$() to climb in, and pets by your side come too. The hatch in the ceiling leads back out.",
+      "title": "The Snug"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:warm_ladle",
+      "text": "One room each. A new ladle moves the way in, and the room stays as you left it."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Friends can climb in while you're about. Use a tripwire hook on it to lock it, and again to unlock it. Only you can break your cauldron.$(br2)The walls won't break, but the floor and everything on it is yours to change. Use eight $(l)brass casings$() on a wall and the room grows.",
+      "title": "House Rules"
+    }
+  ]
+}

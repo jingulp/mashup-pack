@@ -1,0 +1,29 @@
+{
+  "name": "The Salvage Press",
+  "icon": "mashup:salvage_press",
+  "category": "patchouli:loom",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:salvage_press",
+      "text": "Junk in, something useful out. Touch it with a $(l)turning shaft$() (faster is faster), feed it by hand, hopper or belt, and take what it made with an empty hand or a hopper below.$(br2)$(l)Crouch-use$() it with the thing you want: that's what it presses.",
+      "title": "The Salvage Press"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:salvage_press",
+      "text": "It refuses anything named, enchanted, full or precious."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Cobblestone, dirt and seeds are worth 1. Bones, flesh and string 2. Iron gear 16.$(li)Coal costs 24$(li)Copper 64$(li)Iron 128$(li)Gold 256$(li)Ender pearl 512$(li)Diamond 4,096$(br2)It opens more with each act.",
+      "title": "What It Costs"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Hero metals$() nobody in town has a use for (lightning stone, nth metal, oanite, vibranium...) are worth 96 each. From Act III it presses three of one into one of another: show it the one your road wants.",
+      "title": "Somebody Else's Metal"
+    }
+  ]
+}

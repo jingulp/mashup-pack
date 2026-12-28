@@ -1,0 +1,25 @@
+{
+  "name": "Voyages",
+  "icon": "mashup:voyage_chart",
+  "category": "patchouli:worlds",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:voyage_chart",
+      "text": "The $(l)Shipwright$() sells charts. Use one in the Overworld and it plots three far lands, one after another. Hold it and follow the arrow, by boat, saddle, wing or foot.$(br2)Bring $(l)friends$(): everyone there at each landfall is paid.",
+      "title": "Voyage Chart"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "At each land the crew gets what $(l)grows$() there, and silver. A lantern on a cairn marks that you came.$(br2)At the third waits a $(l)strongbox$(), fuller the more of you there are, and a waystone for the way home.$(br2)Then show the Shipwright the chart. He pays the whole crew.",
+      "title": "Three Landfalls"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "regions_unexplored:redwood_sapling",
+      "text": "Past the country round your spawn lie dozens of new lands: redwoods, red maple woods, bayous, prairies, Joshua tree deserts.$(br2)Bring saplings home and the town can have its own.",
+      "title": "The New Lands"
+    }
+  ]
+}

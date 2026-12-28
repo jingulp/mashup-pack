@@ -1,0 +1,10 @@
+{
+  "README": "https://github.com/Luke100000/ImmersivePillagers/wiki/Config",
+  "ticksBetweenWaves": 480000,
+  "allowPlayerBounties": false,
+  "baseDifficultyFactor": 1.0,
+  "warHordeDifficultyMultiplier": 3.0,
+  "instrumentChance": 0.2,
+  "rotaryCannonChance": 0.3,
+  "version": 1
+}

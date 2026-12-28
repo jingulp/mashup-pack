@@ -12,12 +12,12 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Traders move in near the fire, one a morning, once the world is ready for them. Each needs a house of their own within fifty blocks of the Hearth.$(li)The $(l)Shipwright$() comes once someone has taken a boat out.$(li)The $(l)Tinker$() once JP's water wheel turns.$(li)The $(l)Cook$() once his kitchen is built.",
+      "text": "Traders move in near the fire, one a morning, while somebody is home. Do what brings one, and the next morning they ask for a room. This book's $(l)To Do$() page says what brings the next. Each needs a house of their own within 48 blocks of the Hearth.$(li)The $(l)Shipwright$() comes once someone has taken a boat out.",
       "title": "Moving In"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)The $(l)Bookmaker$() once someone has played at a casino.$(li)The $(l)Prospector$() once someone has dug down into the deepslate.$(li)The $(l)Angler$() once someone has caught a few fish.$(li)The $(l)Carpenter$() once JP has a roof over him."
+      "text": "$(li)The $(l)Tinker$() once JP's water wheel turns.$(li)The $(l)Cook$() once his kitchen is built.$(li)The $(l)Bookmaker$() once someone has played at a casino.$(li)The $(l)Prospector$() once someone has dug down into the deepslate.$(li)The $(l)Angler$() once someone has caught a few fish.$(li)The $(l)Carpenter$() once JP has a roof over him."
     },
     {
       "type": "patchouli:text",
@@ -51,7 +51,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Once someone carries a $(item)Sling Ring$(), $(l)Wong$() steps through from Kamar-Taj to keep your books. He trades enchanted books for a book and emeralds, and buys paper, ink and lapis. A bookshelf, a lectern or an enchanting table near his bed makes it home.",
+      "text": "Once someone carries a $(item)Sling Ring$(), $(l)Wong$() steps through from Kamar-Taj to keep your books. He trades enchanted books for a book and silver, and buys paper, ink and lapis. A bookshelf, a lectern or an enchanting table near his bed makes it home.",
       "title": "Wong",
       "advancement": "mashup:way/open3"
     },
@@ -81,6 +81,18 @@
       "type": "patchouli:text",
       "text": "Once someone writes a spell into a book, or casts one, the $(l)Acolyte$() comes from Kamar-Taj to see who. They sell ink, arcane essence, the Inscription Table, a copper spell book and three scrolls of the day, and buy paper, ink sacs, lapis and scrolls. An inscription table, scroll forge, cauldron or anvil of the Mystic Arts near their bed makes it home.",
       "title": "The Acolyte",
+      "advancement": "mashup:way/open1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Once somebody on the $(l)Gotham$() road sets up a Batcomputer, $(l)Alfred$() comes. Go to him hurt, at half your hearts or less, and he patches you up, whatever road you walk. He mends a Tumbler parked nearby, and keeps coal for it. A Batcomputer, sofa, stove or sink near his bed makes it home.",
+      "title": "Alfred",
+      "advancement": "mashup:way/open1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Doctor Strange$() comes once someone has walked in another world, or the Acolyte lives here. He teaches the other worlds one at a time, sells ender pearls, a lodestone and end rods, and buys what grows in each: truffles, Ouranwood, myrmite, broodstone, rubies.",
+      "title": "Doctor Strange",
       "advancement": "mashup:way/open1"
     },
     {
@@ -151,7 +163,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "The $(l)Angler$() wants one catch a day, the same for everyone, and says what when you talk to him: a fish, a fin, a shell, once even the Bloop in a bucket. Hold it out to him. Each of you can bring one a day, for emeralds and a little extra, and gear for the water as the catches add up.",
+      "text": "The $(l)Angler$() wants one catch a day, the same for everyone, and says what when you talk to him: a fish, a fin, a shell, once even the Bloop in a bucket. Hold it out to him. Each of you can bring one a day, for silver and a little extra, and gear for the water as the catches add up.",
       "title": "The Catch of the Day"
     },
     {
@@ -253,7 +265,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "They sell what starts their trade and buy what it makes, for emeralds, and restock at dawn.$(br2)Look after them. If one dies, it's a long while before another of their trade will come. Some nights someone comes for the fire: the bell will ring. A door they can't open keeps a trader alive.",
+      "text": "They sell what starts their trade and buy what it makes, for silver, and restock at dawn.$(br2)Look after them. If one dies, it's a long while before another of their trade will come. Some nights someone comes for the fire: the bell will ring. A door they can't open keeps a trader alive.",
       "title": "Keeping Them"
     },
     {

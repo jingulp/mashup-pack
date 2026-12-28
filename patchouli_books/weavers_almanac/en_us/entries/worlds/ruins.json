@@ -1,0 +1,18 @@
+{
+  "name": "Great Ruins",
+  "icon": "minecraft:chiseled_stone_bricks",
+  "category": "patchouli:worlds",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Far from your spawn stand big old places: keeps, mines, airships, a palace. Each still holds what it was built for: sapphires in the mines, brass in the mechanical nest, spells in the keep.$(br2)Whoever lives there stays there. You choose when to knock.",
+      "title": "Great Ruins"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)First$(): fishing huts, a pub, a bandit tower.$(br2)$(l)With diamond$(): mushroom houses, the illager fort, the mining system, the plague asylum.$(br2)$(l)With friends$(): Keep Kayra, the foundry, the Shiraz palace, and anything that floats.",
+      "title": "How Hard?"
+    }
+  ]
+}

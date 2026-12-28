@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "foolish:stellar_upgrade_template"
+  },
+  "base": {
+    "item": "minecraft:diamond_leggings"
+  },
+  "addition": {
+    "item": "foolish:star_shard"
+  },
+  "result": {
+    "item": "foolish:stellar_armor_leggings"
+  }
+}

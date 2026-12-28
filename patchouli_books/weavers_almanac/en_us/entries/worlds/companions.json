@@ -1,0 +1,19 @@
+{
+  "name": "Boss Companions",
+  "icon": "boss_companions:warden_essence",
+  "category": "patchouli:worlds",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Some great foes leave something small behind. Raise it, and it follows you.$(br2)$(li)The $(l)Wither$(): a skull that wants a wither rose.$(li)The $(l)Warden$(): an essence that wants an echo shard.$(li)The $(l)Elder Guardian$(): eggs that want cod.$(li)The $(l)dragon$(): a heart that wants an ender pearl.",
+      "title": "Raise One"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "boss_companions:healing_biscuit_recipe",
+      "text": "Feed one to a hurt companion. Use it with an empty hand to make it stay, follow or wander.$(br2)Crouch-use the sea hatchling to breathe water, or the little dragon for a push on your elytra."
+    }
+  ],
+  "advancement": "mashup:path/act3"
+}

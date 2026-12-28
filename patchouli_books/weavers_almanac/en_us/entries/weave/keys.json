@@ -18,6 +18,11 @@
       "type": "patchouli:text",
       "text": "$(l)G$() cast the selected spell (hold for the long ones)$(br)$(l)R$() hold for the spell wheel$(br)$(l)Left Alt$() + scroll: the next spell$(br)$(l)I$() Curios: the spell book's slot$(br2)Only with a spell book worn. See $(l)The Mystic Arts$().",
       "title": "Magic"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Hold a shoulder button and the others change; a list by the hotbar shows them. Tapped alone, it turns the hotbar.$(br2)$(l)LB +$() A B X Y, right stick: ability bar$(br)$(l)LB +$() Up, Down: flight speed$(br)$(l)RB +$() A: cast$(br)$(l)RB +$() B: spell wheel$(br)$(l)RB +$() X: worn items$(br)$(l)RB +$() Y: Almanac",
+      "title": "With a Controller"
     }
   ]
 }

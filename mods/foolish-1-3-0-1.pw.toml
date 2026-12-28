@@ -1,0 +1,8 @@
+name = "foolish-1.3.0.1"
+filename = "foolish-1.3.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/gYkm0y7k/versions/ZKttU4KU/foolish-1.3.0%20patched.jar"
+hash-format = "sha512"
+hash = "28be84a36b4a4fdf91653c15e643a1d9221c4ef0a211bfe1f4fb2a15ae48905916f14f348563303089c9446b353d6ad2bab8c9710847e62b9fc84c77511c2f7b"

@@ -21,18 +21,18 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)Repulsor Coil: A copper sheet down a Create line: a copper spool, an electron tube, a press. Anyone can make it. (Made on Create's machines: the bench's How? plays the build.)$(br)$(l)Mark I: Chestplate$(): Built in a cave, with a box of scraps. (Sym's Mark I: make all four pieces.) (Needs the Cave Workshop within 4 blocks: How? shows it.)",
+      "text": "$(li)Repulsor Coil: A copper sheet down a Create line: a copper spool, an electron tube, a press. Anyone can make it. (Made on Create's machines: the bench's How? plays the build.)$(br)$(l)Mark I: Chestplate$(): Built in a cave, with a box of scraps. It takes all four pieces. (Needs the Cave Workshop within 4 blocks: How? shows it.)",
       "title": "Step II",
       "advancement": "mashup:path/act1"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)Mark I: Helmet: $(br)$(li)Mark I: Leggings: $(br)$(li)Mark I: Boots: $(br)$(li)Palladium Arc Reactor: Assembled on a Create line: a copper sheet, then a Deployer each for the palladium core, copper coils and a glass pane, then a Press. It powers the suit, and its palladium poisons the blood the longer you fly. (Made on Create's machines: the bench's How? plays the build.)",
+      "text": "$(li)Mark I: Helmet: Built in a cave, with a box of scraps. It takes all four pieces.$(br)$(li)Mark I: Leggings: Built in a cave, with a box of scraps. It takes all four pieces.$(br)$(li)Mark I: Boots: Built in a cave, with a box of scraps. It takes all four pieces.",
       "advancement": "mashup:path/act1"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)Targeting System: The Repulsor Gauntlet hits harder (6) and reaches 24 blocks.",
+      "text": "$(li)Palladium Arc Reactor: Assembled on a Create line: a copper sheet, then a Deployer each for the palladium core, copper coils and a glass pane, then a Press. It powers the suit, and its palladium poisons the blood the longer you fly. (Made on Create's machines: the bench's How? plays the build.)$(br)$(li)Targeting System: The Repulsor Gauntlet hits harder (6) and reaches 24 blocks.",
       "advancement": "mashup:path/act1"
     },
     {
@@ -54,12 +54,12 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)Stark Rocket: One launch, a bay of four. Hulkbuster pieces and Legion drones ride it to orbit; from there they come when called.$(br)$(li)Mark V Suitcase: Monaco's suit in a case. Set it down and step in, an arc reactor on your chest; it folds back down after.$(br)$(li)Hulkbuster Chestplate: Launch all four to orbit, then call it down (a road key) when the odds aren't even.$(br)$(li)Hulkbuster Helmet: $(br)$(li)Hulkbuster Leggings: ",
+      "text": "$(li)Stark Rocket: One launch, a bay of four. Hulkbuster pieces and Legion drones ride it to orbit; from there they come when called.$(br)$(li)Mark V Suitcase: Monaco's suit in a case. Set it down and step in, an arc reactor on your chest; it folds back down after.$(br)$(li)Hulkbuster Chestplate: Launch all four to orbit, then call it down (a road key) when the odds aren't even.",
       "advancement": "mashup:path/act3"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)Hulkbuster Boots: ",
+      "text": "$(li)Hulkbuster Helmet: Launch all four to orbit, then call it down (a road key) when the odds aren't even.$(br)$(li)Hulkbuster Leggings: Launch all four to orbit, then call it down (a road key) when the odds aren't even.$(br)$(li)Hulkbuster Boots: Launch all four to orbit, then call it down (a road key) when the odds aren't even.",
       "advancement": "mashup:path/act3"
     },
     {

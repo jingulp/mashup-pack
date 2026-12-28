@@ -1,5 +1,5 @@
 {
-  "type": "minecraft:crafting_shapeless",
+  "type": "minecraft:stonecutting",
   "category": "misc",
   "conditions": [
     {
@@ -11,12 +11,9 @@
       "modid": "create"
     }
   ],
-  "ingredients": [
-    {
-      "item": "create:zinc_ingot"
-    }
-  ],
-  "result": {
-    "item": "legendsmod:zinc_ingot"
-  }
+  "ingredient": {
+    "item": "create:zinc_ingot"
+  },
+  "result": "legendsmod:zinc_ingot",
+  "count": 1
 }

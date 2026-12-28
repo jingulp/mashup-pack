@@ -1,0 +1,11 @@
+{
+  "type": "reliquary:inject_loot",
+  "conditions": [
+    {
+      "condition": "forge:loot_table_id",
+      "loot_table_id": "dungeons_arise:chests/mechanical_nest/mechanical_nest_treasure"
+    }
+  ],
+  "loot_table": "mashup:inject/da_nest",
+  "loot_table_to_inject_into": "dungeons_arise:chests/mechanical_nest/mechanical_nest_treasure"
+}

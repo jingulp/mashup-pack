@@ -16,12 +16,27 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Every city has an elder: a Scribe, a Tribune, an Oracle, a Magistrate or a Skald. They never leave their city, but they always have a job: something to bring, something to hunt. One job at a time; crouch and ask to drop it.$(br2)They pay in emeralds and their city's coins, and now and then a key.",
+      "text": "Every city has an elder: a Scribe, a Tribune, an Oracle, a Magistrate or a Skald. They never leave their city, but they always have a job: something to bring, something to hunt. One job at a time; crouch and ask to drop it.$(br2)They pay in silver and their city's coins, and now and then a key.",
       "title": "City Elders"
     },
     {
+      "type": "patchouli:spotlight",
+      "item": "mashup:copper_coin",
+      "text": "Pocket change. Monsters you beat yourself carry a few; nine make a silver."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:gold_coin",
+      "text": "Nine silver. The Goblin Tinkerer's best work is priced in these."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:silver_coin",
+      "text": "Every settler in town and every city's stall takes $(l)silver$(). Nine copper make a silver, nine silver a gold, and back. Monsters you beat carry some, townsfolk pay in it, and any merchant changes an emerald for a silver. Village villagers still want emeralds."
+    },
+    {
       "type": "patchouli:text",
-      "text": "Use an elder with their city's coin in your hand and their market stall opens: Egypt's scribes sell paper, lapis and sapphires; Rome, marble and Create parts; Greece, amethyst and Waystones scrolls; China, rice, dumplings and a cooking pot; the Nordic hall takes emeralds for rope, fish and a dragon whistle.",
+      "text": "Use an elder with any coin in your hand and their market stall opens: Egypt's scribes sell paper, lapis and sapphires; Rome, marble and Create parts; Greece, amethyst and Waystones scrolls; China, rice, dumplings and a cooking pot; the Nordic hall, rope, fish and a dragon whistle.",
       "title": "The Market Stall"
     },
     {

@@ -40,21 +40,8 @@
 	#The Ender Dragon, the Wither and the Elder Guardian stay vanilla (no ladder health, no Path credit)
 	#until the world's story tier is 2 (design §42.3.1).
 	vanillaBossesWaitForStory = true
-	#Kaiju the world hasn't called (no Usurper fallen, no siren rung, no Drift Rig used) never come before this day.
-	#Range: 0 ~ 100000
-	kaijuFirstDay = 20
-	#Until the world calls them, at most one Kaiju event gets through in this many days (design §42.3.2).
-	#0: Kaiju come only when called.
-	#Range: 0 ~ 100000
-	kaijuIntervalDays = 24
-	#The uncalled Kaiju's day moves by up to this many days either way, so it can't be predicted.
-	#The first window opens on kaijuFirstDay + jitter/2, the next interval minus jitter days after the last event;
-	#Rim's own schedule runs only while a window is open (the pack sets Rim's gaps in config/rim.json to
-	#the interval plus or minus the jitter: change tools/make_configs.py with these).
-	#Range: 0 ~ 1000
-	kaijuJitterDays = 4
 	#Kaiju the world called, Legends' invaders and the like never pick a player who hasn't chosen the fight
-	#(hurt a boss, carry a Stone or a lead...) as their target (design §42.3.3). Uncalled Kaiju hunt anyone.
+	#(hurt a boss, carry a Stone or a lead...) as their target (design §42.3.3).
 	swornTargeting = true
 	#The Long Way (design §42.4): building, mining, exploring and making open the world's sandbox acts too.
 	secondRoad = true
@@ -85,4 +72,7 @@
 	#taken in lava: Arrzee's Speedforce, Impasse, Napturgy, Nuclear Fusion and the rest) keep to The Path (design §33.10):
 	#until the mod's act is open, the deed does nothing. A command typed by an op still grants any power.
 	powersByAct = true
+	#How many blocks round the world's spawn stay free of the great ruins, raider camps and lone doors (design §67). Only new land is affected.
+	#Range: 0 ~ 20000
+	quietStructuresRadius = 1500
 

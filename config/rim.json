@@ -1,10 +1,10 @@
 {
-  "kaijuEventsEnabled": true,
+  "kaijuEventsEnabled": false,
   "firstEventDelayDays": 0.25,
   "maxEventIntervalDays": 24.35,
   "minEventIntervalDays": 23.53,
-  "alertLeadTimeSeconds": 60,
-  "allowInlandAttacks": true,
+  "alertLeadTimeSeconds": 180,
+  "allowInlandAttacks": false,
   "doubleEventChance": 0.15,
   "stormsDuringAttacks": true,
   "tripleEventChance": 0.5,

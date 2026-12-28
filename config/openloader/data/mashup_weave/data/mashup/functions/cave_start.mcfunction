@@ -1,0 +1,1 @@
+gamerule commandModificationBlockLimit 32768

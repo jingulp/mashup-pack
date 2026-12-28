@@ -36,6 +36,11 @@
     },
     {
       "type": "patchouli:text",
+      "text": "$(li)The Tumbler: Four seats, and anyone may drive. Climbs, wades, jumps, rams monsters and goes through brush. Burns coal, lava or diesel. Built for long trips.",
+      "advancement": "mashup:path/act1"
+    },
+    {
+      "type": "patchouli:text",
       "text": "$(li)Cryptographic Sequencer: Opens iron doors and trapdoors with no redstone (a slot reel spins through the codes, a sequencer gate keeps time). Used on a golem, drone or construct (never a boss): for 10 seconds it turns on the nearest other monster and leaves you be.",
       "advancement": "mashup:path/act1"
     },
@@ -93,13 +98,13 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(l)Hellbat Armor Chestplate$(): The suit built for the worst fights. The whole set: nothing knocks you back, and bosses hit you a quarter softer.$(br)$(li)Hellbat Armor Helmet: $(br)$(li)Hellbat Armor Leggings: $(br)$(li)Hellbat Armor Boots: $(br)$(li)Prep Time: Your case files cut deeper: a filed boss takes half again as much from you, and hits you a third softer.",
+      "text": "$(l)Hellbat Armor Chestplate$(): The suit built for the worst fights. The whole set: nothing knocks you back, and bosses hit you a quarter softer.$(br)$(li)Hellbat Armor Helmet: The whole set: nothing knocks you back, and bosses hit you a quarter softer.$(br)$(li)Hellbat Armor Leggings: The whole set: nothing knocks you back, and bosses hit you a quarter softer.",
       "title": "Step V",
       "advancement": "mashup:path/act4"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)Kryptonite Knuckles: Legends' knuckles, from your own kryptonite.",
+      "text": "$(li)Hellbat Armor Boots: The whole set: nothing knocks you back, and bosses hit you a quarter softer.$(br)$(li)Prep Time: Your case files cut deeper: a filed boss takes half again as much from you, and hits you a third softer.$(br)$(li)Kryptonite Knuckles: Legends' knuckles, from your own kryptonite.",
       "advancement": "mashup:path/act4"
     },
     {

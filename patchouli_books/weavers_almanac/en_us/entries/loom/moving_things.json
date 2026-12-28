@@ -21,6 +21,15 @@
     {
       "type": "patchouli:text",
       "text": "For moving things by water, see $(l)River Freight$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Middle-click$() in any chest, or in your own inventory, to tidy it.$(li)A chest, barrel or shulker box has three buttons at its side. The $(l)funnel$() sets filters: drag over some slots, choose $(l)Edit Filter$(), pick what belongs there and save.",
+      "title": "A Tidy Chest"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)The $(l)up arrow$() then puts those things away from your pockets, each in its slots. Hold Shift and all you carry goes in, hotbar too.$(li)The $(l)down arrow$() with Shift takes everything out."
     }
   ]
 }

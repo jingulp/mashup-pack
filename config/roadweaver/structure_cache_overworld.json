@@ -376,6 +376,251 @@
       "isVanilla": false
     },
     {
+      "id": "dimdoors:enclosed_gateway",
+      "displayName": "Enclosed Gateway",
+      "isVanilla": false
+    },
+    {
+      "id": "dimdoors:enclosed_mud_gateway",
+      "displayName": "Enclosed Mud Gateway",
+      "isVanilla": false
+    },
+    {
+      "id": "dimdoors:enclosed_prismarine_gateway",
+      "displayName": "Enclosed Prismarine Gateway",
+      "isVanilla": false
+    },
+    {
+      "id": "dimdoors:enclosed_quartz_gateway",
+      "displayName": "Enclosed Quartz Gateway",
+      "isVanilla": false
+    },
+    {
+      "id": "dimdoors:enclosed_red_sandstone_gateway",
+      "displayName": "Enclosed Red Sandstone Gateway",
+      "isVanilla": false
+    },
+    {
+      "id": "dimdoors:enclosed_sandstone_gateway",
+      "displayName": "Enclosed Sandstone Gateway",
+      "isVanilla": false
+    },
+    {
+      "id": "dungeons_arise:abandoned_temple",
+      "displayName": "Abandoned Temple",
+      "isVanilla": false
+    },
+    {
+      "id": "dungeons_arise:bandit_towers",
+      "displayName": "Bandit Towers",
+      "isVanilla": false
+    },
+    {
+      "id": "dungeons_arise:bandit_village",
+      "displayName": "Bandit Village",
+      "isVanilla": false
+    },
+    {
+      "id": "dungeons_arise:bathhouse",
+      "displayName": "Bathhouse",
+      "isVanilla": false
+    },
+    {
+      "id": "dungeons_arise:ceryneian_hind",
+      "displayName": "Ceryneian Hind",
+      "isVanilla": false
+    },
+    {
+      "id": "dungeons_arise:coliseum",
+      "displayName": "Coliseum",
+      "isVanilla": false
+    },
+    {
+      "id": "dungeons_arise:fishing_hut",
+      "displayName": "Fishing Hut",
+      "isVanilla": false
+    },
+    {
+      "id": "dungeons_arise:foundry",
+      "displayName": "Foundry",
+      "isVanilla": false
+    },
+    {
+      "id": "dungeons_arise:giant_mushroom",
+      "displayName": "Giant Mushroom",
+      "isVanilla": false
+    },
+    {
+      "id": "dungeons_arise:greenwood_pub",
+      "displayName": "Greenwood Pub",
+      "isVanilla": false
+    },
+    {
+      "id": "dungeons_arise:heavenly_challenger",
+      "displayName": "Heavenly Challenger",
+      "isVanilla": false
+    },
+    {
+      "id": "dungeons_arise:heavenly_conqueror",
+      "displayName": "Heavenly Conqueror",
+      "isVanilla": false
+    },
+    {
+      "id": "dungeons_arise:heavenly_rider",
+      "displayName": "Heavenly Rider",
+      "isVanilla": false
+    },
+    {
+      "id": "dungeons_arise:illager_campsite",
+      "displayName": "Illager Campsite",
+      "isVanilla": false
+    },
+    {
+      "id": "dungeons_arise:illager_corsair",
+      "displayName": "Illager Corsair",
+      "isVanilla": false
+    },
+    {
+      "id": "dungeons_arise:illager_fort",
+      "displayName": "Illager Fort",
+      "isVanilla": false
+    },
+    {
+      "id": "dungeons_arise:illager_galley",
+      "displayName": "Illager Galley",
+      "isVanilla": false
+    },
+    {
+      "id": "dungeons_arise:illager_windmill",
+      "displayName": "Illager Windmill",
+      "isVanilla": false
+    },
+    {
+      "id": "dungeons_arise:infested_temple",
+      "displayName": "Infested Temple",
+      "isVanilla": false
+    },
+    {
+      "id": "dungeons_arise:jungle_tree_house",
+      "displayName": "Jungle Tree House",
+      "isVanilla": false
+    },
+    {
+      "id": "dungeons_arise:keep_kayra",
+      "displayName": "Keep Kayra",
+      "isVanilla": false
+    },
+    {
+      "id": "dungeons_arise:lighthouse",
+      "displayName": "Lighthouse",
+      "isVanilla": false
+    },
+    {
+      "id": "dungeons_arise:mechanical_nest",
+      "displayName": "Mechanical Nest",
+      "isVanilla": false
+    },
+    {
+      "id": "dungeons_arise:merchant_campsite",
+      "displayName": "Merchant Campsite",
+      "isVanilla": false
+    },
+    {
+      "id": "dungeons_arise:mining_system",
+      "displayName": "Mining System",
+      "isVanilla": false
+    },
+    {
+      "id": "dungeons_arise:monastery",
+      "displayName": "Monastery",
+      "isVanilla": false
+    },
+    {
+      "id": "dungeons_arise:mushroom_house",
+      "displayName": "Mushroom House",
+      "isVanilla": false
+    },
+    {
+      "id": "dungeons_arise:mushroom_mines",
+      "displayName": "Mushroom Mines",
+      "isVanilla": false
+    },
+    {
+      "id": "dungeons_arise:mushroom_village",
+      "displayName": "Mushroom Village",
+      "isVanilla": false
+    },
+    {
+      "id": "dungeons_arise:plague_asylum",
+      "displayName": "Plague Asylum",
+      "isVanilla": false
+    },
+    {
+      "id": "dungeons_arise:scorched_mines",
+      "displayName": "Scorched Mines",
+      "isVanilla": false
+    },
+    {
+      "id": "dungeons_arise:shiraz_palace",
+      "displayName": "Shiraz Palace",
+      "isVanilla": false
+    },
+    {
+      "id": "dungeons_arise:small_blimp",
+      "displayName": "Small Blimp",
+      "isVanilla": false
+    },
+    {
+      "id": "dungeons_arise:small_prairie_house",
+      "displayName": "Small Prairie House",
+      "isVanilla": false
+    },
+    {
+      "id": "dungeons_arise:thornborn_towers",
+      "displayName": "Thornborn Towers",
+      "isVanilla": false
+    },
+    {
+      "id": "dungeons_arise:typhon",
+      "displayName": "Typhon",
+      "isVanilla": false
+    },
+    {
+      "id": "dungeons_arise:undead_pirate_ship",
+      "displayName": "Undead Pirate Ship",
+      "isVanilla": false
+    },
+    {
+      "id": "dungeons_arise:wishing_well",
+      "displayName": "Wishing Well",
+      "isVanilla": false
+    },
+    {
+      "id": "foolish:explorers_house",
+      "displayName": "Explorers House",
+      "isVanilla": false
+    },
+    {
+      "id": "foolish:explorers_house_aspen",
+      "displayName": "Explorers House Aspen",
+      "isVanilla": false
+    },
+    {
+      "id": "foolish:giant_hive",
+      "displayName": "Giant Hive",
+      "isVanilla": false
+    },
+    {
+      "id": "foolish:stellar_portal_structure",
+      "displayName": "Stellar Portal Structure",
+      "isVanilla": false
+    },
+    {
+      "id": "foolish:wendigo_ritual",
+      "displayName": "Wendigo Ritual",
+      "isVanilla": false
+    },
+    {
       "id": "fsang:meteor_symbiote",
       "displayName": "Meteor Symbiote",
       "isVanilla": false
@@ -386,8 +631,33 @@
       "isVanilla": false
     },
     {
-      "id": "fsang:radioactive_lake",
-      "displayName": "Radioactive Lake",
+      "id": "immersive_pillagers:camp",
+      "displayName": "Camp",
+      "isVanilla": false
+    },
+    {
+      "id": "immersive_pillagers:desert_lab",
+      "displayName": "Desert Lab",
+      "isVanilla": false
+    },
+    {
+      "id": "immersive_pillagers:lab",
+      "displayName": "Lab",
+      "isVanilla": false
+    },
+    {
+      "id": "immersive_pillagers:remains",
+      "displayName": "Remains",
+      "isVanilla": false
+    },
+    {
+      "id": "immersive_pillagers:remains_desert",
+      "displayName": "Remains Desert",
+      "isVanilla": false
+    },
+    {
+      "id": "immersive_pillagers:snow_lab",
+      "displayName": "Snow Lab",
       "isVanilla": false
     },
     {
@@ -423,6 +693,11 @@
     {
       "id": "irons_spellbooks:pyromancer_tower",
       "displayName": "Pyromancer Tower",
+      "isVanilla": false
+    },
+    {
+      "id": "mashup:fortune_flats",
+      "displayName": "Fortune Flats",
       "isVanilla": false
     },
     {
@@ -686,7 +961,13 @@
       "tagId": "minecraft:on_woodland_explorer_maps",
       "displayName": "#On Woodland Explorer Maps",
       "structureIds": [
-        "minecraft:mansion"
+        "minecraft:mansion",
+        "dungeons_arise:bandit_towers",
+        "dungeons_arise:foundry",
+        "dungeons_arise:infested_temple",
+        "dungeons_arise:keep_kayra",
+        "dungeons_arise:plague_asylum",
+        "dungeons_arise:shiraz_palace"
       ]
     },
     {
@@ -718,6 +999,61 @@
         "minecraft:village_savanna",
         "minecraft:village_snowy",
         "minecraft:village_taiga"
+      ]
+    },
+    {
+      "tagId": "streamsreflowing:always_generates",
+      "displayName": "#Always Generates",
+      "structureIds": [
+        "cataclysm:abandoned_spire",
+        "cataclysm:abandoned_temple",
+        "cataclysm:abandoned_village",
+        "cataclysm:acropolis",
+        "cataclysm:amethyst_nest",
+        "cataclysm:ancient_factory",
+        "cataclysm:cursed_pyramid",
+        "cataclysm:desert_occupied_village",
+        "cataclysm:desert_site",
+        "cataclysm:frosted_prison",
+        "cataclysm:sunken_city",
+        "dungeons_arise:abandoned_temple",
+        "dungeons_arise:bandit_towers",
+        "dungeons_arise:bandit_village",
+        "dungeons_arise:bathhouse",
+        "dungeons_arise:ceryneian_hind",
+        "dungeons_arise:coliseum",
+        "dungeons_arise:fishing_hut",
+        "dungeons_arise:foundry",
+        "dungeons_arise:giant_mushroom",
+        "dungeons_arise:greenwood_pub",
+        "dungeons_arise:heavenly_challenger",
+        "dungeons_arise:heavenly_conqueror",
+        "dungeons_arise:heavenly_rider",
+        "dungeons_arise:illager_campsite",
+        "dungeons_arise:illager_corsair",
+        "dungeons_arise:illager_fort",
+        "dungeons_arise:illager_galley",
+        "dungeons_arise:illager_windmill",
+        "dungeons_arise:infested_temple",
+        "dungeons_arise:jungle_tree_house",
+        "dungeons_arise:keep_kayra",
+        "dungeons_arise:lighthouse",
+        "dungeons_arise:mechanical_nest",
+        "dungeons_arise:merchant_campsite",
+        "dungeons_arise:mining_system",
+        "dungeons_arise:monastery",
+        "dungeons_arise:mushroom_house",
+        "dungeons_arise:mushroom_mines",
+        "dungeons_arise:mushroom_village",
+        "dungeons_arise:plague_asylum",
+        "dungeons_arise:scorched_mines",
+        "dungeons_arise:shiraz_palace",
+        "dungeons_arise:small_blimp",
+        "dungeons_arise:small_prairie_house",
+        "dungeons_arise:thornborn_towers",
+        "dungeons_arise:typhon",
+        "dungeons_arise:undead_pirate_ship",
+        "dungeons_arise:wishing_well"
       ]
     },
     {
@@ -802,6 +1138,90 @@
         "cataclysm:ancient_factory",
         "cataclysm:cursed_pyramid",
         "cataclysm:sunken_city"
+      ]
+    },
+    {
+      "tagId": "dungeons_arise:explorer_maps/bandit_towers",
+      "displayName": "#Explorer Maps/bandit Towers",
+      "structureIds": [
+        "dungeons_arise:bandit_towers"
+      ]
+    },
+    {
+      "tagId": "dungeons_arise:explorer_maps/foundry",
+      "displayName": "#Explorer Maps/foundry",
+      "structureIds": [
+        "dungeons_arise:foundry"
+      ]
+    },
+    {
+      "tagId": "dungeons_arise:explorer_maps/illager_campsite",
+      "displayName": "#Explorer Maps/illager Campsite",
+      "structureIds": [
+        "dungeons_arise:illager_campsite"
+      ]
+    },
+    {
+      "tagId": "dungeons_arise:explorer_maps/illager_corsair",
+      "displayName": "#Explorer Maps/illager Corsair",
+      "structureIds": [
+        "dungeons_arise:illager_corsair"
+      ]
+    },
+    {
+      "tagId": "dungeons_arise:explorer_maps/illager_fort",
+      "displayName": "#Explorer Maps/illager Fort",
+      "structureIds": [
+        "dungeons_arise:illager_fort"
+      ]
+    },
+    {
+      "tagId": "dungeons_arise:explorer_maps/keep_kayra",
+      "displayName": "#Explorer Maps/keep Kayra",
+      "structureIds": [
+        "dungeons_arise:keep_kayra"
+      ]
+    },
+    {
+      "tagId": "dungeons_arise:explorer_maps/mining_system",
+      "displayName": "#Explorer Maps/mining System",
+      "structureIds": [
+        "dungeons_arise:mining_system"
+      ]
+    },
+    {
+      "tagId": "dungeons_arise:explorer_maps/monastery",
+      "displayName": "#Explorer Maps/monastery",
+      "structureIds": [
+        "dungeons_arise:monastery"
+      ]
+    },
+    {
+      "tagId": "dungeons_arise:explorer_maps/mushroom_mines",
+      "displayName": "#Explorer Maps/mushroom Mines",
+      "structureIds": [
+        "dungeons_arise:mushroom_mines"
+      ]
+    },
+    {
+      "tagId": "dungeons_arise:explorer_maps/plague_asylum",
+      "displayName": "#Explorer Maps/plague Asylum",
+      "structureIds": [
+        "dungeons_arise:plague_asylum"
+      ]
+    },
+    {
+      "tagId": "dungeons_arise:explorer_maps/shiraz_palace",
+      "displayName": "#Explorer Maps/shiraz Palace",
+      "structureIds": [
+        "dungeons_arise:shiraz_palace"
+      ]
+    },
+    {
+      "tagId": "dungeons_arise:explorer_maps/thornborn_towers",
+      "displayName": "#Explorer Maps/thornborn Towers",
+      "structureIds": [
+        "dungeons_arise:thornborn_towers"
       ]
     },
     {

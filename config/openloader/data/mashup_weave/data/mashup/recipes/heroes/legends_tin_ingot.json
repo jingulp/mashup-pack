@@ -1,5 +1,5 @@
 {
-  "type": "minecraft:crafting_shapeless",
+  "type": "minecraft:stonecutting",
   "category": "misc",
   "conditions": [
     {
@@ -11,12 +11,9 @@
       "modid": "mekanism"
     }
   ],
-  "ingredients": [
-    {
-      "item": "mekanism:ingot_tin"
-    }
-  ],
-  "result": {
-    "item": "legendsmod:tin_ingot"
-  }
+  "ingredient": {
+    "item": "mekanism:ingot_tin"
+  },
+  "result": "legendsmod:tin_ingot",
+  "count": 1
 }

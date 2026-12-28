@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "minecraft:wooden_doors"
+    },
+    {
+      "item": "minecraft:ender_pearl"
+    },
+    {
+      "item": "dimdoors:world_thread"
+    },
+    {
+      "item": "dimdoors:world_thread"
+    }
+  ],
+  "result": {
+    "item": "dimdoors:item_ag_dim_minecraft_oak_door",
+    "count": 1
+  }
+}

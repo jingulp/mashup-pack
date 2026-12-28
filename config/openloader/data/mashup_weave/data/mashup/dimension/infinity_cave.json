@@ -1,0 +1,174 @@
+{
+  "type": "mashup:infinity_cave",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "mashup:infinity_cave",
+    "biome_source": {
+      "type": "minecraft:multi_noise",
+      "biomes": [
+        {
+          "biome": "infinity_cave:amethyst_caves",
+          "parameters": {
+            "depth": 1.5,
+            "offset": 0.0,
+            "temperature": [
+              -1.0,
+              1.0
+            ],
+            "humidity": [
+              -1.0,
+              -0.25
+            ],
+            "continentalness": [
+              -1.0,
+              1.0
+            ],
+            "erosion": [
+              -0.274,
+              2.0
+            ],
+            "weirdness": [
+              -1.0,
+              1.0
+            ]
+          }
+        },
+        {
+          "biome": "infinity_cave:limestone_grotto",
+          "parameters": {
+            "depth": 1.5,
+            "offset": 0.0,
+            "temperature": [
+              -0.5,
+              0.5
+            ],
+            "humidity": [
+              0.1,
+              1.0
+            ],
+            "continentalness": [
+              0.25,
+              1.0
+            ],
+            "erosion": [
+              -2.0,
+              2.0
+            ],
+            "weirdness": [
+              -1.0,
+              1.0
+            ]
+          }
+        },
+        {
+          "biome": "infinity_cave:molten_caves",
+          "parameters": {
+            "depth": 1.5,
+            "offset": 0.0,
+            "temperature": [
+              0.3,
+              2.0
+            ],
+            "humidity": [
+              -1.0,
+              1.0
+            ],
+            "continentalness": [
+              -1.0,
+              1.0
+            ],
+            "erosion": [
+              -2.0,
+              0.175
+            ],
+            "weirdness": [
+              -1.0,
+              0.9333
+            ]
+          }
+        },
+        {
+          "biome": "infinity_cave:sulfide_caves",
+          "parameters": {
+            "depth": 1.5,
+            "offset": 0.0,
+            "temperature": [
+              -1.0,
+              0.4
+            ],
+            "humidity": [
+              0.55,
+              2.0
+            ],
+            "continentalness": [
+              -1.0,
+              1.0
+            ],
+            "erosion": [
+              -1.0,
+              1.0
+            ],
+            "weirdness": [
+              -1.0,
+              1.0
+            ]
+          }
+        },
+        {
+          "biome": "infinity_cave:deeprock_caverns",
+          "parameters": {
+            "depth": 1.5,
+            "offset": 0.05,
+            "temperature": [
+              -0.2,
+              0.8
+            ],
+            "humidity": [
+              -1.0,
+              1.0
+            ],
+            "continentalness": [
+              -1.0,
+              1.0
+            ],
+            "erosion": [
+              -0.4,
+              1.0
+            ],
+            "weirdness": [
+              -1.0,
+              1.0
+            ]
+          }
+        },
+        {
+          "biome": "infinity_cave:frozen_caves",
+          "parameters": {
+            "depth": 1.5,
+            "offset": 0.0,
+            "temperature": [
+              -2.0,
+              -0.28
+            ],
+            "humidity": [
+              -1.0,
+              -0.18
+            ],
+            "continentalness": [
+              -1.0,
+              1.0
+            ],
+            "erosion": [
+              -1.0,
+              1.0
+            ],
+            "weirdness": [
+              -1.0,
+              1.0
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

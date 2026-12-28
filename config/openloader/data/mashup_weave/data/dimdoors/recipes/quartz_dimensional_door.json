@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "dimdoors:quartz_door"
+    },
+    {
+      "item": "minecraft:ender_pearl"
+    },
+    {
+      "item": "dimdoors:world_thread"
+    },
+    {
+      "item": "dimdoors:world_thread"
+    },
+    {
+      "item": "dimdoors:world_thread"
+    },
+    {
+      "item": "dimdoors:world_thread"
+    },
+    {
+      "item": "dimdoors:world_thread"
+    },
+    {
+      "item": "dimdoors:world_thread"
+    },
+    {
+      "item": "dimdoors:infrangible_fiber"
+    }
+  ],
+  "result": {
+    "item": "dimdoors:item_ag_dim_dimdoors_quartz_door",
+    "count": 1
+  }
+}
