@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#mashup:otherworldly",
+      "required": false
+    },
+    {
+      "id": "sham:bedlam",
+      "required": false
+    },
+    {
+      "id": "dimdoors:monolith",
+      "required": false
+    },
+    {
+      "id": "minecraft:phantom",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "minecraft:guardian",
+      "required": false
+    },
+    {
+      "id": "minecraft:elder_guardian",
+      "required": false
+    },
+    {
+      "id": "minecraft:drowned",
+      "required": false
+    },
+    {
+      "id": "bloopmod:bloop",
+      "required": false
+    },
+    {
+      "id": "antarchy:kraken",
+      "required": false
+    },
+    {
+      "id": "cataclysm:deepling",
+      "required": false
+    },
+    {
+      "id": "cataclysm:deepling_angler",
+      "required": false
+    },
+    {
+      "id": "cataclysm:deepling_brute",
+      "required": false
+    },
+    {
+      "id": "cataclysm:deepling_priest",
+      "required": false
+    },
+    {
+      "id": "cataclysm:deepling_warlock",
+      "required": false
+    },
+    {
+      "id": "cataclysm:lionfish",
+      "required": false
+    },
+    {
+      "id": "cataclysm:coralssus",
+      "required": false
+    },
+    {
+      "id": "cataclysm:the_leviathan",
+      "required": false
+    },
+    {
+      "id": "legendsmod:shark",
+      "required": false
+    },
+    {
+      "id": "legendsmod:megalodon",
+      "required": false
+    },
+    {
+      "id": "legendsmod:piranha",
+      "required": false
+    },
+    {
+      "id": "legends_superheroes:atlantean_war_shark",
+      "required": false
+    },
+    {
+      "id": "legends_superheroes:mosasaurus",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "The Kaiju Roast",
+  "icon": "mashup:kaiju_roast",
+  "category": "patchouli:breach",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A fallen Kaiju leaves meat, more of it for a bigger party. It's still full of $(item)Kaiju Blue$(): smoke it over any fire (or let a Create fan blow through the Hearth's flame at a whole stack).$(br2)Three steaks, an onion, a tomato, a Kaiju bone and a few planks make a roast of ten servings. Set it down and everyone helps themselves.",
+      "title": "The Kaiju Roast"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Eat the first one beside the Hearth and the town sits down with you: every trader restocks, once a day."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:kaiju_cut",
+      "text": "A Kaiju cut. The glow is the blue: no good to eat until it's smoked out."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:kaiju_steak",
+      "text": "A Kaiju steak, off any fire. A meal and a half on its own."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:kaiju_roast"
+    }
+  ]
+}

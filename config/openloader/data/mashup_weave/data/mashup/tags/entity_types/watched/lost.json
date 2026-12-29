@@ -1,0 +1,53 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "minecraft:minecart",
+      "required": false
+    },
+    {
+      "id": "minecraft:chest_minecart",
+      "required": false
+    },
+    {
+      "id": "minecraft:furnace_minecart",
+      "required": false
+    },
+    {
+      "id": "minecraft:hopper_minecart",
+      "required": false
+    },
+    {
+      "id": "minecraft:tnt_minecart",
+      "required": false
+    },
+    {
+      "id": "littlelogistics:chest_car",
+      "required": false
+    },
+    {
+      "id": "littlelogistics:chunk_loader_car",
+      "required": false
+    },
+    {
+      "id": "littlelogistics:energy_locomotive",
+      "required": false
+    },
+    {
+      "id": "littlelogistics:fluid_car",
+      "required": false
+    },
+    {
+      "id": "littlelogistics:seater_car",
+      "required": false
+    },
+    {
+      "id": "littlelogistics:steam_locomotive",
+      "required": false
+    },
+    {
+      "id": "create:carriage_contraption",
+      "required": false
+    }
+  ]
+}

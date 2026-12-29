@@ -48,6 +48,12 @@
     },
     {
       "type": "patchouli:spotlight",
+      "item": "mashup:thanos_scarecrow",
+      "text": "His armor on a frame, once he has no more use for it. Stand it in a field: crops within eight blocks grow about twice as fast, and no one can trample the soil.",
+      "advancement": "mashup:path/act4"
+    },
+    {
+      "type": "patchouli:spotlight",
       "item": "mashup:smoke_bomb",
       "text": "Vanish for 8 seconds; nearby monsters lose you. From Mysterio."
     },
@@ -55,6 +61,18 @@
       "type": "patchouli:spotlight",
       "item": "mashup:fishbowl_helm",
       "text": "Mysterio's own dome: invisible creatures and decoys within 16 blocks glow, and Loki's illusions can't fool you. From Mysterio.",
+      "advancement": "mashup:path/act2"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:illusion_block",
+      "text": "A wall that isn't there. Use any full block on it and it looks like that block. $(l)You$() can walk through. Monsters, arrows and water can't. Mysterio drops eight, and one smoke bomb makes eight more. Wear his helm and they shimmer.",
+      "advancement": "mashup:path/act2"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:still/illusion_block",
+      "text": "Good for a hidden room, or a floor nobody should trust.",
       "advancement": "mashup:path/act2"
     },
     {
@@ -84,6 +102,12 @@
     {
       "type": "patchouli:crafting",
       "recipe": "mashup:compat/teleportation_core_from_doombot",
+      "advancement": "mashup:path/act5"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:rewritten_core",
+      "text": "Rewritten Core: a Doombot Core with new orders, made on a Create line. Use it on a Doombot that has gone dark, or is sparking from its wounds, and it's yours. Touch it and it follows you or guards the spot; crouch to take the core back out. Iron or Latverian Steel mends it. Near Doom it goes dark.",
       "advancement": "mashup:path/act5"
     },
     {

@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "$(l)Craft first:$() The $(item)Star Forge$() block, Mekanism $(item)Steel Casing$() for the floor and pillars, a ring of $(item)Fusion Reactor Frames$() with four $(item)Lasers$(), and the $(item)Mjolnir$() or $(item)Stormbreaker$() mold.$(br2)$(l)Powered by:$() 50,000 FE every tick for a minute: a fission plant through a turbine, or a fusion reactor.",
+      "text": "$(l)Craft first:$() The $(item)Star Forge$() block (it takes one Cursium or Titan Alloy), Mekanism $(item)Steel Casing$() for the floor and pillars, a ring of $(item)Fusion Reactor Frames$() with four $(item)Lasers$(), and the $(item)Mjolnir$() or $(item)Stormbreaker$() mold.$(br2)$(l)Powered by:$() 50,000 FE every tick for a minute: a fission plant through a turbine, or a fusion reactor.",
       "title": "How to Start"
     },
     {

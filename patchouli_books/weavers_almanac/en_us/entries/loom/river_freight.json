@@ -32,6 +32,16 @@
     {
       "type": "patchouli:text",
       "text": "$(li)China: string, bamboo, cabbage.$(li)The North: oak logs, leather, cod."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)A Create train$() trades too: put a $(item)Train Station$() in a city, or within 32 blocks of one, and stop there. The coins go in the train's own chests, even while nobody is near.$(br2)A train can also fill one $(l)big order$() a city a day, for two gold coins.",
+      "title": "Freight by Rail"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "By the trainload:$(li)Egypt: 192 wheat flour.$(li)Rome: 64 iron sheets.$(li)Greece: 32 honeyed apples.$(li)China: 96 copper sheets.$(li)The North: 128 andesite alloy.$(li)Fortune Flats: 48 sweet rolls.",
+      "title": "Big Orders"
     }
   ]
 }

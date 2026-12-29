@@ -22,6 +22,12 @@
     {
       "type": "patchouli:text",
       "text": "A shard breaks into nine stardust by hand, and more under crushing wheels. Shards also turn diamond or netherite gear stellar at a smithing table. The templates lie in the Hollow's old libraries."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "foolish:stardust",
+      "text": "It never quite goes out.$(li)In a $(l)Blaze Burner$() it burns superhot, like a blaze cake.$(li)Two and eight glass in a heated $(item)mixer$() make eight $(l)Starglass$().$(li)The $(l)Ravager$() buys it.$(br2)Fallen stars leave a little when you break the core.",
+      "title": "What It's Good For"
     }
   ],
   "advancement": "mashup:path/act4"

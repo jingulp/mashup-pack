@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "mashup:raw_weft",
+      "required": false
+    }
+  ]
+}

@@ -22,7 +22,7 @@ compactLargeContainers = false
 # Logs all registered screen handler IDs for use in screen overrides
 # Logs all registry tab provider contents (blocks etc) to help find bad tabs
 # default: true
-configLogging = true
+configLogging = false
 # Whether to log vanilla tab provider contents
 # For development purposes, not modpack configuration
 # default: false
@@ -91,6 +91,7 @@ blockRaycastTimeout = 0
 # | ""                   | No tab at all!                             | Use this to disable bad block tabs in your pack
 # 
 [blockProviderOverrides]
+	"#mashup:tabbed" = "inventory_tabs:block_simple"
 	"minecraft:crafting_table" = "inventory_tabs:block_unique"
 	"#minecraft:doors" = ""
 	"minecraft:fletching_table" = ""
@@ -131,7 +132,7 @@ blockRaycastTimeout = 0
 	"inventory_tabs:block_chest" = true
 	"inventory_tabs:block_unique" = true
 	"inventory_tabs:block_simple_storage" = true
-	"inventory_tabs:block_simple" = true
+	"inventory_tabs:block_simple" = false
 	"inventory_tabs:entity_sneak" = true
 	"inventory_tabs:entity_simple" = true
 	"inventory_tabs:item_unique" = true

@@ -6,7 +6,7 @@
     "riftGrowthSpeed": 1.0,
     "enableRiftDecay": false,
     "depthSpreadFactor": 20,
-    "endermanSpawnChance": 5.0E-5,
+    "endermanSpawnChance": 5e-05,
     "endermanAggressiveChance": 0.0,
     "enableDebugMessages": false
   },

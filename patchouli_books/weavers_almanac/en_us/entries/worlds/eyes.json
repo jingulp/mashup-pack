@@ -42,6 +42,16 @@
       "type": "patchouli:text",
       "text": "The $(l)Guardian$() eye is an Elder Guardian's, and the $(l)Wither$() eye is the Wither's. You never need either.",
       "title": "The Two You Can Skip"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Hang a spare eye in an $(l)item frame$(). It still watches for what it saw in life, and turns as that comes nearer.$(br2)Put a $(l)comparator$() behind the block it hangs on: 1 at rest, up to 8 up close. Then ring a bell, drop a gate, stop a train, or tell a computer.$(br2)Each eye's tooltip says what it looks for.",
+      "title": "Eyes That Still Watch"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Undead$(): the undead.$(li)$(l)Corrupted$(): raiders.$(li)$(l)Rogue$(): anyone but you.$(li)$(l)Lost$(): trains and minecarts.$(li)$(l)Black$(): boats and barges.$(li)$(l)Cold$(): rain, thunder.$(li)$(l)Old$(): Kaiju, great worms.$(li)$(l)Exotic$(): wild dragons.$(li)$(l)Cryptic$(): the invisible.",
+      "title": "What They Look For"
     }
   ],
   "advancement": "mashup:way/open1"

@@ -34,7 +34,7 @@
     {
       "type": "patchouli:spotlight",
       "item": "mashup:ebony_maw_spawn_egg",
-      "text": "Frail, and never close. He lifts you into the air and hurls you, drops stone on your head, and whispers until the world spins.",
+      "text": "Frail, and never close. He lifts you into the air and hurls you, drops stone on your head, and whispers until the world spins. Ringed by glass needles? Turn and swat them out before they reach you. Arrows he catches come back. Hit him and he lets go of everything.",
       "title": "Ebony Maw"
     },
     {
@@ -45,7 +45,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Hit her body and every thrall drops free. Doom's Mask or the Fishbowl Helm keeps her out of your head."
+      "text": "Hit her body or ring a bell and every thrall drops free. If she takes hold of your pet, go to it and touch it. Hurt, she hides inside a thrall: the one whose eyes aren't lit. Doom's Mask or the Fishbowl Helm keeps her out of your head."
     },
     {
       "type": "patchouli:spotlight",
@@ -55,7 +55,7 @@
     {
       "type": "patchouli:spotlight",
       "item": "mashup:proxima_spear",
-      "text": "Proxima's Spear, if she lets it fall: a blade of netherite weight that is quick in the hand, and that fire can't burn.",
+      "text": "Proxima's Spear, if she lets it fall: a blade of netherite weight that is quick in the hand, and that fire can't burn.$(br2)When she leaps, she comes down in the violet ring. Get a running $(l)Create$() saw or crushing wheel under that ring.",
       "title": "Proxima's Spear"
     },
     {
@@ -63,6 +63,10 @@
       "item": "mashup:corvus_glaive_item",
       "text": "Corvus's Glaive: take it from beside him in the ten seconds he lies still, and it's yours. Heavier and slower than any sword you've swung, and it hits harder. When he draws it back, a ring shows how far it reaches: step out.",
       "title": "Corvus's Glaive"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "If Proxima is with him she runs for it too. Get there first, or keep hitting her: two quiet seconds over it and he's up again."
     }
   ],
   "advancement": "mashup:path/act3"

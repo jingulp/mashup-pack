@@ -45,6 +45,12 @@
       "type": "patchouli:text",
       "text": "A furnished kitchen cooks like a farmer's. The $(l)Refurbished$() frying pan fries bacon, patties, cuts, slices and eggs; the oven bakes dough into bread and smokes a ham; the cutting board cuts meat, fish and cabbage the way a knife does. Either mod's dough works in either's recipes.",
       "title": "One Kitchen"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:fishing_trophy",
+      "text": "Every fish has a length. Catch one $(l)longer than anyone here has$() and it comes up with a trophy: the fish, its inches and your name. Hang it on a wall, and see how long the record stands.",
+      "title": "The Big One"
     }
   ]
 }

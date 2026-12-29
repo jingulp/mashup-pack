@@ -25,6 +25,23 @@
     {
       "type": "patchouli:crafting",
       "recipe": "mashup:ward_rug_from_phantom"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:dreamcatcher",
+      "text": "Hang it on a wall within six blocks of a bed. A Bedlam that wakes there is drawn into the web, and your bed drops where it stood. Take the web down before morning and it's out again.",
+      "advancement": "mashup:path/act1"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:still/dreamcatcher",
+      "text": "The black thread lies in chests behind doors that stand alone in the wild."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:bad_dream",
+      "text": "By day, use a $(l)Glass Bottle$() on a full web, two if you have them. Thrown, monsters near it forget who they were after and run for ten seconds. Villains, bosses and big beasts don't scare, and machines don't dream.",
+      "advancement": "mashup:path/act1"
     }
   ]
 }

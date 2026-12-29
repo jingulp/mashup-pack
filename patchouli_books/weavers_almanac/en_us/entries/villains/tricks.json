@@ -16,7 +16,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Cull Obsidian$() names a champion. While they stand, everyone else barely scratches him, unless he charges into a wall.$(li)$(l)Ebony Maw$() lets go of whoever he lifts when someone hits him. He may offer a deal: crouch beside him to take it.$(li)$(l)Thanos$(): hit him while he lunges for a Stone and you knock his newest one loose. Grab it fast."
+      "text": "$(li)$(l)Cull Obsidian$() names a champion. While they stand, everyone else barely scratches him, unless he charges into a wall. Open a $(l)portal$() in his way and it shuts on his arm.$(li)$(l)Ebony Maw$() lets go of whoever he lifts when someone hits him. He may offer a deal: crouch beside him to take it.$(li)$(l)Thanos$(): hit him while he lunges for a Stone and you knock his newest one loose. Grab it fast."
     },
     {
       "type": "patchouli:crafting",

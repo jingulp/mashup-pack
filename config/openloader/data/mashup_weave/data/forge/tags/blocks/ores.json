@@ -124,6 +124,10 @@
     {
       "id": "antarchy:rockite_uranium_ore",
       "required": false
+    },
+    {
+      "id": "mashup:weft_ore",
+      "required": false
     }
   ]
 }

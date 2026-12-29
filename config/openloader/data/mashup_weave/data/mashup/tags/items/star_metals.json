@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "cataclysm:cursium_ingot",
+      "required": false
+    },
+    {
+      "id": "mashup:latverian_steel",
+      "required": false
+    },
+    {
+      "id": "mashup:titan_alloy",
+      "required": false
+    }
+  ]
+}

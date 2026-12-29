@@ -26,6 +26,34 @@
     },
     {
       "type": "patchouli:text",
+      "text": "Give your dog a bed near the $(l)Hearth$() and tell it to stay there. On an evening when raiders are coming it gets up, faces the side they'll come from, and growls.",
+      "title": "The Town's Watchdog"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:ace_cowl",
+      "text": "$(l)Act II.$() Dress one of your $(l)dogs$() in it and you've a Bat-Hound. In the dark, every monster near him shows through the walls. It goes over the collar he has, so its enchantments stay."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:goose_tag",
+      "text": "$(l)Act III.$() For a $(l)cat$(). What she picks up lands in your pack, and she'll eat anything. Every minute or two she eats a monster.",
+      "advancement": "mashup:way/open2"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:throg_helm",
+      "text": "$(l)Act IV.$() For a $(l)frog$(); a spider eye tames one. His hits arc to the next monster. In a thunderstorm he brings the lightning down himself.",
+      "advancement": "mashup:way/open3"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:cosmo_suit",
+      "text": "$(l)Act V.$() For a $(l)dog$() with a mind of his own. He raises walls in a fight, comes along between worlds, and catches you when you fall.",
+      "advancement": "mashup:way/open4"
+    },
+    {
+      "type": "patchouli:text",
       "text": "New villages may have a $(l)pet shop$(). The $(l)Dragon Keeper$() sells tags too. Dragons need none of this. They have opinions.",
       "title": "Where To Start"
     }

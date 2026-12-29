@@ -1,0 +1,18 @@
+{
+  "tooltip.mashup.eye.old_eye": "In an item frame, watches for Kaiju, and great worms",
+  "tooltip.mashup.eye.black_eye": "In an item frame, watches for boats and barges",
+  "tooltip.mashup.eye.rogue_eye": "In an item frame, watches for anyone but whoever hung it",
+  "tooltip.mashup.eye.cold_eye": "In an item frame, watches for rain and thunder",
+  "tooltip.mashup.eye.lost_eye": "In an item frame, watches for whatever runs on rails",
+  "tooltip.mashup.eye.corrupted_eye": "In an item frame, watches for raiders",
+  "tooltip.mashup.eye.nether_eye": "In an item frame, watches for creatures of the Nether",
+  "tooltip.mashup.eye.cursed_eye": "In an item frame, watches for things from other worlds",
+  "tooltip.mashup.eye.evil_eye": "In an item frame, watches for villains, and who they send",
+  "tooltip.mashup.eye.cryptic_eye": "In an item frame, watches for anyone invisible",
+  "tooltip.mashup.eye.witch_eye": "In an item frame, watches for witches and crawling things",
+  "tooltip.mashup.eye.magical_eye": "In an item frame, watches for spellcasters",
+  "tooltip.mashup.eye.undead_eye": "In an item frame, watches for the undead",
+  "tooltip.mashup.eye.guardian_eye": "In an item frame, watches for hunters in the water",
+  "tooltip.mashup.eye.wither_eye": "In an item frame, watches for bosses",
+  "tooltip.mashup.eye.exotic_eye": "In an item frame, watches for wild dragons"
+}

@@ -1,0 +1,42 @@
+{
+  "type": "create:mixing",
+  "heatRequirement": "heated",
+  "ingredients": [
+    {
+      "item": "foolish:stardust"
+    },
+    {
+      "item": "foolish:stardust"
+    },
+    {
+      "tag": "forge:glass/colorless"
+    },
+    {
+      "tag": "forge:glass/colorless"
+    },
+    {
+      "tag": "forge:glass/colorless"
+    },
+    {
+      "tag": "forge:glass/colorless"
+    },
+    {
+      "tag": "forge:glass/colorless"
+    },
+    {
+      "tag": "forge:glass/colorless"
+    },
+    {
+      "tag": "forge:glass/colorless"
+    },
+    {
+      "tag": "forge:glass/colorless"
+    }
+  ],
+  "results": [
+    {
+      "item": "mashup:starglass",
+      "count": 8
+    }
+  ]
+}

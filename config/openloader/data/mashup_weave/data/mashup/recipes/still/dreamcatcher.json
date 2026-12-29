@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "RTR",
+    "TWT",
+    "FRF"
+  ],
+  "key": {
+    "R": {
+      "item": "farmersdelight:rope"
+    },
+    "T": {
+      "item": "dimdoors:world_thread"
+    },
+    "W": {
+      "item": "minecraft:cobweb"
+    },
+    "F": {
+      "item": "minecraft:feather"
+    }
+  },
+  "result": {
+    "item": "mashup:dreamcatcher",
+    "count": 1
+  }
+}

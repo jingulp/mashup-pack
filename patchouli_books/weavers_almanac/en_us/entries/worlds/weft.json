@@ -1,0 +1,29 @@
+{
+  "name": "Weft",
+  "icon": "mashup:weftsteel_ingot",
+  "category": "patchouli:worlds",
+  "sortnum": 9,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The Weave tore, and now it mends itself. Where it pulls tightest, deep in the $(l)deepslate$(), the thread turns to metal. It grows in land you've already dug, too: go back down.$(br2)A $(item)Dowsing Rod$() hears it, once you hold a bit of it in your other hand.",
+      "title": "The Mending"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:raw_weft",
+      "text": "Mine $(item)Weft Ore$() with a diamond pick or better. Fortune helps. Taken whole with Silk Touch, it gives more in Create's $(item)crushing wheels$()."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:raw_weft",
+      "text": "$(l)Weftsteel$(), in a Create $(item)mixer$(): three Raw Weft and a netherite scrap, superheated: a Blaze Burner fed a blaze cake."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:weftsteel_ingot",
+      "text": "On an $(l)anvil$(), one ingot reweaves one thing, once.$(li)$(l)Armor$(), any mod's, any hero's: 4% less damage a piece.$(li)$(l)Tools$(): you reach a block further.$(br2)So wear what you like. It'll keep up."
+    }
+  ],
+  "advancement": "mashup:path/act5"
+}

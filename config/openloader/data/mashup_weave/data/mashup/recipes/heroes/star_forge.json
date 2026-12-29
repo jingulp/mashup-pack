@@ -4,7 +4,7 @@
   "pattern": [
     "FLF",
     "ANA",
-    "CCC"
+    "CTC"
   ],
   "key": {
     "F": {
@@ -21,6 +21,9 @@
     },
     "C": {
       "item": "mekanism:steel_casing"
+    },
+    "T": {
+      "tag": "mashup:star_metals"
     }
   },
   "result": {

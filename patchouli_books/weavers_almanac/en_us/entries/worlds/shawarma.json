@@ -1,0 +1,28 @@
+{
+  "name": "The Shawarma Spit",
+  "icon": "mashup:shawarma_spit",
+  "category": "patchouli:worlds",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Stand it on a lit $(l)campfire$() or stove and load it with raw meat, up to sixteen cuts. It turns, and they brown one at a time. Use $(l)bread$() on it to shave a cut into a wrap: a quick meal that stacks, for the whole team.",
+      "title": "The Shawarma Spit"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "By itself it's slow. A turning Create $(item)shaft$() standing on top drives it, up to five times as fast, and a hopper, chute or belt keeps it loaded."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:shawarma",
+      "text": "Shawarma. Best eaten together, after.",
+      "advancement": "mashup:path/act1"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:shawarma_spit",
+      "advancement": "mashup:path/act1"
+    }
+  ]
+}

@@ -711,6 +711,11 @@
       "isVanilla": false
     },
     {
+      "id": "mashup:raft",
+      "displayName": "Raft",
+      "isVanilla": false
+    },
+    {
       "id": "mashup:survey_camp",
       "displayName": "Survey Camp",
       "isVanilla": false

@@ -1,0 +1,73 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "minecraft:boat",
+      "required": false
+    },
+    {
+      "id": "minecraft:chest_boat",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:boat",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:chest_boat",
+      "required": false
+    },
+    {
+      "id": "antarchy:nadir_boat",
+      "required": false
+    },
+    {
+      "id": "antarchy:nadir_chest_boat",
+      "required": false
+    },
+    {
+      "id": "antarchy:royal_boat",
+      "required": false
+    },
+    {
+      "id": "antarchy:royal_chest_boat",
+      "required": false
+    },
+    {
+      "id": "antarchy:truffalo_boat",
+      "required": false
+    },
+    {
+      "id": "antarchy:truffalo_chest_boat",
+      "required": false
+    },
+    {
+      "id": "littlelogistics:barge",
+      "required": false
+    },
+    {
+      "id": "littlelogistics:chunk_loader_barge",
+      "required": false
+    },
+    {
+      "id": "littlelogistics:fishing_barge",
+      "required": false
+    },
+    {
+      "id": "littlelogistics:fluid_barge",
+      "required": false
+    },
+    {
+      "id": "littlelogistics:seater_barge",
+      "required": false
+    },
+    {
+      "id": "littlelogistics:energy_tug",
+      "required": false
+    },
+    {
+      "id": "littlelogistics:tug",
+      "required": false
+    }
+  ]
+}

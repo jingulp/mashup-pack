@@ -1,0 +1,26 @@
+{
+  "name": "The Raft",
+  "icon": "mashup:raft_map",
+  "category": "patchouli:worlds",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Far out, where the water is deepest, a landing pad stands on legs over the waves. Under it a drum of concrete goes down to the seabed: $(l)the Raft$(), a prison for people no other prison could hold.$(br2)Green eyes walk its galleries now.",
+      "title": "The Raft",
+      "advancement": "mashup:path/act4"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:raft_map",
+      "text": "The Prospector sells the chart in Act VI. Come by boat and climb the ladder, or land on the pad.",
+      "advancement": "mashup:path/act4"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The stairhouse on deck goes all the way down: Intake, the Cells, High Security, the Tanks.$(br2)The vault is at the bottom, and it is $(l)sealed$() until both prisoners who broke out are beaten. Digging in from outside only gets you wet.$(br2)The more of you come, the more machines wake.",
+      "title": "Going Below",
+      "advancement": "mashup:path/act4"
+    }
+  ]
+}

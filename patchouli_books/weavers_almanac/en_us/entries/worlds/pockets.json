@@ -31,6 +31,11 @@
     },
     {
       "type": "patchouli:text",
+      "text": "The same thread sews pockets you can wear. Send a $(l)book$() down a Create line: thread, $(l)leather$(), thread, press, twice over.$(br2)It comes off as $(l)Deep Pockets$(). Put it on your leggings at an anvil: another row in your inventory. Three levels, three rows.",
+      "title": "Deep Pockets"
+    },
+    {
+      "type": "patchouli:text",
       "text": "Fall out of a pocket and you land in $(l)Limbo$(): gray, quiet, and full of tall things that stare. They can't hurt you. Wait a little. A pool of $(l)eternal fluid$() wells up nearby, with light rising from it. Step in: it takes you back to where the world began.",
       "title": "Limbo"
     }

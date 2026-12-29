@@ -103,6 +103,12 @@
     },
     {
       "type": "patchouli:text",
+      "text": "Catch a small creature in a $(l)Critter Cage$() and carry it, and the $(l)Critter Keeper$() comes. Her field book is the whole town's: bring her each kind once, alive, any day. You keep the cage. Every few pages, everyone near her gets a present. She also asks for one of three each day.",
+      "title": "The Critter Keeper",
+      "advancement": "mashup:way/open1"
+    },
+    {
+      "type": "patchouli:text",
       "text": "Once someone carries a relic, or a part of one, the $(l)Relic Hunter$() follows the smell. He sells what relics are made of (hearts, ribs, wings, fangs, glands, cores) and buys what a mob farm piles up: rotten flesh, bones, spider eyes, gunpowder. A pedestal or mortar near his bed makes it home.",
       "title": "The Relic Hunter",
       "advancement": "mashup:way/open2"
@@ -188,7 +194,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Put a comparator against the Hearth: it gives a full signal while a raid is on, and none once it is over. Run it to iron doors and they shut as the bell rings; to lamps and the streets light up.$(br2)Hang a Create $(item)Cuckoo Clock$() near the fire: on a night raiders are coming, it rings at sunset.",
+      "text": "Put a comparator against the Hearth: it gives a full signal while a raid is on, and none once it is over. Run it to iron doors and they shut as the bell rings; to lamps and the streets light up.$(br2)Hang a Create $(item)Cuckoo Clock$() near the fire: on a night raiders are coming, it rings at sunset. A dog knows more: see $(l)Pets That Stay$().",
       "title": "Wired to the Fire"
     },
     {
@@ -205,6 +211,12 @@
       "type": "patchouli:text",
       "text": "A road's bench standing within fifty blocks of the Hearth joins the fight when raiders come, each in its own road's way. Build more than one road's bench near the fire and they all answer. Turn a bench with a Create shaft at 64 RPM or more and it strikes twice as often. It hits harder as its road's heroes rise.",
       "title": "Every Road Defends"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "waystones:waystone",
+      "text": "Keep a $(l)waystone$() within 48 blocks of the Hearth. When the town is attacked while some of you are far away, the waystone nearest each of them (within 32 blocks) tolls three times and shines. Come home the same way.",
+      "title": "The Stones Call Home"
     },
     {
       "type": "patchouli:text",
@@ -239,6 +251,17 @@
       "type": "patchouli:text",
       "text": "A trained dragon told to stay near the Hearth guards the town. When raiders, a Bedlam or a Kaiju come it rises and fights, and when it's quiet again it flies back to its spot and settles. A Kaiju is a hard fight even for a dragon.",
       "title": "The Town's Dragons",
+      "advancement": "mashup:way/open1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ride up to the Dragon Keeper on your dragon and use them: ten seconds later you race through nine rings of light round your own town, the last one over the Hearth. Everyone who rides up in time is in the same race. The gold ring is next, the white one comes after it.",
+      "title": "The Dragon Race",
+      "advancement": "mashup:way/open1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The course is new every day. The day's first finish pays, and so does beating your friends.",
       "advancement": "mashup:way/open1"
     },
     {

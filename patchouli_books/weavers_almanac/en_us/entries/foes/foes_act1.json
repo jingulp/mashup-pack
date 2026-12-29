@@ -13,6 +13,11 @@
       "type": "patchouli:text",
       "text": "$(l)The fight:$() A duel with a seasoned warrior. Iron armor and a shield, food in your off-hand and room to back off. Beating a ruler moves the world on, and among their things are pages of $(l)Fisk's ledger$().",
       "title": "The Fight"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Rome's Colosseum looks ready for a fight, and it is.$(li)Nine chests in the stands and the rooms below hold a $(item)Roman Key Fragment$() each.$(li)Nine fragments fill a crafting grid: a $(item)Roman Key$().$(li)Use it on the chest in the middle of the sand, and Caesar comes down to meet you. He won't come alone.",
+      "title": "Caesar's Arena"
     }
   ]
 }

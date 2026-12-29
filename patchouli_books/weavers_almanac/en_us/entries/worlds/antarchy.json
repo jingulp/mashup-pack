@@ -11,7 +11,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)Uranium powers Jaeger turbines and Mekanism fission (Mekanism's own uranium ore is gone).$(li)Titanium goes into iron Restoration Stands and, later, the big mining machines.$(li)$(l)Ultimate$() gear needs Cataclysm alloys (ignitium, witherite or cursium) where titanium used to go.",
+      "text": "$(li)Uranium powers Jaeger turbines and Mekanism fission (Mekanism's own uranium ore is gone).$(li)Titanium goes into iron Restoration Stands and, later, the big mining machines.$(li)$(l)Ultimate$() gear needs Cataclysm alloys (ignitium or cursium) or Titan Alloy where titanium used to go.",
       "title": "Its Threads"
     }
   ]

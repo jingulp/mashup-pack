@@ -76,3 +76,8 @@ key_key.chestseparators.show_panel_modifier:key.keyboard.unknown
 key_key.chestseparators.toggle_magnifier:key.keyboard.unknown
 key_key.chestseparators.toggle_edit_buttons:key.keyboard.unknown
 key_legendsmod.key.ability_10:key.keyboard.unknown
+# --- v10 (2026-12-28, design §62): where the arbiter met v9's new mods before v9 did, it moved the pack's own keys instead
+# (O to Insert, I to Ctrl+I, M to Ctrl+M). They go back; the arbiter now leaves them be.
+key_key.mashup.about:key.keyboard.o
+key_key.curios.open.desc:key.keyboard.i
+key_key.diorama.open_map:key.keyboard.m

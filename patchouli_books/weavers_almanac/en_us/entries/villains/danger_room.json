@@ -1,0 +1,24 @@
+{
+  "name": "The Danger Room",
+  "icon": "mashup:danger_room",
+  "category": "patchouli:villains",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:danger_room",
+      "text": "Fight any villain you've beaten again, as an echo made of light. Use it to $(l)choose$(). Crouch and use it to $(l)begin$(), and again to stop.$(br2)It needs open floor ahead: 20 blocks across and 5 high."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "An echo comes back $(l)harder$() each time you beat it, up to danger 10. Each danger pays everyone in coins, once.$(br2)Nothing is at stake. Whoever would fall is put out beside the console, alive, and the fight goes on without them. When nobody is left, it stops.",
+      "title": "Safe, Not Easy"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:still/danger_room",
+      "text": "Weftsteel comes from the deep, once Act VI opens. Doombots carry the cores."
+    }
+  ],
+  "advancement": "mashup:path/act5"
+}

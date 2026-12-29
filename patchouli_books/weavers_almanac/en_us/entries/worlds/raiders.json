@@ -15,6 +15,12 @@
       "title": "Wanted"
     },
     {
+      "type": "patchouli:spotlight",
+      "item": "immersive_pillagers:raiders_horn",
+      "text": "The Raider's Horn, from a camp's locked chest. Blow it and a $(l)war horde$() comes at once, bigger than any patrol. Beat it and that land is free: no riders there again. Fight it by your $(l)Hearth$() and nobody raids the town for ten days either.",
+      "advancement": "mashup:path/act2"
+    },
+    {
       "type": "patchouli:crafting",
       "recipe": "immersive_pillagers:wanted_poster",
       "text": "Use it to pay off your own bounty."

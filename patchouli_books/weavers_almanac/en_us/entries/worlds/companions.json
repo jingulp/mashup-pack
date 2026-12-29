@@ -13,6 +13,15 @@
       "type": "patchouli:crafting",
       "recipe": "boss_companions:healing_biscuit_recipe",
       "text": "Feed one to a hurt companion. Use it with an empty hand to make it stay, follow or wander.$(br2)Crouch-use the sea hatchling to breathe water, or the little dragon for a push on your elytra."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Each has a knack of its own:$(li)The $(l)Wardling$() hears creepers, raiders and the Bedlam within 24 blocks. They glow.$(li)The $(l)little dragon$() fills a glass bottle with $(l)dragon's breath$(), once a day.$(li)The $(l)Witherite$() turns a small flower into a $(l)wither rose$(), once a day.",
+      "title": "What They're Good At"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)The $(l)sea hatchling$() chases a second fish onto your line now and then.$(li)The $(l)Mini Spud$() tends the potatoes around it."
     }
   ],
   "advancement": "mashup:path/act3"

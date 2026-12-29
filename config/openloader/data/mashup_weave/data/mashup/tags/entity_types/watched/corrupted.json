@@ -1,0 +1,49 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "minecraft:pillager",
+      "required": false
+    },
+    {
+      "id": "minecraft:vindicator",
+      "required": false
+    },
+    {
+      "id": "minecraft:evoker",
+      "required": false
+    },
+    {
+      "id": "minecraft:illusioner",
+      "required": false
+    },
+    {
+      "id": "minecraft:ravager",
+      "required": false
+    },
+    {
+      "id": "minecraft:vex",
+      "required": false
+    },
+    {
+      "id": "immersive_pillagers:undead_evoker",
+      "required": false
+    },
+    {
+      "id": "immersive_pillagers:undead_pillager",
+      "required": false
+    },
+    {
+      "id": "immersive_pillagers:undead_vindicator",
+      "required": false
+    },
+    {
+      "id": "mashup:henchman",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:magehunter_vindicator",
+      "required": false
+    }
+  ]
+}

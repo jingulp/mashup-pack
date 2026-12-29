@@ -27,7 +27,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "His bombs aren't all the same: some blind, some let out razor bats, and some leave a Lucky Block behind. Once he's badly hurt and knocked down dazed, it's Norman for a moment: weaken him with a splash potion and feed him a golden apple, the way you'd cure a zombie villager, and the Goblin is gone for good."
+      "text": "His bombs aren't all the same: some blind, some let out razor bats, and some leave a Lucky Block behind. Late in the fight he makes you choose: someone hangs off the edge, and a big bomb ticks by a vent. Hurt him enough and he throws them back. Knock the bomb into him and you've saved both."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Once he's badly hurt and knocked down dazed, it's Norman for a moment: weaken him with a splash potion and feed him a golden apple, the way you'd cure a zombie villager, and the Goblin is gone for good."
     }
   ],
   "advancement": "mashup:path/act1"

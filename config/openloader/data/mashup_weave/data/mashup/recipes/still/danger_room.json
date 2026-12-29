@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "IGI",
+    "WCW",
+    "III"
+  ],
+  "key": {
+    "I": {
+      "item": "mashup:illusion_block"
+    },
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "W": {
+      "item": "mashup:weftsteel_ingot"
+    },
+    "C": {
+      "item": "mashup:doombot_core"
+    }
+  },
+  "result": {
+    "item": "mashup:danger_room",
+    "count": 1
+  }
+}

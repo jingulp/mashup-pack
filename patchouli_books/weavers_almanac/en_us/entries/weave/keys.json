@@ -21,8 +21,12 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Hold a shoulder button and the others change; a list by the hotbar shows them. Tapped alone, it turns the hotbar.$(br2)$(l)LB +$() A B X Y, right stick: ability bar$(br)$(l)LB +$() Up, Down: flight speed$(br)$(l)RB +$() A: cast$(br)$(l)RB +$() B: spell wheel$(br)$(l)RB +$() X: worn items$(br)$(l)RB +$() Y: Almanac",
+      "text": "Hold a shoulder button and the others change; a list on the left shows them. Tapped alone, it turns the hotbar.",
       "title": "With a Controller"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)LB$(): the moves of your Jaeger, dragon, suit or powers$(br)$(l)LB +$() Left, Right: next set$(br)$(l)LB +$() Back: keep them on screen (F10 on a keyboard)$(br)$(l)RB +$() A: cast$(br)$(l)RB +$() B: spell wheel$(br)$(l)RB +$() X: worn items$(br)$(l)RB +$() Y: Almanac"
     }
   ]
 }

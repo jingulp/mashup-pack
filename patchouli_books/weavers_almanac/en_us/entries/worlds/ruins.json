@@ -11,8 +11,8 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(l)First$(): fishing huts, a pub, a bandit tower.$(br2)$(l)With diamond$(): mushroom houses, the illager fort, the mining system, the plague asylum.$(br2)$(l)With friends$(): Keep Kayra, the foundry, the Shiraz palace, and anything that floats.",
-      "title": "How Hard?"
+      "text": "Every one of them has a medal, and the medal says what to wear. Look it up in $(l)How Hard Is It?$() before you knock. The cozy ones are not always the gentle ones: two of the guests at the pub hit harder than most bosses.",
+      "title": "Look First"
     }
   ]
 }

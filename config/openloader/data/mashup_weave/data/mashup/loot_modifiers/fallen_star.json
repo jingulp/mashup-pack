@@ -1,0 +1,11 @@
+{
+  "type": "reliquary:inject_loot",
+  "conditions": [
+    {
+      "condition": "forge:loot_table_id",
+      "loot_table_id": "mashup:blocks/star_core"
+    }
+  ],
+  "loot_table": "mashup:inject/fallen_star",
+  "loot_table_to_inject_into": "mashup:blocks/star_core"
+}

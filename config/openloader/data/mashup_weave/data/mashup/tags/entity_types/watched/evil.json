@@ -1,0 +1,49 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#mashup:story_bosses",
+      "required": false
+    },
+    {
+      "id": "mashup:henchman",
+      "required": false
+    },
+    {
+      "id": "mashup:ultron_sentry",
+      "required": false
+    },
+    {
+      "id": "mashup:mysterio_drone",
+      "required": false
+    },
+    {
+      "id": "mashup:outrider",
+      "required": false
+    },
+    {
+      "id": "legends_superheroes:kingpin",
+      "required": false
+    },
+    {
+      "id": "legends_superheroes:fisk_brute",
+      "required": false
+    },
+    {
+      "id": "legends_superheroes:fisk_gunner",
+      "required": false
+    },
+    {
+      "id": "legends_superheroes:fisk_medic",
+      "required": false
+    },
+    {
+      "id": "legends_superheroes:fisk_melee",
+      "required": false
+    },
+    {
+      "id": "legends_superheroes:fisk_shield_unit",
+      "required": false
+    }
+  ]
+}

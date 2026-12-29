@@ -1,11 +1,11 @@
 name = "Mashup Mod"
-version = "0.9.14"
+version = "0.9.15"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "2d27d96950d6fa979ac31445fb7af45cc9ef3e8f9e30da5f5b675b4441038d29"
+hash = "1cdf4a6b825dc368e13f7836fe007d24b59cb7b7bb784f3e30f79ec560137f02"
 
 [versions]
 minecraft = "1.20.1"

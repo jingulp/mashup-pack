@@ -18,6 +18,15 @@
       "type": "patchouli:crafting",
       "recipe": "mashup:compat/hull_plating_from_steel",
       "text": "Industry makes plating faster: steel and copper around iron."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A Jaeger is a lot for one mind. With a pilot aboard, a second player can $(l)climb in$() the same way.$(li)The $(l)pilot$() has the legs, the fists and the slam.$(li)The $(l)copilot$() has the guns, the signature moves, the brace and the horn. Shots go where the copilot looks.",
+      "title": "The Drift"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Five seconds together and the handshake holds: Kaiju feel it a fifth harder."
     }
   ],
   "advancement": "mashup:path/act3"

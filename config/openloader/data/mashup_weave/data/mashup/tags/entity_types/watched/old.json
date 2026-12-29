@@ -1,0 +1,29 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#mashup:kaiju",
+      "required": false
+    },
+    {
+      "id": "minecraft:warden",
+      "required": false
+    },
+    {
+      "id": "antarchy:worm",
+      "required": false
+    },
+    {
+      "id": "antarchy:molevore",
+      "required": false
+    },
+    {
+      "id": "antarchy:moleworm",
+      "required": false
+    },
+    {
+      "id": "antarchy:basilisk",
+      "required": false
+    }
+  ]
+}
