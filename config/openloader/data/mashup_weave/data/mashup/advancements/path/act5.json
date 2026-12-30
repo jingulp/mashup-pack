@@ -7,7 +7,7 @@
     "title": "Act V: Titan",
     "description": "Scylla at the Acropolis, or Thanos himself. The Star Forge and the arc reactor are worth building now.",
     "frame": "goal",
-    "show_toast": true,
+    "show_toast": false,
     "announce_to_chat": true,
     "hidden": false
   },

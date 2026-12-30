@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:loom/root",
+  "display": {
+    "icon": {
+      "item": "mashup:world_heart"
+    },
+    "title": "Heart of the World",
+    "description": "Set the World Heart in the middle of the Patchwork Table.",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

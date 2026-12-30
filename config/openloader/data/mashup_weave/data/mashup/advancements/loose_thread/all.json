@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:loose_thread/first",
+  "display": {
+    "icon": {
+      "item": "minecraft:string"
+    },
+    "title": "Unraveled",
+    "description": "Be there when the last of the eight pieces comes through.",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "came": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

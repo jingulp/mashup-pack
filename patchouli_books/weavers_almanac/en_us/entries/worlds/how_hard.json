@@ -21,37 +21,49 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Wear $(l)full diamond$().$(br2)Abandoned Temple, Ancient Battleground, Bastion Remnant, Bathhouse, Catacombs, Cavaryn, Coliseum, Cryomancer's Tower, Cursed Pyramid, Evoker Fort, Glimmering Falls Castle, Heavenly Conqueror, Heavenly Rider.",
+      "text": "Wear $(l)full diamond$().$(br2)Abandoned Temple, Ancient Battleground, Bastion Remnant, Bathhouse, Castle Ruin in the Sky, Catacombs, Cavaryn, Coliseum, Conduit Ruins, Cryomancer's Tower, Cursed Pyramid, Drowned Temple, Evoker Fort.",
       "title": "Bronze Places",
       "advancement": "mashup:path/act1"
     },
     {
       "type": "patchouli:text",
-      "text": "Ice Spider Den, Illager Corsair, Illager Fort, Illager Galley, Illager Windmill, Infested Temple, Magical Castle, Mining System, Mushroom House, Mushroom Mines, Mushroom Village, Nether Dungeon, Nether Fortress, Occupied Village, Ocean Monument, Plague Asylum, Pyromancer Tower.",
+      "text": "Glimmering Falls Castle, Heavenly Conqueror, Heavenly Rider, House in the Sky, Ice Spider Den, Illager Corsair, Illager Fort, Illager Galley, Illager Windmill, Infested Temple, Island of the Broken Gate, Jungle Island, Leaf Hollow, Little Sky Tower, Magical Castle, Mangrove Island.",
       "title": "Bronze, Further",
       "advancement": "mashup:path/act1"
     },
     {
       "type": "patchouli:text",
-      "text": "Raiders' Camp, Raiders' Laboratory, Ruined Prison, Scorched Mines, Stronghold, The Basilisk's Lair, The Soul Forge, The World Below, Thoraxis, Thornborn Towers, Tiger's Eye Shrine, Undead Pirate Ship, Woodland Mansion.",
+      "text": "Mining System, Muddy Island, Mushroom House, Mushroom Island, Mushroom Mines, Mushroom Village, Nether Dungeon, Nether Fortress, Occupied Village, Ocean Monument, Old Bones, Plague Asylum, Prismarine Forge, Pyromancer Tower, Raiders' Camp, Raiders' Laboratory, Red Sand Island.",
       "title": "Bronze, Further",
       "advancement": "mashup:path/act1"
     },
     {
       "type": "patchouli:text",
-      "text": "Wear $(l)netherite, or diamond with Protection III$().$(br2)Abandoned Spire, Ancient City, Ancient Factory, Bandit Towers, Burning Arena, Deep Dark Temple, Draugr Village, End City, Fallen Kingdom Castle, Foundry, Greenwood Pub, Heavenly Challenger, Keep Kayra.",
+      "text": "Ruined Prison, Scorched Mines, Sky Arena, Sky Castle Tower, Sky Pyramid, Sky Tower, Sky Volcano, Stronghold, Sunken Colosseum, Taiga Island, The Basilisk's Lair, The Desert Fort, The Drowned Streets, The Great Bones, The Hanging Spikes, The Iceberg Hold, The Soul Forge, The Sunken Spires.",
+      "title": "Bronze, Further",
+      "advancement": "mashup:path/act1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The World Below, Thoraxis, Thornborn Towers, Tiger's Eye Shrine, Trident Shrine, Undead Pirate Ship, Woodland Mansion.",
+      "title": "Bronze, Further",
+      "advancement": "mashup:path/act1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Wear $(l)netherite, or diamond with Protection III$().$(br2)Abandoned Spire, Abyssal Ruins, Ancient City, Ancient Factory, Bandit Towers, Burning Arena, Deep Dark Temple, Draugr Village, End City, Fallen Kingdom Castle, Foundry, Greenwood Pub, Heavenly Challenger.",
       "title": "Silver Places",
       "advancement": "mashup:path/act2"
     },
     {
       "type": "patchouli:text",
-      "text": "Ruined Citadel, Shiraz Palace, Stampy's House, Temple Of Technoblade, The Citadel, Toreterror Arena, Underside Ruins.",
+      "text": "Keep Kayra, Ruined Citadel, Shiraz Palace, Stampy's House, Temple Of Technoblade, The Citadel, The Drifting Keep, Toreterror Arena, Underside Ruins.",
       "title": "Silver, Further",
       "advancement": "mashup:path/act2"
     },
     {
       "type": "patchouli:text",
-      "text": "Wear $(l)a hero suit, or armor from Act III$().$(br2)Aviary, Frosted Prison, Mechanical Nest, Morag Temple, Obelisk, Odin's Vault, Ruined Arena, Sunken City, The Queen's Castle.",
+      "text": "Wear $(l)a hero suit, or armor from Act III$().$(br2)Aviary, Frosted Prison, Mechanical Nest, Morag Temple, Obelisk, Odin's Vault, Ruined Arena, Sunken City, The Black, The Queen's Castle.",
       "title": "Gold Places",
       "advancement": "mashup:path/act3"
     },

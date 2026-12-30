@@ -1,0 +1,46 @@
+{
+  "name": "Ships with Sails",
+  "icon": "smallships:dockyard",
+  "category": "patchouli:worlds",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A boat gets you across the bay. A $(l)sailing ship$() gets you and your friends across the sea, with the cargo below deck.$(br2)Set down a $(l)Dockyard$() by deep water, choose a ship, put in the planks, wool and string, and wait a few minutes.",
+      "title": "Ships with Sails"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "smallships:dockyard",
+      "text": "It builds nine kinds of ship, in any wood you like."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)A $(l)rowboat$() or a $(l)cog$() is a good first ship.$(li)A $(l)dhow$() is quick and light.$(li)A $(l)galleon$() is a house that floats.$(br2)Open your inventory on board to reach the hold. Mind the coast: a ship needs room to turn.",
+      "title": "Which One?"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Sails feel the same wind as your windmills. A $(item)Tempest Vane$() reads it: put it at your back."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Far out you may see $(l)smoke$() standing over the water. Under it lies a ring of sand and palms, with a reef round it and still water inside.$(br2)Somebody lit that fire. They'd like a lift: any boat with a free seat, any shore but this one.",
+      "title": "Smoke on the Water"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Driftwood floats near some of those islands. It came from somewhere."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "About $(l)1500 blocks$() out the water fills up: $(l)reefs$(), seagrass meadows, whales' bones, crabs on the beaches. Most of it only wants to be looked at.$(br2)Jellyfish sting. Sharks circle the wrecks.",
+      "title": "Past the Bay"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "smallships:cannon",
+      "text": "For later. Load it with cannonballs, and look where it's pointing."
+    }
+  ]
+}

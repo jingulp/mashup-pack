@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:loom/root",
+  "display": {
+    "icon": {
+      "item": "mashup:groot_cutting"
+    },
+    "title": "I Am Groot",
+    "description": "Raise a twig until it climbs out of its pot.",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "raised": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Who Sewed It",
+  "icon": "mashup:scrap",
+  "category": "patchouli:worlds",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The old books say the $(l)Weavers$() stitched this world. They only sewed. The pieces were other worlds, ended ones (the five cities came with theirs, whatever the old books say), and the thread was $(l)Doom$()'s. He gave each piece to somebody to hold for him. Even the Weavers' own wardens took his bargain. Only $(l)Loki$() kept his piece back.",
+      "title": "The Middle"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "That's why a round village stands behind a wall in a country it has never heard of, and why there are stitches in the night sky."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Until he falls, every land still in a gap on your table hangs on his thread, and he draws on it: up to $(l)a fifth more life$() when you face him.$(br2)Lay the scraps you have before you go. The rest are up to you.",
+      "title": "His Thread"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The thread only ties the lands. What holds them up is the $(l)World Heart$(), and it wasn't his: Loki kept every world there was on one tree, until Doom killed that Loki and tore it out. The other world in your sky is the last one left. When it touches this one, Doom gets to start over.",
+      "title": "The Heart"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Beat him and set the Heart in the middle of a $(l)Patchwork Table$(). Once a day it catches one of you who would have died."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:world_heart",
+      "text": "He drops it. If it gets lost, touch a Patchwork Table three days later."
+    }
+  ],
+  "advancement": "mashup:path/act5"
+}

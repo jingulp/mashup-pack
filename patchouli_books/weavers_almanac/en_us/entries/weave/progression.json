@@ -18,5 +18,5 @@
       "text": "$(l)Finale$(): forge the $(item)Breach Charge$() (it needs a Void Core from the Ender Guardian) and seal the Breach. The advancement $(l)The Weave Holds$() asks for one deed from every corner of the world."
     }
   ],
-  "advancement": "mashup:path/act1"
+  "advancement": "mashup:way/open1"
 }

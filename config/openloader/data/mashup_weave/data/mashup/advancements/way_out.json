@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:loom/root",
+  "display": {
+    "icon": {
+      "item": "mashup:kept_memory"
+    },
+    "title": "The Way the Ash Blows",
+    "description": "Walk out of Limbo by the one door that isn't lying.",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "walked": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

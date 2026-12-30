@@ -2,6 +2,9 @@
   "type": "mashup:hold_back",
   "conditions": [],
   "items": [
+    "alexscaves:cave_tablet",
+    "alexscaves:cave_book",
+    "alexscaves:game_controller",
     "artifacts:everlasting_beef",
     "artifacts:eternal_steak",
     "artifacts:crystal_heart",

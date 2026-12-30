@@ -1,0 +1,29 @@
+{
+  "name": "The Longest Line",
+  "icon": "mashup:starline_rod",
+  "category": "patchouli:worlds",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Stand at the edge of an island in the End and cast the $(l)Starline Rod$() $(l)outward$(). The line hangs down into nothing. Wait.$(br2)$(l)Star Minnows$() come in shoals. The $(l)Void Ray$() comes alone. A $(l)Starlit Crate$() comes from who knows where.",
+      "title": "The Longest Line"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:fishing/starline_rod"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:fishing/star_mote",
+      "text": "$(l)Star Motes$(): the best bait there is."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:yesterfish",
+      "text": "The $(l)Yesterfish$() bites anywhere, once in a long while. You'll remember catching it.",
+      "advancement": "mashup:path/act5"
+    }
+  ],
+  "advancement": "mashup:way/open4"
+}

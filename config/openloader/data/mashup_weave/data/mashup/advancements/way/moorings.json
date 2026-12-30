@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:way/explore_act2",
+  "display": {
+    "icon": {
+      "item": "mashup:moorstone"
+    },
+    "title": "Mind the Edge",
+    "description": "Find Moorings, the town on seven islands in the sky.",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

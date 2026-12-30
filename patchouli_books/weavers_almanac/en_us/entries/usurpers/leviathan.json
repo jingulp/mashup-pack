@@ -12,8 +12,13 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(l)Where:$() Sunken City in the deep ocean. Abyss Eye (needs Kaiju Blue).$(br2)$(l)Captive:$() Hideous Zippleback$(br)$(l)Gift:$() Tidebreaker (see Weaver Gifts)",
+      "text": "$(l)Where:$() Sunken City in the deep ocean. Eye of Abyss (needs Kaiju Blue).$(br2)$(l)Captive:$() Hideous Zippleback$(br)$(l)Gift:$() Tidebreaker (see Weaver Gifts)",
       "title": "Lair"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "It comes when called: use an $(item)Abyssal Sacrifice$() on the $(l)Altar of Abyss$(), at the bottom of the city. The city's Deeplings carry the Athame and its Coralssus the Coral Chunk it's made with.",
+      "title": "How It Begins"
     },
     {
       "type": "patchouli:text",
@@ -26,5 +31,5 @@
       "text": "The eye that finds this lair."
     }
   ],
-  "advancement": "mashup:path/act3"
+  "advancement": "mashup:way/open3"
 }

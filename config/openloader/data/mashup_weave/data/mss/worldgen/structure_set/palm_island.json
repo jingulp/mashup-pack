@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "mss:palm_island",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 998651362,
+    "spacing": 102,
+    "separation": 46,
+    "exclusion_zone": {
+      "other_set": "mashup:moorings",
+      "chunk_count": 12
+    }
+  }
+}

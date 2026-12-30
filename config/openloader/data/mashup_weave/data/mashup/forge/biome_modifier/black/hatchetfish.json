@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "mashup:the_black",
+  "spawners": {
+    "type": "hybrid_aquatic:hatchetfish",
+    "weight": 7,
+    "minCount": 3,
+    "maxCount": 6
+  }
+}

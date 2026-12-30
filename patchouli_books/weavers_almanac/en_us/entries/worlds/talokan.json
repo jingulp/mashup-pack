@@ -1,0 +1,53 @@
+{
+  "name": "Talokan",
+  "icon": "mashup:talokan_conch",
+  "category": "patchouli:worlds",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "There are people at the bottom of the sea who never drowned. They have a city, and a king, and $(l)a sun he made for them$().$(br2)From a ship you'll see a round rock standing alone in deep water, with a floor on top and four cold fire bowls. The city is just east of it, straight down.",
+      "title": "Talokan"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:talokan_conch",
+      "text": "The Shipwright has one to sell. Blow it at sea: the city answers, and the bubbles run toward it."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Come as a guest. In their sun's light you $(l)breathe$(), and nobody will touch you. The glass dome by the plaza has air, beds and a trader.$(br2)What stands there is theirs. Break it or take from their chests and you're told $(l)once$(). After that, swim.",
+      "title": "A Good Guest"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Namor sits in the pyramid. In Act III he'll hear you out, and hand you a shell. $(l)Blow it on the rock$() and he comes up.$(br2)Nobody has to. The city stays as it is if you never do.",
+      "title": "The King",
+      "advancement": "mashup:path/act2"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Wet, he hardly feels you. $(l)Dry, he's a man$().$(br2)Bring a $(l)flint and steel$() for the four bowls and fight near them. He'll put them out; light them again. When the bar turns red he drops, and that's your moment.",
+      "title": "On the Rock",
+      "advancement": "mashup:path/act2"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "He draws a line of light before he dives: don't be on it. When the sea comes over the edge, jump.",
+      "advancement": "mashup:path/act2"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:talokan_bracelet",
+      "text": "He yields; he doesn't die. Everyone who stood there gets one: breath and clear sight under any water.",
+      "advancement": "mashup:path/act2"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:talokan_spear",
+      "text": "Once he has yielded, the trader in the glass dome sells what the smiths make. It reaches further than a sword, and hits harder wet.",
+      "advancement": "mashup:path/act2"
+    }
+  ],
+  "advancement": "mashup:path/act1"
+}

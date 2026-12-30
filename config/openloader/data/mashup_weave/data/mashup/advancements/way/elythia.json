@@ -5,7 +5,7 @@
       "item": "antarchy:titanium_ingot"
     },
     "title": "Elythia",
-    "description": "Ride an ant through to Elythia.",
+    "description": "Touch a brown ant, hand empty, and see Elythia.",
     "frame": "task",
     "show_toast": false,
     "announce_to_chat": false,

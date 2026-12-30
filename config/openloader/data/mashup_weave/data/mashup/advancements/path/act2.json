@@ -7,7 +7,7 @@
     "title": "Act II: Diamond",
     "description": "Bring down a Usurper or the Basilisk. Usurpers keep the captive dragons, and their spoils open the next Cataclysm eyes.",
     "frame": "goal",
-    "show_toast": true,
+    "show_toast": false,
     "announce_to_chat": true,
     "hidden": false
   },

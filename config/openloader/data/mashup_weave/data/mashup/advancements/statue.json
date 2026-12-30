@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:loom/root",
+  "display": {
+    "icon": {
+      "item": "mashup:statue_plinth"
+    },
+    "title": "Set in Stone",
+    "description": "Stand still long enough to have a statue made of you.",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "carved": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -69,7 +69,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)Netherite or steel gear, Protection III$(li)AE2 storage and the Quarry$(li)Your first Iron Man Mark (Sym's Stark Computer, an Access Key and a Tier 1 arc reactor)$(li)A Nether base (Ignis, the Soul Blacksmith) and the End (the Dragon, then the Citadel)$(li)Gold and Diamond Restoration Stands",
+      "text": "$(li)Netherite or steel gear, Protection III$(li)AE2 storage and the Quarry$(li)Your first Iron Man Mark (Sym's Stark Computer, an Access Key and a Tier 1 arc reactor)$(li)A Nether base (Ignis, the Soul Forge) and the End (the Dragon, then the Citadel)$(li)Gold and Diamond Restoration Stands",
       "title": "Be Ready: Netherite",
       "advancement": "mashup:path/act2"
     },
@@ -113,7 +113,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)Everything, capped: 22 damage, full MekaSuit or Ultimate$(li)Mjolnir or Stormbreaker$(li)A dragon to fly to Latveria$(li)The breach charge, to seal the Breach",
+      "text": "$(li)Full MekaSuit or Ultimate armor, and your best weapon$(li)Mjolnir or Stormbreaker$(li)A dragon to fly to Latveria$(li)The breach charge, to seal the Breach",
       "title": "Be Ready: Doom",
       "advancement": "mashup:path/act5"
     }

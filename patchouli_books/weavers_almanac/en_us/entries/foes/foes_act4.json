@@ -1,14 +1,19 @@
 {
-  "name": "Act IV: The Wither",
+  "name": "Act IV: Who to Beat",
   "icon": "minecraft:wither_skeleton_skull",
   "category": "patchouli:foes",
   "sortnum": 4,
   "pages": [
     {
       "type": "patchouli:text",
+      "text": "Beat $(l)one$(), and the next act opens. Your Compass leads to the nearest lair.$(li)$(l:usurpers/leviathan)The Leviathan$(/l): the Sunken City, in the deep ocean.$(li)$(l:usurpers/maledictus)Maledictus$(/l): the Frosted Prison, in snowy plains.$(li)$(l:usurpers/queen)The Queen$(/l): under Thoraxis, by red ant.$(br2)Ultron, Tyros and the Wither (next page) count too.",
+      "title": "Any One Will Do"
+    },
+    {
+      "type": "patchouli:text",
       "text": "$(l)Where:$() You make it: four soul sand in a T and three wither skeleton skulls (Nether fortresses) on top.$(br2)$(l)The fight:$() The Ladder puts it in Act IV. Fight it far from home or deep underground, because it breaks blocks. Bring Smite, milk for the withering, and a bow; at half health its armor turns arrows, so close in.",
       "title": "The Wither"
     }
   ],
-  "advancement": "mashup:path/act3"
+  "advancement": "mashup:way/open3"
 }

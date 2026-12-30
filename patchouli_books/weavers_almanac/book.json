@@ -4,6 +4,7 @@
   "version": 1,
   "model": "patchouli:book_brown",
   "show_progress": false,
+  "show_toasts": false,
   "i18n": false,
   "creative_tab": "minecraft:tools_and_utilities",
   "advancements_tab": "mashup:usurpers/root"

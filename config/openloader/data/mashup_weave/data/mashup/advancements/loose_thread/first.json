@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:loom/root",
+  "display": {
+    "icon": {
+      "item": "minecraft:string"
+    },
+    "title": "Loose Ends",
+    "description": "Pull on something you probably shouldn't.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "pulled": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

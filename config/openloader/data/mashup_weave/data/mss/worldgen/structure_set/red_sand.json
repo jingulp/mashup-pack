@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "mss:red_sand",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 887444382,
+    "spacing": 142,
+    "separation": 72,
+    "exclusion_zone": {
+      "other_set": "mashup:moorings",
+      "chunk_count": 12
+    }
+  }
+}

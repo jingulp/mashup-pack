@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "mss:volcano",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 689865874,
+    "spacing": 158,
+    "separation": 78,
+    "exclusion_zone": {
+      "other_set": "mashup:moorings",
+      "chunk_count": 12
+    }
+  }
+}

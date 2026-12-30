@@ -5,7 +5,7 @@
       "item": "cataclysm:flame_eye"
     },
     "title": "Ignis",
-    "description": "Free the captive Monstrous Nightmare and reclaim the Gift Emberheart (its key: Almanac > Weaver Gifts). Burning Arena in the Nether. Flame Eye (needs a Monstrous Nightmare scale).",
+    "description": "Free the captive Monstrous Nightmare and reclaim the Gift Emberheart (its key: Almanac > Weaver Gifts). Burning Arena in the Nether. Eye of Flame (needs a Monstrous Nightmare scale).",
     "frame": "challenge",
     "show_toast": true,
     "announce_to_chat": true,

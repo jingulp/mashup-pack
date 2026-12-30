@@ -5,7 +5,7 @@
       "item": "antarchy:queen_scale"
     },
     "title": "The Queen",
-    "description": "Free the captive Hobgobbler and reclaim the Gift Antling (its key: Almanac > Weaver Gifts). The underside of Thoraxis (ride a red ant through to Thoraxis; Antarchy's guide disk gives coordinates).",
+    "description": "Free the captive Hobgobbler and reclaim the Gift Antling (its key: Almanac > Weaver Gifts). The underside of Thoraxis (touch a red ant with an empty hand; Antarchy's guide disk gives coordinates).",
     "frame": "challenge",
     "show_toast": true,
     "announce_to_chat": true,

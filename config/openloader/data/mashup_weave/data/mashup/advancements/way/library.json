@@ -5,7 +5,7 @@
       "item": "minecraft:chiseled_bookshelf"
     },
     "title": "A Library",
-    "description": "Read the power of a chiseled bookshelf.",
+    "description": "Read a chiseled bookshelf with a comparator.",
     "frame": "task",
     "show_toast": false,
     "announce_to_chat": false,

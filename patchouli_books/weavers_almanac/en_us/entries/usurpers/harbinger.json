@@ -12,8 +12,13 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(l)Where:$() Ancient Factory underground. Mech Eye (needs a Jaeger control circuit).$(br2)$(l)Captive:$() Deadly Nadder$(br)$(l)Gift:$() Spine Volley (see Weaver Gifts)",
+      "text": "$(l)Where:$() Ancient Factory underground. Eye of Mech (needs a Control Circuit).$(br2)$(l)Captive:$() Deadly Nadder$(br)$(l)Gift:$() Spine Volley (see Weaver Gifts)",
       "title": "Lair"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "It sleeps, and nothing hurts it asleep. Use an $(item)Eye of Mech$() on it (a Nether Star works too).",
+      "title": "How It Begins"
     },
     {
       "type": "patchouli:text",
@@ -26,5 +31,5 @@
       "text": "The eye that finds this lair."
     }
   ],
-  "advancement": "mashup:path/act2"
+  "advancement": "mashup:way/open2"
 }

@@ -1,0 +1,39 @@
+{
+  "name": "The Savage Land",
+  "icon": "alexscaves:dinosaur_nugget",
+  "category": "patchouli:worlds",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Far from home there are holes in the ground, and winged things circle over them.$(br2)A ledge winds down the wall. Where it ends, climb the $(l)vines$(), or jump into the waterfall: there's a pool at the bottom.",
+      "title": "The Hole"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Down there is a land that never heard the dinosaurs were gone."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)The big ones with horns leave you alone if you leave them alone.$(li)The feathered ones hunt in packs, and steal food.$(li)If the ground shakes and nothing's there, something is.",
+      "title": "Who Lives There"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "alexscaves:serene_salad",
+      "text": "Something with teeth that long can still be made a friend. Get it to hold still, and feed it this. Then get on.$(br2)An $(l)egg$() taken home and hatched is easier, if its mother isn't looking.",
+      "advancement": "mashup:path/act2"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "alexscaves:tough_hide",
+      "text": "On a cutting board, three leather. It also makes warm clothes in the local fashion.$(br2)$(l)Heavy bones$() go in the crushing wheels, and a dinosaur's $(l)chop$() feeds a whole table.",
+      "advancement": "mashup:path/act2"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "People lived there. Look in their huts: they left spears, amber, and lumps of $(l)antimetal$(), the metal that pushes.$(br2)Later, in Act V, their amber and bones can wake what sleeps in the $(l)volcano$().",
+      "title": "Old Huts"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "mss:jungle",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 1074494077,
+    "spacing": 72,
+    "separation": 36,
+    "exclusion_zone": {
+      "other_set": "mashup:moorings",
+      "chunk_count": 12
+    }
+  }
+}

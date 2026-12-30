@@ -1,0 +1,8 @@
+name = "hybrid_aquatic-forge-1.20.1-1.7.5"
+filename = "hybrid_aquatic-forge-1.20.1-1.7.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/HH4FjUqN/versions/E0Lnb2d7/hybrid_aquatic-forge-1.20.1-1.7.5.jar"
+hash-format = "sha512"
+hash = "171ea8e5f73901b73a8a3c5701047bf3035f04f148f7c19e503b02ecd3ee5ca468c4d1ec1e81aa167e816411b3a6ee2275b36d2a358858f4af0d8390a76a2af4"

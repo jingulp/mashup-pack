@@ -1,0 +1,45 @@
+{
+  "name": "Ribtown",
+  "icon": "mashup:kaiju_bone_bricks",
+  "category": "patchouli:breach",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Something this size died on dry land long before the Breach, and people moved in. You walk between the jaws and down the one street, with the spine for a roof. Nobody there wants a fight.$(br2)The noodles are good, there are beds, and the lookout on its back is worth the ladder.",
+      "title": "Ribtown"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:ribtown_map",
+      "text": "The Quartermaster sells one, and so does any city's elder. Use it in the Overworld and it marks the nearest Ribtown."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The $(l)Boneman$() pays more for Kaiju bone, hide, teeth and Blue than any soldier will. Use a coin on them and the shop opens. They always need something brought in, too: talk to them.",
+      "title": "The Boneman"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:kaiju_bone_bricks",
+      "text": "One Kaiju bone makes a wall's worth. The Boneman sells them ready cut."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:kaiju_bone_brick_stairs"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:kaiju_bone_brick_slab"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:kaiju_bone_brick_wall"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:blue_lantern",
+      "text": "A vial of the blue fills four. As bright as any lantern, and it hangs or stands like one."
+    }
+  ]
+}

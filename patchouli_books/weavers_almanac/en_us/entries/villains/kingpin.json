@@ -26,12 +26,16 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Before the fight he offers you a deal in an envelope, $(item)Fisk's Offer$(). Use it and you're paid, but you can't touch him for the rest of the fight; drop it to refuse. Don't touch his painting unless you want him furious: faster and stronger, but wide open. He lifts his own furniture over his head to throw it: hit him hard then and it comes down on him.",
+      "text": "Before the fight he offers you a deal in an envelope, $(item)Fisk's Offer$(). Use it and you're paid, but you can't touch him for the rest of the fight; drop it to refuse. His suit is lined: aim for the head, or wear it out. Don't touch his painting unless you want him furious: faster and stronger, but wide open.",
       "title": "How to Win"
     },
     {
       "type": "patchouli:text",
-      "text": "Stay out of reach when he crouches (the cane sweep), sidestep the bull rush, and when the bell rings at the stair, his men are coming up. They have a price too: use $(item)silver coins$() on one and he goes home. Buy every man he calls and he loses his temper. Beaten, he goes to his knees: finish him, or put a $(item)lead$() on him and walk him out. Villages like the second one better."
+      "text": "He lifts his own furniture over his head to throw it: hit him hard then and it comes down on him. Stay out of reach when he crouches (the cane sweep), sidestep the bull rush, and when the bell rings at the stair, his men are coming up. They have a price too: use $(item)silver coins$() on one and he goes home. Buy every man he calls and he loses his temper. Beaten, he goes to his knees: finish him, or put a $(item)lead$() on him and walk him out."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Villages like the second one better."
     }
   ]
 }

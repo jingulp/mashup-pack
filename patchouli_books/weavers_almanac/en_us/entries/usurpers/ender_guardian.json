@@ -12,8 +12,13 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(l)Where:$() Ruined Citadel in the End. Void Eye (needs a ruby from the World Below).$(br2)$(l)Captive:$() Night Fury$(br)$(l)Gift:$() Voidstep (see Weaver Gifts)",
+      "text": "$(l)Where:$() Ruined Citadel in the End. Eye of Void (needs a ruby from the World Below).$(br2)$(l)Captive:$() Night Fury$(br)$(l)Gift:$() Voidstep (see Weaver Gifts)",
       "title": "Lair"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Walk up to the $(l)Altar of Void$(), deep in the Citadel. It needs no offering: coming close is enough.",
+      "title": "How It Begins"
     },
     {
       "type": "patchouli:text",
@@ -26,5 +31,5 @@
       "text": "The eye that finds this lair."
     }
   ],
-  "advancement": "mashup:path/act2"
+  "advancement": "mashup:way/open2"
 }

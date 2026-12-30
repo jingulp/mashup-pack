@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "mss:muddy_water_hole",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 995843475,
+    "spacing": 132,
+    "separation": 72,
+    "exclusion_zone": {
+      "other_set": "mashup:moorings",
+      "chunk_count": 12
+    }
+  }
+}

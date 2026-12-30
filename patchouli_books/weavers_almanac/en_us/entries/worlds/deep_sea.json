@@ -1,0 +1,77 @@
+{
+  "name": "Under the Sea",
+  "icon": "minecraft:heart_of_the_sea",
+  "category": "patchouli:worlds",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Near home the sea is as you remember it. Farther out, the floor falls away: $(l)sixty blocks of water$(), and trenches that go deeper.$(br2)On the night of the new moon, whatever moves in it shines.",
+      "title": "Under the Sea"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "There are towns down there, and wrecks, and whole streets under the sand. Dolphins know where. Feed one a fish."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)A $(l)door$() or a bucket on your head won't get you far down. Bring $(l)Water Breathing$(), or a $(l)Copper Backtank$() and $(l)Copper Diving Helmet$() from Create.$(li)It's dark: bring light that burns under water, like $(l)sea pickles$() and glow squid ink.$(li)Swimming down takes a while. So does swimming up. Leave half your air for it.",
+      "title": "Going Down"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:sounding_line",
+      "text": "Use it afloat: it tells you how much water is under you. Later on, watch which way the current takes it."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:sea_nodule",
+      "text": "Dark lumps lie in fields on the deep floor. $(l)Crushing wheels$() open them: copper, zinc, iron, sometimes more."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Bloops$() die down there. Look for ribs as tall as a house, with lights growing on them. $(l)Brush$() the gravel, and look into the belly: they swallow boats.$(br2)Kill one yourself and its bones are there the next day.",
+      "title": "Bones"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:air_bell",
+      "text": "Build a closed room under water, put the bell on the floor and ring it. A hole in the floor below the bell stays full: that's your door."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Create$() works under water too. Prismarine and copper make a $(l)Prismarine Alloy$(), and a $(l)Mechanical Conduit$() turned by your machines gives air to a whole building site.$(br2)What the guardians leave behind makes a fine soup.",
+      "title": "Living Down There"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:castaway_plea",
+      "text": "A $(l)bottle$() on the beach has a painting in it. Now and then there's a letter too. Use it: it's a $(l)map$().$(br2)Somebody is waiting there. Bring a boat with a free seat."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A $(l)Bell Buoy$() on the water rings when a drowned or a shark comes close, and shows you where it is.$(br2)$(l)Crab claws$() crack open on a cutting board. $(l)Sulfur$() from the hot vents mixes with coal and bone meal into gunpowder.",
+      "title": "By the Dock"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Farther still there are $(l)reefs$(), meadows of red weed, and sharks round the wrecks. Bring a $(l)shield$(): block a bite and it may leave a tooth.$(br2)Older ruins stand on the deep floor: streets, a colosseum, a forge.",
+      "title": "Farther Out"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Far from shore, twelve stones lean around a $(l)hole$() in the sea floor, and bubbles come out of it.$(br2)For now its water throws you back. In $(l)Act IV$() it will let you in.",
+      "title": "The Well That Pushes"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A $(l)Great Clam$() stands open, taller than you, with a pearl in its mouth.$(br2)Whoever takes the pearl gets the lid. A $(l)log$() stood between the shells holds it a while.$(br2)Caught? $(l)Sneak$(), again and again, till it gives.",
+      "title": "The Open Mouth"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:great_pearl",
+      "text": "With prismarine shards and crystals around it, it makes a $(l)Heart of the Sea$(). The clam grows another in three days."
+    }
+  ]
+}

@@ -1,3 +1,4 @@
+version:3465
 resourcePacks:["vanilla","mod_resources","file/FreshAnimations_v1.11.2_1.20+.zip"]
 key_key.palladium.ability_2:key.keyboard.unknown
 key_key.palladium.ability_3:key.keyboard.unknown
@@ -32,5 +33,7 @@ key_key.chestseparators.show_panel_modifier:key.keyboard.unknown
 key_key.chestseparators.toggle_magnifier:key.keyboard.unknown
 key_key.chestseparators.toggle_edit_buttons:key.keyboard.unknown
 key_legendsmod.key.ability_10:key.keyboard.unknown
+key_key.roadweaver.open_map:key.keyboard.unknown
+key_key.roadweaver.debug_raw_paths:key.keyboard.unknown
 renderDistance:10
 simulationDistance:8

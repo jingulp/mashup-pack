@@ -1,0 +1,8 @@
+name = "MoogsStructureLib-forge-1.20-4.1.2"
+filename = "MoogsStructureLib-forge-1.20-4.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/1oUDhxuy/versions/ihlvUitE/MoogsStructureLib-forge-1.20-4.1.2.jar"
+hash-format = "sha512"
+hash = "baee6cdde96e66378bc4130b79e23b4d27202e81416ddd251c87f0f8c002dc27149fa291a424aac5b4830dd03b6f641ad6cc474ae183a01d5d8b299c496416c7"

@@ -5,7 +5,7 @@
       "item": "cataclysm:mech_eye"
     },
     "title": "The Harbinger",
-    "description": "Free the captive Deadly Nadder and reclaim the Gift Spine Volley (its key: Almanac > Weaver Gifts). Ancient Factory underground. Mech Eye (needs a Jaeger control circuit).",
+    "description": "Free the captive Deadly Nadder and reclaim the Gift Spine Volley (its key: Almanac > Weaver Gifts). Ancient Factory underground. Eye of Mech (needs a Control Circuit).",
     "frame": "challenge",
     "show_toast": true,
     "announce_to_chat": true,

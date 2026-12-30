@@ -1,0 +1,38 @@
+{
+  "name": "Feast Nights",
+  "icon": "mashup:sky_lantern",
+  "category": "patchouli:worlds",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Each people keeps one night of the moon as its own. There are fireworks over the city from dusk, nothing hunts inside it until morning, and the elder has a game for whoever turns up.$(br2)Losing costs nothing. Finishing pays, and the first time there's something to keep.",
+      "title": "One Night in Eight"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Count from the full moon:$(li)$(l)1$() Greece$(li)$(l)2$() Rome$(li)$(l)3$() the North$(li)$(l)5$() Egypt$(li)$(l)6$() China$(br2)The full moon and the new moon belong to no one. Stay home.",
+      "title": "Whose Night"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Greece runs, on foot. Rome rides: your own horse, or one of theirs. The North rows. Talk to the elder to enter; friends have ten seconds to join. Then through every arch of light, in order, and home.",
+      "title": "The Races"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:laurel_wreath",
+      "text": "The $(l)Laurel Wreath$(): for the first time you run Greece's course to the end."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The Scribe in Egypt asks a riddle. Don't say the answer: hold it, and use the Scribe. The riddle keeps until you find it, even after the feast.",
+      "title": "The Riddles"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:sky_lantern",
+      "text": "China gives everyone $(l)Sky Lanterns$(). Let one go in the city that night and you have ten minutes of luck. Anywhere else it's a light your friends can see from afar."
+    }
+  ]
+}

@@ -14,5 +14,5 @@
       "text": "$(l)The Bedlam$(): destroy one to reclaim $(l)Nightshade$(). It smashes torches and lanterns; in a lit $(l)Bat-Signal$()'s reach it burns."
     }
   ],
-  "advancement": "mashup:path/act1"
+  "advancement": "mashup:way/open1"
 }

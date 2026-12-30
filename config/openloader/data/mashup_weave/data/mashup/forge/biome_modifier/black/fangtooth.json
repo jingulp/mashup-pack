@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "mashup:the_black",
+  "spawners": {
+    "type": "hybrid_aquatic:fangtooth",
+    "weight": 5,
+    "minCount": 1,
+    "maxCount": 2
+  }
+}

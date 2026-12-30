@@ -1,0 +1,28 @@
+{
+  "name": "The Games",
+  "icon": "mashup:rudis",
+  "category": "patchouli:worlds",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Every day a gladiator waits on the sand in the middle of Rome's Colosseum. Use him twice and you're in.$(br2)It's one against one, and it stops before you die. Losing costs nothing: eat, and ask again.",
+      "title": "Ask Him Twice"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Carbo$() throws his net at where you stand. Don't stand there. Until he has it back, he's half a man.$(li)$(l)Bato$() hides behind his shield. Wait for the lunge, step aside, then hit. An axe knocks the shield down.$(li)$(l)Spiculus$() cuts three times, to a count. Block or dodge all three.",
+      "title": "Three Trades"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "He kneels. An open hand, or the sword. Rome remembers which, and so does he.$(br2)From Act V some days bring a fourth: the $(l)Nomad$(). His shield flies out and comes back on one line, and until it does he has nothing. He doesn't know his own name. Something he used to carry might.",
+      "title": "Hand or Sword"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:rudis",
+      "text": "Beat all three and the $(l)Rudis$() is yours. It never lands the last blow, so it's good for sparring, or for anything you want alive."
+    }
+  ]
+}

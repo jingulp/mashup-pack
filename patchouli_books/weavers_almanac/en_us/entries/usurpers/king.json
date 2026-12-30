@@ -12,14 +12,14 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(l)Where:$() The royal tree in Elythia (ride a brown ant through to Elythia).$(br2)$(l)Captive:$() Terrible Terror flock$(br)$(l)Gift:$() Royal Vigor (see Weaver Gifts)",
+      "text": "$(l)Where:$() The royal tree in Elythia (touch a brown ant with an empty hand).$(br2)$(l)Captive:$() Terrible Terror flock$(br)$(l)Gift:$() Royal Vigor (see Weaver Gifts)",
       "title": "Lair"
     },
     {
       "type": "patchouli:text",
-      "text": "He issues decrees in the fight, and between them he commands the hostile creatures around him to fight for him for a while. His heads bite and he fires a beam from range. Clear his crowd, then close in. Act V gear (Ultimate armor or the MekaSuit).",
+      "text": "He attacks on sight, and his word is law: a $(l)Decree$() fills the screen (KNEEL, STAND TALL, DO NOT RUN). Do what it says at once. Break one and half your hearts are gone for thirty seconds. Between Decrees he sets every hostile creature near on you: clear the crowd, then close in. Don't stray far from his tree. Act V gear (Ultimate armor or the MekaSuit).",
       "title": "The Fight"
     }
   ],
-  "advancement": "mashup:path/act4"
+  "advancement": "mashup:way/open4"
 }

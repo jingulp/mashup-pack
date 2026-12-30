@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "joshie:sunken_spires/sunken_city",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 9150,
+    "separation": 24,
+    "spacing": 160,
+    "exclusion_zone": {
+      "other_set": "mashup:talokan",
+      "chunk_count": 10
+    }
+  }
+}

@@ -20,7 +20,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)JP's town grows: lamps on the road, neighbors in the beds, a bridge; later a tower and a station.$(li)A hundred and fifty kinds of block; Loomstone from the deep geodes lights a room without a torch.$(li)Brass: clockwork bearings and windmills. A beacon over the town.",
+      "text": "$(li)JP's town grows: lamps on the road, neighbors in the beds, a bridge; later a tower and a station.$(li)A hundred and fifty kinds of block; Loomstone from the deep geodes lights a room without a torch.$(li)Brass: clockwork bearings and windmills.",
       "title": "Builders, Further On",
       "advancement": "mashup:way/open1"
     },

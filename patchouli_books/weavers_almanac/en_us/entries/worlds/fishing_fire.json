@@ -1,0 +1,36 @@
+{
+  "name": "Fish That Shouldn't",
+  "icon": "mashup:cinder_rod",
+  "category": "patchouli:worlds",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:fishing/cinder_rod",
+      "text": "The $(l)Cinder Rod$() can be cast into $(l)lava$(). There's an $(l)Ember Carp$() in it, and in the soul sand valley a $(l)Soul Eel$(). A $(l)Scorched Crate$() doesn't burn either."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:fishing/cinder_fly",
+      "text": "The $(l)Cinder Fly$(): bait for lava, and good anywhere."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Water in the deep dark has the $(l)Hush Ray$(). Reel quietly.",
+      "title": "Hush"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:storm_pike",
+      "text": "When it thunders, the $(l)Storm Pike$() comes up in any open water.",
+      "advancement": "mashup:way/open3"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:coelacanth",
+      "text": "The $(l)Coelacanth$() wants a sinking line and fifty-five blocks of sea.",
+      "advancement": "mashup:way/open3"
+    }
+  ],
+  "advancement": "mashup:way/open2"
+}

@@ -1,0 +1,19 @@
+{
+  "structures": [
+    {
+      "structure": "mss:castle_ruin",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "frequency": 0.6,
+    "salt": 213548795,
+    "spacing": 107,
+    "separation": 56,
+    "exclusion_zone": {
+      "other_set": "mashup:moorings",
+      "chunk_count": 12
+    }
+  }
+}

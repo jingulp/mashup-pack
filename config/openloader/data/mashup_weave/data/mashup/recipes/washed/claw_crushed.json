@@ -1,0 +1,30 @@
+{
+  "type": "create:crushing",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "hybrid_aquatic"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "ingredients": [
+    {
+      "tag": "hybrid_aquatic:crab_claw"
+    }
+  ],
+  "processingTime": 150,
+  "results": [
+    {
+      "item": "minecraft:bone_meal",
+      "count": 2
+    },
+    {
+      "item": "minecraft:bone_meal",
+      "count": 2,
+      "chance": 0.4
+    }
+  ]
+}

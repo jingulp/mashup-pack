@@ -1,0 +1,29 @@
+{
+  "name": "Deeper Lines",
+  "icon": "mashup:deepline_rod",
+  "category": "patchouli:worlds",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(li)The $(l)Moon Koi$() bites at night in the same old pond.$(li)$(l)Truffle Carp$() like mushroom fields and the dark forest.$(li)The $(l)Swordfish$() is in the deep ocean. It's a fish. It's also a sword.$(li)A $(l)Riveted Crate$() holds more than driftwood does.",
+      "title": "New Fish"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:fishing/deepline_rod",
+      "text": "The $(l)Deepline Rod$()'s line sinks. With thirty blocks of water under the float, a $(l)Lampling$() may find it."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:fishing/glow_grub",
+      "text": "$(l)Glow Grubs$(): better bait, from two worms."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:fishing/chum",
+      "text": "$(l)Chum$() is the bait for crates and rare fish. In the deep ocean by night, something bigger may come and see who's calling."
+    }
+  ],
+  "advancement": "mashup:way/open1"
+}

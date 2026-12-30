@@ -12,8 +12,13 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(l)Where:$() Frosted Prison in the cold lands. Cursed Eye (needs a Nightmare scale from the Bedlam).$(br2)$(l)Captive:$() Speed Stinger$(br)$(l)Gift:$() Wraithsight (see Weaver Gifts)",
+      "text": "$(l)Where:$() Frosted Prison, in snowy plains. Eye of Curse (needs a Nightmare scale from the Bedlam).$(br2)$(l)Captive:$() Speed Stinger$(br)$(l)Gift:$() Wraithsight (see Weaver Gifts)",
       "title": "Lair"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "He lies in the $(l)Cursed Tombstone$(), behind the Door of Seal at the bottom of the prison. The Aptrgangr there carries the $(item)Strange Key$() to the door. Use your hand on the grave.",
+      "title": "How It Begins"
     },
     {
       "type": "patchouli:text",
@@ -26,5 +31,5 @@
       "text": "The eye that finds this lair."
     }
   ],
-  "advancement": "mashup:path/act3"
+  "advancement": "mashup:way/open3"
 }

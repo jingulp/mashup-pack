@@ -1,0 +1,44 @@
+{
+  "name": "If You Fall Through",
+  "icon": "mashup:kept_memory",
+  "category": "patchouli:worlds",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "If you're reading this in there: $(l)the ash knows$(). It blows toward the way out, always, a few minutes' walk. There are other doors. Ash doesn't blow toward those.$(br2)You can't die in it. I tried. It only keeps what you picked up.",
+      "title": "Found Folded in a Coat"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Something very tall. It $(l)doesn't move while you look$() at it.$(li)When the horn goes, $(l)stand still$() or get under something. It's looking for what moves.$(li)If you see somebody you know, ask them something.$(li)If you wake up at home, $(l)check$().",
+      "title": "Other Side of the Page"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:faded_memory",
+      "text": "They're in the chests, in the places somebody half remembers. Carry $(l)Faded Memories$() out through the true door and they become $(l)Kept Memories$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:limbo/nowhere_lantern",
+      "text": "The $(l)Lantern of Nowhere$(). Held up, it shows what hides near you through walls and earth. What follows you in there won't come into its light."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:limbo/nobody_face",
+      "text": "$(l)Nobody's Face$(). Crouch with it on and ordinary monsters forget you, unless they're within eight blocks."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:limbo/echo_of_you",
+      "text": "An $(l)Echo of You$() leaves another you standing where you were. Monsters go for it, and you go."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:limbo/walker_figurine",
+      "text": "The $(l)Little Walker$(): a small copy of one of the big ones. It's only stone. It's only ever moved when nobody was looking."
+    }
+  ],
+  "advancement": "mashup:way/open1"
+}

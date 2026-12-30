@@ -1,0 +1,38 @@
+{
+  "name": "The Black",
+  "icon": "mashup:lamplighters_lamp",
+  "category": "patchouli:worlds",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Out in the deep ocean twelve stones lean around a hole. It let nobody in, until now.$(br2)Below is $(l)another sea$(), and no one has seen the top or the sides of it.",
+      "title": "The Well"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Bring breath for a long swim: a $(l)submarine$(), a conduit's gift or potions.$(li)You come out under a hole in the roof with $(l)lamps on chains$(). That's the way home: swim up it.$(li)You lose sight of them long before the floor. One chain goes all the way down, and it $(l)rings$(): follow the sound.",
+      "title": "Before You Go"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Not every light down there is a lamp."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Something hunts by $(l)light$() and by $(l)movement$().$(li)Put your light away and hold still, and it loses you.$(li)Its own lamp shines until just before it comes. When it goes $(l)dark$(), move aside.$(li)Three bites, and it has had enough of you.",
+      "title": "The Lamplighter"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:lamplighters_lamp",
+      "text": "Kill a Lamplighter for its lamp, or find one in a chest down there. Keep it on you. You'll see in the dark water, and it won't hunt its own."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "There are places on the floor: a $(l)choir$() with its window still lit, a $(l)garden$(), a $(l)hand$(), and a $(l)station$() somebody lived in. One of its domes still holds air.",
+      "title": "What Stands There"
+    }
+  ],
+  "advancement": "mashup:path/act3"
+}

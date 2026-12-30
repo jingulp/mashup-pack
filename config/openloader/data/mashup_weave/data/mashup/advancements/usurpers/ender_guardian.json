@@ -5,7 +5,7 @@
       "item": "cataclysm:void_eye"
     },
     "title": "The Ender Guardian",
-    "description": "Free the captive Night Fury and reclaim the Gift Voidstep (its key: Almanac > Weaver Gifts). Ruined Citadel in the End. Void Eye (needs a ruby from the World Below).",
+    "description": "Free the captive Night Fury and reclaim the Gift Voidstep (its key: Almanac > Weaver Gifts). Ruined Citadel in the End. Eye of Void (needs a ruby from the World Below).",
     "frame": "challenge",
     "show_toast": true,
     "announce_to_chat": true,

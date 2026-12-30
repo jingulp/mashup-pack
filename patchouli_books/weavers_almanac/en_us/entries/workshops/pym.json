@@ -30,6 +30,24 @@
     {
       "type": "patchouli:crafting",
       "recipe": "mashup:heroes/ant_man_helmet"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The $(l)Pym Case$() shrinks a building, up to 24 blocks each way, with everything in it.$(br2)Use it on $(l)two opposite corners$(). Crouch and hold Use: the building is on the case. To set it down, aim, look at the outline, and hold Use; crouch to let it one block into the ground.",
+      "title": "A House on Wheels"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "It takes two Pym Particles, one there and one back."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Everything keeps its place: chests, machines, networks, the cat. The $(l)Hearth$(), waystones, train tracks, spawners and dimensional doors stay where they are, and it won't take what isn't yours: cities, dungeons, lairs.$(br2)The blocks travel through Applied Energistics' $(l)spatial storage$(), which is where the case's heart comes from.",
+      "title": "What Comes Along"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:pym_case"
     }
   ],
   "advancement": "mashup:path/act3"

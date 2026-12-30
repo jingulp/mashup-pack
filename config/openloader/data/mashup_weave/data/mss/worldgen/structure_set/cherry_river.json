@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "mss:cherry_river",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 969875642,
+    "spacing": 53,
+    "separation": 17,
+    "exclusion_zone": {
+      "other_set": "mashup:moorings",
+      "chunk_count": 12
+    }
+  }
+}

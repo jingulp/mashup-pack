@@ -1,0 +1,18 @@
+{
+  "name": "A Loose Thread",
+  "icon": "minecraft:string",
+  "category": "patchouli:worlds",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Some clear nights a green $(l)thread$() hangs out of the sky, all the way down, near somebody who's outdoors. It's nobody's rope.$(br2)It goes slack and it goes tight. $(l)Use it while it's tight.$() Pull with friends: every hand counts. By morning it's gone again.",
+      "title": "Hanging There"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "What it's holding comes down beside you, on open ground, never on anyone and never on anything you built.$(br2)Keep it, live in it, or take it apart. There are eight. None of them are from here.",
+      "title": "What Comes Down"
+    }
+  ]
+}

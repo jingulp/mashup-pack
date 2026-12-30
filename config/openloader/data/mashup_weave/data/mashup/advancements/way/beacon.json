@@ -1,12 +1,12 @@
 {
-  "parent": "mashup:way/build_act2",
+  "parent": "mashup:way/build_act4",
   "display": {
     "icon": {
       "item": "minecraft:beacon"
     },
     "title": "A Light Over Town",
     "description": "Build a beacon.",
-    "frame": "task",
+    "frame": "goal",
     "show_toast": false,
     "announce_to_chat": false,
     "hidden": false

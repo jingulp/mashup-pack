@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:loom/root",
+  "display": {
+    "icon": {
+      "item": "minecraft:shield"
+    },
+    "title": "His Name Is Steve",
+    "description": "Show the Nomad in the Colosseum a shield he used to know.",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "remembers": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

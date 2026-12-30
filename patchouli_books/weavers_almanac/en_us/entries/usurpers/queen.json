@@ -12,14 +12,14 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(l)Where:$() The underside of Thoraxis (ride a red ant through to Thoraxis; Antarchy's guide disk gives coordinates).$(br2)$(l)Captive:$() Hobgobbler$(br)$(l)Gift:$() Antling (see Weaver Gifts)",
+      "text": "$(l)Where:$() The underside of Thoraxis (touch a red ant with an empty hand; Antarchy's guide disk gives coordinates).$(br2)$(l)Captive:$() Hobgobbler$(br)$(l)Gift:$() Antling (see Weaver Gifts)",
       "title": "Lair"
     },
     {
       "type": "patchouli:text",
-      "text": "Her heads bite; she fires beams from range (up to three at once later in the fight) and opens black holes that last twenty seconds. Close the distance (she can't beam you up close) and stay clear of a black hole. Act IV gear (Cataclysm or Antarchy weapons, Protection IV).",
+      "text": "Her heads bite; she fires beams from range (up to three at once later in the fight) and opens black holes that last twenty seconds. Close the distance (she can't beam you up close), stay clear of a black hole, and jump the shockwave when she stomps. Act IV gear (Cataclysm or Antarchy weapons, Protection IV).",
       "title": "The Fight"
     }
   ],
-  "advancement": "mashup:path/act3"
+  "advancement": "mashup:way/open3"
 }

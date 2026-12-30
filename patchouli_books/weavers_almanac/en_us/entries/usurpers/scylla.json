@@ -12,8 +12,13 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(l)Where:$() Acropolis at sea. Storm Eye (needs a Skrill scale).$(br2)$(l)Captive:$() Skrill$(br)$(l)Gift:$() Stormcaller (see Weaver Gifts)",
+      "text": "$(l)Where:$() Acropolis, high over warm seas. Eye of Storm (needs a Skrill scale).$(br2)$(l)Captive:$() Skrill$(br)$(l)Gift:$() Stormcaller (see Weaver Gifts)",
       "title": "Lair"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "She sleeps in the shape of the great anchor in the middle of the temple, and nothing hurts her asleep. Clear her guards first, then use your hand on the anchor.",
+      "title": "How It Begins"
     },
     {
       "type": "patchouli:text",
@@ -26,5 +31,5 @@
       "text": "The eye that finds this lair."
     }
   ],
-  "advancement": "mashup:path/act4"
+  "advancement": "mashup:way/open4"
 }

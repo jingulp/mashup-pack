@@ -1,0 +1,14 @@
+{
+  "name": "The Daily Bugle",
+  "icon": "mashup:daily_bugle",
+  "category": "patchouli:worlds",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:daily_bugle",
+      "text": "On the morning after something happens, a paper lands by the $(l)Hearth$(), one copy for everybody. It prints what you did, and how you died. The weather is right. Mr. Jameson usually isn't, but he does say where things have been seen. The small ads tell you who wants a room.",
+      "title": "The Daily Bugle"
+    }
+  ]
+}

@@ -2,6 +2,7 @@
   "replace": false,
   "entries": [
     "mashup:fishing_cheep",
+    "mashup:savage_house",
     "mashup:nordic_ship",
     "mashup:shipwreck",
     "mashup:village_fisher",
@@ -91,6 +92,7 @@
     "mashup:hollow_library",
     "mashup:fallen_star",
     "mashup:hollow_arena",
+    "mashup:catches",
     "mashup:hold_back"
   ]
 }

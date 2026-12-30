@@ -12,8 +12,13 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(l)Where:$() Cursed Pyramid in the desert. Desert Eye (needs an Egyptian coin).$(br2)$(l)Captive:$() Whispering Death$(br)$(l)Gift:$() Sandstride (see Weaver Gifts)",
+      "text": "$(l)Where:$() Cursed Pyramid, in deserts, badlands and savannas. Eye of Desert (needs an Egyptian coin).$(br2)$(l)Captive:$() Whispering Death$(br)$(l)Gift:$() Sandstride (see Weaver Gifts)",
       "title": "Lair"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "He sleeps in the great chamber under the pyramid. Brush the pyramid's suspicious sand until you find the $(item)Necklace of the Desert$(), and use it on him.",
+      "title": "How It Begins"
     },
     {
       "type": "patchouli:text",
@@ -26,5 +31,5 @@
       "text": "The eye that finds this lair."
     }
   ],
-  "advancement": "mashup:path/act1"
+  "advancement": "mashup:way/open1"
 }

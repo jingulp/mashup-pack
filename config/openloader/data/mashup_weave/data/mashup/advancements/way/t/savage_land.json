@@ -1,0 +1,19 @@
+{
+  "criteria": {
+    "dino_bowl": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "alexscaves:dino_bowl"
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "dino_bowl"
+    ]
+  ]
+}

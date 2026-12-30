@@ -14,6 +14,12 @@
       "text": "It harpoons any Kaiju it can see within 48 blocks and the chain holds it back. 64 RPM fires every 3 seconds, 128 every 1.5, 256 every second. Kaiju only: it never fires at people."
     },
     {
+      "type": "patchouli:spotlight",
+      "item": "mekanism:radioactive_waste_barrel",
+      "text": "Kaiju smell $(l)nuclear waste$(). Set a barrel of it well away from home and one that lands within 160 blocks makes for it, and pays nobody any mind who doesn't hurt it. At its meal, head down, every blow counts for a quarter more.$(br2)Crushed with waste in it, a barrel leaks: dress for it.",
+      "title": "Picking the Ground"
+    },
+    {
       "type": "patchouli:crafting",
       "recipe": "mashup:kaiju_harpoon"
     }

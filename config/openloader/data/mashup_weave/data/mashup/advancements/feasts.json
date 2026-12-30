@@ -1,0 +1,31 @@
+{
+  "parent": "mashup:loom/root",
+  "display": {
+    "icon": {
+      "item": "mashup:sky_lantern"
+    },
+    "title": "Five Nights Out",
+    "description": "Join in at each of the five peoples' feasts.",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "greece": {
+      "trigger": "minecraft:impossible"
+    },
+    "rome": {
+      "trigger": "minecraft:impossible"
+    },
+    "nordic": {
+      "trigger": "minecraft:impossible"
+    },
+    "egypt": {
+      "trigger": "minecraft:impossible"
+    },
+    "china": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

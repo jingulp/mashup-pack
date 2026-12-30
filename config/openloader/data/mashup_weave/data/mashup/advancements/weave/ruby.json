@@ -5,7 +5,7 @@
       "item": "alpha_below:ruby"
     },
     "title": "Heart of the Loom",
-    "description": "Bring back a ruby. The Void Eye and gold stands need one.",
+    "description": "Bring back a ruby. The Eye of Void and gold stands need one.",
     "frame": "task",
     "show_toast": true,
     "announce_to_chat": true,

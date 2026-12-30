@@ -1,0 +1,19 @@
+{
+  "structures": [
+    {
+      "structure": "mss:small_tower",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "frequency": 0.6,
+    "salt": 266989875,
+    "spacing": 108,
+    "separation": 46,
+    "exclusion_zone": {
+      "other_set": "mashup:moorings",
+      "chunk_count": 12
+    }
+  }
+}

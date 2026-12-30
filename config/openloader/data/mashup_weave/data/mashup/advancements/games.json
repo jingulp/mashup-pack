@@ -1,0 +1,25 @@
+{
+  "parent": "mashup:loom/root",
+  "display": {
+    "icon": {
+      "item": "mashup:rudis"
+    },
+    "title": "Bread and You",
+    "description": "Beat each of the Colosseum's three gladiators.",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "net": {
+      "trigger": "minecraft:impossible"
+    },
+    "shield": {
+      "trigger": "minecraft:impossible"
+    },
+    "twin": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -23,6 +23,11 @@
       "type": "patchouli:text",
       "text": "Craft a knot together with something precious and it comes out luckier: gems of any kind, a Bloop's heart, a Kaiju's tooth, a city's coin, a fortune coin. Craft it with something foul (a zombie's heart, a nightmare's scale) and it turns on you.",
       "title": "Luckier Knots"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "If one ever comes down on a parachute, look at the canopy. $(l)Green$() is good luck, $(l)purple$() is bad, and white could be anything. Take it, or shoot it open from a safe way off.",
+      "title": "From Above"
     }
   ]
 }

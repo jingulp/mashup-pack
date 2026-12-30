@@ -12,8 +12,13 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(l)Where:$() Burning Arena in the Nether. Flame Eye (needs a Monstrous Nightmare scale).$(br2)$(l)Captive:$() Monstrous Nightmare$(br)$(l)Gift:$() Emberheart (see Weaver Gifts)",
+      "text": "$(l)Where:$() Burning Arena in the Nether. Eye of Flame (needs a Monstrous Nightmare scale).$(br2)$(l)Captive:$() Monstrous Nightmare$(br)$(l)Gift:$() Emberheart (see Weaver Gifts)",
       "title": "Lair"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "He comes when called: use $(item)Burning Ashes$() on the $(l)Altar of Fire$(), on the arena's top floor. The Ignited Revenants on the floor below carry them. Step back from the altar at once.",
+      "title": "How It Begins"
     },
     {
       "type": "patchouli:text",
@@ -26,5 +31,5 @@
       "text": "The eye that finds this lair."
     }
   ],
-  "advancement": "mashup:path/act2"
+  "advancement": "mashup:way/open2"
 }

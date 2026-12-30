@@ -1,0 +1,29 @@
+{
+  "name": "The Stage Projector",
+  "icon": "mashup:stage_projector",
+  "category": "patchouli:worlds",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Put anything in it and it stands over the lens, made of light. $(l)Redstone$() makes it bigger, up to four blocks. An empty hand takes it back out. Hoppers, belts and computers can change the picture, so it makes a good shop sign.",
+      "title": "The Stage Projector"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Put a $(l)campfire$() in and it shows a town's fire. Raiders with nobody in front of them go for the nearest of those first. After ten seconds they see through it, and the campfire drops out. Stand it 12 to 64 blocks from the $(l)Hearth$(), somewhere you'd like raiders to stop. Kaiju follow their noses, so it's no use on them.",
+      "title": "The False Fire"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:projector_lens",
+      "text": "Sometimes an Illusion Drone comes down with its lens whole.",
+      "advancement": "mashup:path/act2"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:stage_projector",
+      "advancement": "mashup:path/act2"
+    }
+  ]
+}

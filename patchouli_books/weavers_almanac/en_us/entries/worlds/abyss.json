@@ -1,0 +1,44 @@
+{
+  "name": "The Abyssal Chasm",
+  "icon": "alexscaves:submarine",
+  "category": "patchouli:worlds",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "alexscaves:submarine",
+      "text": "Two seats, two lamps, and air for both of you. Set it on the water and climb in.$(br2)Copper goes green in the sea. It still works. An axe scrapes it clean, and copper ingots mend it.",
+      "title": "The Submarine"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:sea/submarine",
+      "text": "Four rows of Mechanical Crafters."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Under some of the far seas the floor is split open. At the bottom it's black, and there are lights.$(br2)The $(l)Deep Ones$() live there. Leave their things alone and they leave you alone. Set down what they like, and they pay for it. They are not Namor's people, and wouldn't thank you for asking.",
+      "title": "The Abyssal Chasm",
+      "advancement": "mashup:way/open2"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:sounding_buoy",
+      "text": "Their cold light on a float. It marks a harbor, and it $(l)rings$() when a Bloop or something worse comes within 96 blocks. Put a Redstone Link beside it and the alarm can be anywhere.",
+      "advancement": "mashup:way/open2"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Put a $(l)silver coin$() or a $(l)pearl$() on an Abyssal Altar, and wait. A Deep One takes it and leaves whatever sank.$(br2)Marine snow and dirt make rich soil in a mixer. Wizards grind pearls with amethyst.$(br2)And cold light isn't fire. The Bedlam smashes torches; it can't put these out.",
+      "title": "What They Pay In",
+      "advancement": "mashup:way/open2"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Drowned down there wear old $(l)diving suits$(). The ruins have mines on chains: don't swim close.$(br2)And if something bigger than your submarine turns its light on you, turn yours off.",
+      "title": "What Else Is There",
+      "advancement": "mashup:way/open2"
+    }
+  ],
+  "advancement": "mashup:way/open1"
+}

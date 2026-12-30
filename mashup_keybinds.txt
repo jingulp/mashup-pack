@@ -81,3 +81,7 @@ key_legendsmod.key.ability_10:key.keyboard.unknown
 key_key.mashup.about:key.keyboard.o
 key_key.curios.open.desc:key.keyboard.i
 key_key.diorama.open_map:key.keyboard.m
+# --- v11 (2026-12-29): RoadWeaver's own map (H) marks every structure and teleports there, and F9 is its debug view.
+# The pack's map is M; places are found by walking, the Compass and people who tell you.
+key_key.roadweaver.open_map:key.keyboard.unknown
+key_key.roadweaver.debug_raw_paths:key.keyboard.unknown

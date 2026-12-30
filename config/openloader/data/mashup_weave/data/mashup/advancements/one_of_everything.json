@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:collector",
+  "display": {
+    "icon": {
+      "item": "mashup:display_case"
+    },
+    "title": "One of Everything",
+    "description": "Show the Collector things from eighteen different mods.",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "seen": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

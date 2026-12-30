@@ -148,6 +148,13 @@
       "advancement": "mashup:way/open4"
     },
     {
+      "type": "patchouli:spotlight",
+      "item": "mashup:groot_cutting",
+      "text": "Do a contract and he throws in a $(l)twig in a pot$(). Give it light and a bottle of water a day; a jukebox close by makes it grow twice as fast.$(br2)Grown, he goes where you go. Use him with an empty hand and he $(l)stays$(), and the crops round him grow. Keep him close in a bad fight.",
+      "title": "The Twig",
+      "advancement": "mashup:way/open4"
+    },
+    {
       "type": "patchouli:text",
       "text": "When Doom has fallen, $(l)Free Latveria$() sends its $(l)Envoy$() to the town that freed it. He sells bells, banners and lanterns, and buys iron and wheat to rebuild, and Latverian Steel and Doombot Cores to melt Doom's war machine into plows. A bell near his bed makes it home: in Doomstadt they ring them now just to hear them.",
       "title": "The Envoy",

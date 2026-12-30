@@ -11,8 +11,12 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Carry the charge down to the Breach on the ocean floor and set it. That is the end of the Weave's story, and of the Kaiju. Walk the town's shore the morning after.$(br2)Not before Act VI: until then the Breach is too strong, and a charge only sparks and dies.",
+      "text": "Carry the charge down to the Breach on the ocean floor and set it. The Breach is a seam that split, where the stitching never held. Close it and the last of the Weave is mended, and the Kaiju are done. Walk the town's shore the morning after.",
       "title": "The End of It"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Not before Act VI: until then the Breach is too strong, and a charge only sparks and dies."
     }
   ],
   "advancement": "mashup:path/act5"

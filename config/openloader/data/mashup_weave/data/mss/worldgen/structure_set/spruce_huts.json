@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "mss:spruce_huts",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 225114645,
+    "spacing": 134,
+    "separation": 48,
+    "exclusion_zone": {
+      "other_set": "mashup:moorings",
+      "chunk_count": 12
+    }
+  }
+}

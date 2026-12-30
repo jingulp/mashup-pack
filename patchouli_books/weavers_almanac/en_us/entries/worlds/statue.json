@@ -1,0 +1,22 @@
+{
+  "name": "The Statue Plinth",
+  "icon": "mashup:statue_plinth",
+  "category": "patchouli:worlds",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Touch the plinth and it taps three times. Then it carves you $(l)exactly as you stand$(): what you wear and hold, where you look, crouched, running, mid-swing or with the bow drawn.",
+      "title": "The Statue Plinth"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Use $(l)Latverian Stone$() on a statue to make it bigger, up to three times your size. Crouch and touch your own to have it done again. Broken, the plinth keeps its statue."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:statue_plinth",
+      "advancement": "mashup:path/act5"
+    }
+  ]
+}

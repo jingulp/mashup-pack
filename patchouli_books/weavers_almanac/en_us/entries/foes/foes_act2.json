@@ -1,12 +1,17 @@
 {
-  "name": "Act II: The Basilisk",
+  "name": "Act II: Who to Beat",
   "icon": "antarchy:titanium_ingot",
   "category": "patchouli:foes",
   "sortnum": 2,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "$(l)Where:$() The $(l)Basilisk Lair$(), in Antarchy's ouranwood forests. Your Weaver's Compass points to one in Act II. Basilisks also roam where it is dark.",
+      "text": "Beat $(l)one$(), and the next act opens. Your Compass leads to the nearest lair.$(li)$(l:usurpers/ancient_remnant)Ancient Remnant$(/l): the Cursed Pyramid, in deserts and savannas.$(li)$(l:usurpers/netherite_monstrosity)Netherite Monstrosity$(/l): the Soul Forge, in the Nether.$(br2)$(l)The Basilisk$() is on the next page. The Green Goblin counts too.",
+      "title": "Any One Will Do"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Where:$() The $(l)Basilisk Lair$(), in the ouranwood forests of $(l)Elythia$() (a brown ant takes you there). In Elythia, your Weaver's Compass points to one. Basilisks also roam where it is dark.",
       "title": "The Basilisk"
     },
     {
@@ -14,5 +19,5 @@
       "text": "$(l)The fight:$() Don't hold its gaze: look at it for a moment while it faces you and you are $(l)Paralyzed$(), unable to move. Look away when it turns to you, keep moving round it, and strike from the side."
     }
   ],
-  "advancement": "mashup:path/act1"
+  "advancement": "mashup:way/open1"
 }

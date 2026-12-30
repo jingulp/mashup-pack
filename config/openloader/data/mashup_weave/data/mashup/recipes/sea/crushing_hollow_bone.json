@@ -1,0 +1,30 @@
+{
+  "type": "create:crushing",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "alexscaves"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "ingredients": [
+    {
+      "item": "alexscaves:hollow_bone"
+    }
+  ],
+  "processingTime": 200,
+  "results": [
+    {
+      "item": "minecraft:bone_meal",
+      "count": 9
+    },
+    {
+      "item": "minecraft:bone_meal",
+      "count": 3,
+      "chance": 0.5
+    }
+  ]
+}

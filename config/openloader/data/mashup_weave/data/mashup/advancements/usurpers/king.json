@@ -5,7 +5,7 @@
       "item": "antarchy:king_scale"
     },
     "title": "The King",
-    "description": "Free the captive Terrible Terror flock and reclaim the Gift Royal Vigor (its key: Almanac > Weaver Gifts). The royal tree in Elythia (ride a brown ant through to Elythia).",
+    "description": "Free the captive Terrible Terror flock and reclaim the Gift Royal Vigor (its key: Almanac > Weaver Gifts). The royal tree in Elythia (touch a brown ant with an empty hand).",
     "frame": "challenge",
     "show_toast": true,
     "announce_to_chat": true,

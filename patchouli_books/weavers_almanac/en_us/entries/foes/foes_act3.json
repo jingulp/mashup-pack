@@ -1,9 +1,14 @@
 {
-  "name": "Act III: Beasts, Gods",
+  "name": "Act III: Who to Beat",
   "icon": "minecraft:dragon_head",
   "category": "patchouli:foes",
   "sortnum": 3,
   "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Beat $(l)one$(), and the next act opens. Your Compass leads to the nearest lair.$(li)$(l:usurpers/harbinger)The Harbinger$(/l): the Ancient Factory, underground.$(li)$(l:usurpers/ignis)Ignis$(/l): the Burning Arena, in the Nether.$(li)$(l:usurpers/ender_guardian)Ender Guardian$(/l): the Ruined Citadel, in the End.$(br2)Also: the Dead King, Mysterio, and the next pages.",
+      "title": "Any One Will Do"
+    },
     {
       "type": "patchouli:text",
       "text": "$(l)Where:$() Elythia's oceans (a brown ant takes you to Elythia). It answers to ink: use eight ink sacs on a Chiseled Tidestone touching the water of an Elythian ocean to begin its summoning.",
@@ -15,16 +20,16 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(l)Where:$() It climbs out of a $(l)Dimensional Tear$(): tears open in the world and close again after a while, and now and then something comes through (a Lucid, or the Nightmare).",
+      "text": "$(l)Where:$() The Nightmare Wastes and Umbral Hills of $(l)Thoraxis$(), by red ant (they nest in the Nether). Now and then one climbs out of a $(l)Dimensional Tear$() instead.",
       "title": "The Nightmare"
     },
     {
       "type": "patchouli:text",
-      "text": "$(l)The fight:$() It mauls. Come with friends, full health and Act III gear (netherite or steel, Protection III); the rest you learn when you meet it."
+      "text": "$(l)The fight:$() The fewer hearts you have, the harder it hits: eat early. At half health it flies and opens two portals, steps into one and comes out behind you, so watch both. Act III gear."
     },
     {
       "type": "patchouli:text",
-      "text": "$(l)Where:$() An arena in an Elythian ocean. Your Compass points to one in Act III.$(br2)$(l)The fight:$() It leaps and crashes down in a shockwave that throws you, spins, and lobs water bombs. Arrows do half damage, and it can only be hurt from close by: fight it up close, between its leaps.",
+      "text": "$(l)Where:$() An arena in an Elythian ocean (a brown ant takes you to Elythia). There, your Compass points to one in Act III.$(br2)$(l)The fight:$() It leaps and crashes down in a shockwave that throws you, spins, and lobs water bombs. Arrows do half damage, and it can only be hurt from close by: fight it up close, between its leaps.",
       "title": "The Toreterror"
     },
     {
@@ -42,5 +47,5 @@
       "text": "$(l)The fight:$() Gods hit like Act III bosses. The first $(l)Anubis$() to fall drops the Soul Stone. $(l)Loki$() fights with illusions: one blow in five lands on a copy unless you see through lies (the Fishbowl Helm or Doom's mask); fire burns him worse, frost hardly at all, and Thor's hammer worst. Bring your best and bring friends."
     }
   ],
-  "advancement": "mashup:path/act2"
+  "advancement": "mashup:way/open2"
 }

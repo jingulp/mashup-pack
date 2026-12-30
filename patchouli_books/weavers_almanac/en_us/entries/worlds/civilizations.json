@@ -11,7 +11,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)Lucky Blocks are crafted from gold, coins and a dropper.$(li)Warp Stones cost a coin, like a road toll.$(li)The Desert Eye needs an Egyptian coin.$(li)Defeat a god to reclaim $(l)Godspark$().",
+      "text": "$(li)Lucky Blocks are crafted from gold, coins and a dropper.$(li)Warp Stones cost a coin, like a road toll.$(li)The Eye of Desert needs an Egyptian coin.$(li)Defeat a god to reclaim $(l)Godspark$().",
       "title": "Coins"
     },
     {

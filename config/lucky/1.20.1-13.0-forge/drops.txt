@@ -166,20 +166,20 @@ type=entity,ID=experience_bottle,NBTTag=(Motion=#randLaunchMotion),amount=#rand(
 type=entity,ID=tnt,NBTTag=(Fuse=50b,Motion=#randLaunchMotion),amount=15@luck=-2
 
 / lightning creeper
-group(type=difficulty,ID=hard;type=entity,ID=creeper;type=entity,ID=lightning_bolt)@luck=-2
+group(type=entity,ID=creeper;type=entity,ID=lightning_bolt)@luck=-2
 / giant
-group(type=difficulty,ID=hard;type=entity,ID=giant)@luck=-2
+group(type=entity,ID=giant)@luck=-2
 / wither
-group(type=difficulty,ID=hard;type=entity,ID=wither)@chance=0.1@luck=-2
+group(type=entity,ID=wither)@chance=0.1@luck=-2
 / ghast
-group(type=difficulty,ID=hard;type=entity,ID=ghast)@chance=0.2@luck=-2
+group(type=entity,ID=ghast)@chance=0.2@luck=-2
 / elder guardian
-group(type=difficulty,ID=hard;type=entity,ID=guardian,NBTTag=(Elder=1))@chance=0.5@luck=-2
+group(type=entity,ID=guardian,NBTTag=(Elder=1))@chance=0.5@luck=-2
 / killer rabbit
-group(type=difficulty,ID=hard;type=entity,ID=rabbit,NBTTag=(RabbitType=99))@luck=-1
+group(type=entity,ID=rabbit,NBTTag=(RabbitType=99))@luck=-1
 
 / bob the zombie
-group(type=difficulty,ID=hard;type=entity,ID=zombie,NBTTag=(
+group(type=entity,ID=zombie,NBTTag=(
     HandItems=[(id=iron_sword,Count=1,tag=(Enchantments=#luckySwordEnchantments))],
     ArmorItems=[(id=iron_boots,Count=1,tag=(Enchantments=#luckyBootsEnchantments)),(id=iron_leggings,Count=1,tag=(Enchantments=#luckyLeggingsEnchantments)),(id=iron_chestplate,Count=1,tag=(Enchantments=#luckyChestplateEnchantments)),(id=iron_helmet,Count=1,tag=(Enchantments=#luckyHelmetEnchantments))],
     HandDropChances=[0.5f,0f],ArmorDropChances=[0.3f,0.3f,0.3f,0.3f],
@@ -187,7 +187,7 @@ group(type=difficulty,ID=hard;type=entity,ID=zombie,NBTTag=(
 )@luck=-2
 
 / ghostly horseman skeleton
-group(type=difficulty,ID=hard;type=entity,ID=bat,NBTTag=(
+group(type=entity,ID=bat,NBTTag=(
     Silent=true,
     ActiveEffects=[(Id=14,Duration=100000,Amplifier=1,ShowParticles=false)],
     Passengers=[(id=skeleton_horse,Tame=true,Type=4,
@@ -210,7 +210,7 @@ type=entity,ID=#randList(horse,skeleton_horse,zombie_horse),amount=12,posOffset=
 type=entity,ID=llama,amount=8,posOffset=#circleOffset(4),NBTTag=(CustomName=#jsonStr(text=#randList(Llaura,Llauretta,Llavender,Llinda,Llisa,Llouise,Llucy,Llydia),color=dark_purple,bold=true),Variant=#rand(0,3),CustomNameVisible=true)@luck=0
 
 / witch with bats
-group(type=difficulty,ID=hard;type=entity,ID=witch;type=entity,ID=bat,posY=#bPosY+#rand(0,2),posOffset=#circleOffset(0,1),amount=64)@luck=-1
+group(type=entity,ID=witch;type=entity,ID=bat,posY=#bPosY+#rand(0,2),posOffset=#circleOffset(0,1),amount=64)@luck=-1
 / huge slime and magma cube
 group:1:(type=entity,ID=slime,NBTTag=(Size=10);type=entity,ID=magma_cube,NBTTag=(Size=10))@luck=-2
 
@@ -299,7 +299,6 @@ type=entity,ID=armor_stand,NBTTag=(Small=true,NoBasePlate=true,ShowArms=true,Han
 group(
     / sword, difficulty, time, potion effects
     ID=wooden_sword;
-    type=difficulty,ID=hard;
     type=time,ID=18750;
     type=effect,ID=slowness,duration=30,amplifier=4;
     type=effect,ID=blindness,duration=30;
@@ -353,7 +352,7 @@ type=structure,ID=lucky_temple,pos=#pPos@chance=0.4@luck=2
 type=structure,ID=bedrock_problem,rotation=#pDirect@luck=-1
 
 / explosion
-group(type=difficulty,ID=hard;type=explosion,radius=6)@luck=-2
+group(type=explosion,radius=6)@luck=-2
 
 / choice of 2 lucky blocks
 group:1:(type=structure,ID=lucky_choice_left,rotation=#pDirect;type=structure,ID=lucky_choice_right,rotation=#pDirect)@luck=0

@@ -32,7 +32,7 @@
               "entries": [
                 {
                   "type": "minecraft:item",
-                  "name": "minecraft:deepslate_bricks",
+                  "name": "minecraft:stone",
                   "functions": [
                     {
                       "function": "minecraft:set_count",
@@ -42,7 +42,7 @@
                 },
                 {
                   "type": "minecraft:item",
-                  "name": "minecraft:deepslate_bricks",
+                  "name": "minecraft:stone",
                   "functions": [
                     {
                       "function": "minecraft:set_count",
@@ -72,26 +72,6 @@
                 },
                 {
                   "type": "minecraft:item",
-                  "name": "minecraft:stone",
-                  "functions": [
-                    {
-                      "function": "minecraft:set_count",
-                      "count": 64
-                    }
-                  ]
-                },
-                {
-                  "type": "minecraft:item",
-                  "name": "minecraft:stone",
-                  "functions": [
-                    {
-                      "function": "minecraft:set_count",
-                      "count": 64
-                    }
-                  ]
-                },
-                {
-                  "type": "minecraft:item",
                   "name": "minecraft:tuff",
                   "functions": [
                     {
@@ -112,7 +92,7 @@
                 },
                 {
                   "type": "minecraft:item",
-                  "name": "minecraft:stone_bricks",
+                  "name": "minecraft:deepslate_bricks",
                   "functions": [
                     {
                       "function": "minecraft:set_count",
@@ -122,7 +102,27 @@
                 },
                 {
                   "type": "minecraft:item",
-                  "name": "minecraft:stone_bricks",
+                  "name": "minecraft:deepslate_bricks",
+                  "functions": [
+                    {
+                      "function": "minecraft:set_count",
+                      "count": 64
+                    }
+                  ]
+                },
+                {
+                  "type": "minecraft:item",
+                  "name": "minecraft:andesite",
+                  "functions": [
+                    {
+                      "function": "minecraft:set_count",
+                      "count": 64
+                    }
+                  ]
+                },
+                {
+                  "type": "minecraft:item",
+                  "name": "minecraft:andesite",
                   "functions": [
                     {
                       "function": "minecraft:set_count",

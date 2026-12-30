@@ -1,0 +1,34 @@
+{
+  "name": "Moorings",
+  "icon": "mashup:moorstone",
+  "category": "patchouli:worlds",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Seven islands hang over the hills on one great chain, each from somewhere else: cherry trees, desert, snow, a red forest. People live there now. Nobody in town will tell you how the islands got loose. They'd like to know, too.",
+      "title": "Moorings"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:moorings_map",
+      "text": "The Shipwright sells one, and so does any city's elder. Use it in the Overworld and it marks the nearest Moorings."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Find the anchor on the ground. By it stands a hut with a glass pipe: open the door, step in, and the water takes you $(l)up$().$(br2)To go down, walk off the end of the $(l)plank$(). There's a deep pool under it. Really.",
+      "title": "Up and Down"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The $(l)Harbormaster$() stands under the clocks. Use a silver coin on them and the locker opens. Talk to them, and there's always something the town needs hauled up.",
+      "title": "The Harbormaster"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:moorstone",
+      "text": "Point at thin air and set it down. It stays. Good for a bridge, or a house where no house should be."
+    }
+  ],
+  "advancement": "mashup:path/act1"
+}

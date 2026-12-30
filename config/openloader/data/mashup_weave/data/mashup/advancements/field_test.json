@@ -1,0 +1,19 @@
+{
+  "parent": "mashup:loom/root",
+  "display": {
+    "icon": {
+      "item": "lucky:lucky_block"
+    },
+    "title": "Return to Sender",
+    "description": "Bring down the drone that's dropping samples.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "down": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

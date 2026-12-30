@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "mss:desert_well",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 336251454,
+    "spacing": 66,
+    "separation": 15,
+    "exclusion_zone": {
+      "other_set": "mashup:moorings",
+      "chunk_count": 12
+    }
+  }
+}

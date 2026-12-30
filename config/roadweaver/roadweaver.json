@@ -115,7 +115,7 @@
     "spawnChance": 0.3
   },
   "client": {
-    "loadingTipsEnabled": true,
+    "loadingTipsEnabled": false,
     "loadingProgressEnabled": true,
     "loadingProgressDebugEnabled": false
   }

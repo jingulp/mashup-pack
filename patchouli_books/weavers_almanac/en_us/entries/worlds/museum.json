@@ -1,0 +1,31 @@
+{
+  "name": "A Museum of Your Own",
+  "icon": "mashup:display_case",
+  "category": "patchouli:worlds",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Use something on a $(l)Display Case$() to put it under glass; an empty hand takes it out again.",
+      "title": "A Museum of Your Own"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Fill six cases near each other with things from five different mods, and some mornings the $(l)Collector$() walks in to look. He pays silver for every kind of thing he's never seen, three times as much for the first from its mod."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:display_case",
+      "advancement": "mashup:path/act4"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Before he goes he may offer one of $(l)his$() oddities, and gold, for one thing of yours. $(l)Use him$() to accept, and his goes into the same case. To say no, wait, or put the thing away.",
+      "title": "The Collector"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "What he's seen once he won't pay for again, so change what's on show. He comes every three days at most, only by day, and takes nothing you don't sell."
+    }
+  ]
+}

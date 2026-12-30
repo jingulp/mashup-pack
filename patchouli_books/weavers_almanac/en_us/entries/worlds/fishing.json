@@ -1,0 +1,28 @@
+{
+  "name": "Fishing",
+  "icon": "mashup:brass_rod",
+  "category": "patchouli:worlds",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Every water has fish of its own.$(li)$(l)Rivers and lakes$(): Bluegill.$(li)$(l)Swamps$(): Bog Eel.$(li)$(l)Snow$(): Frostfin.$(li)$(l)Jungle$(): Piranha.$(li)$(l)Deserts and savannas$(): Sandskipper.$(li)$(l)Pools underground$(): Blind Cavefish.$(li)$(l)The sea by day$(): Flying Fish.",
+      "title": "Where They Bite"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:earthworm",
+      "text": "Dig dirt or grass with a $(l)shovel$() and an $(l)Earthworm$() may turn up, more often in the rain. Just carry bait, any rod uses it. It brings the rarer fish."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:fishing/brass_rod",
+      "text": "The $(l)Brass Rod$() has a cogwheel for a reel. Fish bite sooner."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Eat a fish as it is: some do more than fill you.$(li)On a $(l)cutting board$() a knife finds two fillets, and often something else.$(li)A $(l)Driftwood Crate$() on the hook? Use it to open it.$(li)The $(l)Angler$() in town wants a different fish every day.",
+      "title": "What They're Good For"
+    }
+  ]
+}

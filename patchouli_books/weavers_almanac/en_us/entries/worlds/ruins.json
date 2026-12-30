@@ -13,6 +13,16 @@
       "type": "patchouli:text",
       "text": "Every one of them has a medal, and the medal says what to wear. Look it up in $(l)How Hard Is It?$() before you knock. The cozy ones are not always the gentle ones: two of the guests at the pub hit harder than most bosses.",
       "title": "Look First"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Look up, too. Far from your spawn, $(l)wild islands$() hang in the sky: a pond, a hut, a tower, a pyramid upside down. Some are only pretty. Some have something living in them.$(br2)Bring blocks, or wings, and a bucket of water for the way down.",
+      "title": "Up There"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Some places look as if they were set down here by mistake: a whole village behind one $(l)round wall$(), a house in the roots of a giant tree, a fort whose soldiers never went off duty.$(br2)Ask in the round village how long it has stood there. Nobody can say.",
+      "title": "Out of Place"
     }
   ]
 }

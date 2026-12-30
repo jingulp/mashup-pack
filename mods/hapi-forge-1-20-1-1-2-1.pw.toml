@@ -1,0 +1,8 @@
+name = "hapi-forge-1.20.1-1.2.1"
+filename = "hapi-forge-1.20.1-1.2.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/yv9f5EAG/versions/TgghJ7qM/hapi-forge-1.20.1-1.2.1.jar"
+hash-format = "sha512"
+hash = "692a475e1cfc16359321015f54ea18cc0ec6f515baff71c3bc20b46195a52cebc1adc1f2852fe6b11652941587ef8b7fd3487e7b3ad1440c7b88eb4e716af02d"

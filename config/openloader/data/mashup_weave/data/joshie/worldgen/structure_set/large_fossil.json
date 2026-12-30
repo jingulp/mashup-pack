@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "joshie:sunken_spires/large_fossil",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 1920384,
+    "separation": 32,
+    "spacing": 180,
+    "exclusion_zone": {
+      "other_set": "mashup:talokan",
+      "chunk_count": 10
+    }
+  }
+}

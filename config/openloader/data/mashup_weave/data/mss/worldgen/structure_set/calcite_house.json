@@ -1,0 +1,19 @@
+{
+  "structures": [
+    {
+      "structure": "mss:calcite_house",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "frequency": 0.6,
+    "salt": 898754145,
+    "spacing": 68,
+    "separation": 27,
+    "exclusion_zone": {
+      "other_set": "mashup:moorings",
+      "chunk_count": 12
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "criteria": {
+    "well": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mashup:well"
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "well"
+    ]
+  ]
+}

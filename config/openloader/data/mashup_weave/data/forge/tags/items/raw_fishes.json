@@ -16,6 +16,10 @@
     {
       "id": "legendsmod:shark_raw",
       "required": false
+    },
+    {
+      "id": "#c:foods/raw_fishes",
+      "required": false
     }
   ]
 }

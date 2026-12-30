@@ -1,0 +1,56 @@
+{
+  "type": "create:mechanical_crafting",
+  "acceptMirrored": true,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "createaddition"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "alexscaves"
+    }
+  ],
+  "pattern": [
+    " #CC ",
+    "CGTGL",
+    "PMKBC",
+    " #CC "
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:ingots/steel"
+    },
+    "C": {
+      "item": "create:copper_sheet"
+    },
+    "G": {
+      "item": "create:framed_glass"
+    },
+    "T": {
+      "item": "create:copper_diving_helmet"
+    },
+    "L": {
+      "item": "minecraft:redstone_lamp"
+    },
+    "P": {
+      "item": "create:propeller"
+    },
+    "M": {
+      "item": "createaddition:electric_motor"
+    },
+    "K": {
+      "item": "create:copper_backtank"
+    },
+    "B": {
+      "item": "create:precision_mechanism"
+    }
+  },
+  "result": {
+    "item": "alexscaves:submarine"
+  }
+}

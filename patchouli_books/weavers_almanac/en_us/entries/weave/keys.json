@@ -11,7 +11,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(l)V Z C Y ,$() the ability bar: your road's powers and gifts$(br)$(l)Z$() lock on (riding)  $(l)C$() dragon's second attack$(br)$(l)R$() dismount a dragon$(br2)Wearing or holding a mod's gear (Mekanism, Cataclysm, the heroes) unlocks its own keys: V, C, G, N, B. Check Controls if two things fire at once.",
+      "text": "$(l)V Z C Y ,$() the ability bar: your road's powers and gifts$(br)$(l)Z$() lock on (riding)  $(l)C$() dragon's second attack$(br)$(l)R$() dismount a dragon$(br2)Wearing or holding a mod's gear (Mekanism, Cataclysm, the heroes) unlocks its own keys: V, C, G, N, B. One key does one thing at a time: what you ride comes first.",
       "title": "Fighting and Riding"
     },
     {

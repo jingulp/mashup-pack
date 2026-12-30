@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "joshie:sunken_spires/conduit_ruins",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 9876320,
+    "separation": 16,
+    "spacing": 64,
+    "exclusion_zone": {
+      "other_set": "mashup:talokan",
+      "chunk_count": 10
+    }
+  }
+}

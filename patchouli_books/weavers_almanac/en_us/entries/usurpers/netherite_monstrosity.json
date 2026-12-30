@@ -12,8 +12,13 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(l)Where:$() Soul Black Smith forge in the Nether. Monstrous Eye (needs Kaiju bone).$(br2)$(l)Captive:$() Gronckle$(br)$(l)Gift:$() Molten Hide (see Weaver Gifts)",
+      "text": "$(l)Where:$() The Soul Forge, in the Nether. Eye of Monstrous (needs Kaiju bone).$(br2)$(l)Captive:$() Gronckle$(br)$(l)Gift:$() Molten Hide (see Weaver Gifts)",
       "title": "Lair"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "It sleeps in the depths of the forge, lava on both sides, and wakes when you come close.",
+      "title": "How It Begins"
     },
     {
       "type": "patchouli:text",
@@ -26,5 +31,5 @@
       "text": "The eye that finds this lair."
     }
   ],
-  "advancement": "mashup:path/act1"
+  "advancement": "mashup:way/open1"
 }

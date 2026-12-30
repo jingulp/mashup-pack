@@ -1,0 +1,14 @@
+{
+  "name": "Act V: Who to Beat",
+  "icon": "legends_superheroes:mjolnir_mcu",
+  "category": "patchouli:foes",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Beat $(l)one$(), and the next act opens. Your Compass leads to the nearest lair.$(li)$(l:usurpers/scylla)Scylla$(/l): the Acropolis, high over a warm sea.$(li)$(l:usurpers/king)The King$(/l): the royal tree in Elythia.$(br2)Or Thanos, once you carry the Stones.",
+      "title": "Any One Will Do"
+    }
+  ],
+  "advancement": "mashup:way/open4"
+}

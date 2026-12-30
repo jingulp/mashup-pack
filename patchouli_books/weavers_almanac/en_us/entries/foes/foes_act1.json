@@ -6,8 +6,13 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "$(l)Where:$() A city's ruler waits behind a locked door at the heart of the city. Earn its key: in Egypt finish the city's quests; in China and Rome gather the key fragments and put them together; in Greece the key is hidden in the Temple of Artemis. No key is recorded for the Norse king, Bjorn Ironside.",
+      "text": "Any one ruler will do.$(li)$(l)The North$(): No key. He walks the deck of his ship, out at sea.$(li)$(l)Greece$(): The key lies in a chest in the Temple of Artemis. Use it on the locked chest.$(li)$(l)Egypt, China, Rome$(): next pages.$(br2)Elders sometimes pay an errand with a key.",
       "title": "The Five Rulers"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Egypt$(): Do the ten requests at the Trading Station, a table with a red cloth: the last one pays with the key. It opens the great pyramid's doors, then the coffin.$(li)$(l)China$(): Every city guard you beat drops a key fragment. Nine make the key, for the locked chest high in the palace.",
+      "title": "Keys to Earn"
     },
     {
       "type": "patchouli:text",
@@ -16,7 +21,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Rome's Colosseum looks ready for a fight, and it is.$(li)Nine chests in the stands and the rooms below hold a $(item)Roman Key Fragment$() each.$(li)Nine fragments fill a crafting grid: a $(item)Roman Key$().$(li)Use it on the chest in the middle of the sand, and Caesar comes down to meet you. He won't come alone.",
+      "text": "Rome's Colosseum looks ready for a fight, and it is.$(li)Nine chests in the stands and the rooms below hold a $(item)Roman Key Fragment$() each.$(li)Nine fragments fill a crafting grid: a $(item)Roman Key$().$(li)Use it on the chest in the middle of the sand, and Caesar comes down to meet you. He won't come alone.$(li)Before that, there are the $(l)Games$() (see Worlds).",
       "title": "Caesar's Arena"
     }
   ]

@@ -1,0 +1,19 @@
+{
+  "structures": [
+    {
+      "structure": "mss:nether_portal",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "frequency": 0.6,
+    "salt": 889985412,
+    "spacing": 99,
+    "separation": 52,
+    "exclusion_zone": {
+      "other_set": "mashup:moorings",
+      "chunk_count": 12
+    }
+  }
+}

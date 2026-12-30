@@ -1,0 +1,19 @@
+{
+  "criteria": {
+    "moorings": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mashup:moorings"
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "moorings"
+    ]
+  ]
+}

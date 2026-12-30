@@ -18,5 +18,5 @@
       "text": "$(li)Boss drops, Mending books, Kaiju parts, dragon scales and coins can't be bought or copied: you earn them.$(li)Repairs are precious: only Mending and the Restoration Stands mend gear.$(li)Gifts are modest on purpose. Many small powers, from many places, add up."
     }
   ],
-  "advancement": "mashup:path/act1"
+  "advancement": "mashup:way/open1"
 }

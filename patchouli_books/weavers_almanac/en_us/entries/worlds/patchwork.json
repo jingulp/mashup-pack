@@ -1,0 +1,26 @@
+{
+  "name": "The Patchwork",
+  "icon": "mashup:patch_table",
+  "category": "patchouli:worlds",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Every act's boss holds a $(l)piece of the world$(). Beat one and it falls out of them: a scrap of folded land, sewn along the edge with green thread.$(br2)Lay it on a $(l)Patchwork Table$(). Every table shows the same map, whoever lays the scrap, and it remembers what you won before you built one.",
+      "title": "A Map with Holes"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Touch a gap to see which land is missing and who has it.$(li)Lose a scrap? Beat its owner again, or come back to the table three days later.$(li)Nothing fits the middle. Whoever that is, the lands you take back can't help them.$(li)One piece is sewn with $(l)gold$(). Its keeper answers to nobody.",
+      "title": "Reading It"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)A city remembers who gave its land back.$(br2)You never have to find them all."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mashup:patch_table"
+    }
+  ]
+}

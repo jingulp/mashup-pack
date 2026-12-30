@@ -6,12 +6,12 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "A small mountain kingdom ruled from $(l)Castle Doom$(), the fortress of the comics: a moat and drawbridge, a curtain wall with eight round towers under green copper spires, and a twin-towered gatehouse. The inner ward holds the Doombot foundry, the barracks and cells, and Volkovar's pen.",
+      "text": "A small mountain kingdom ruled from $(l)Castle Doom$(), high on its crag. A grand stair climbs to the gate and a market street of furnished halls under green roofs. Behind them stands the $(l)great keep$(): the throne hall, the laboratory with the Time Platform, the sorcery sanctum and treasury, and a spired hall on its roof.",
       "title": "Latveria"
     },
     {
       "type": "patchouli:text",
-      "text": "Then the $(l)great keep$(): the throne hall, the laboratory with the Time Platform, the sorcery sanctum and treasury, and the great spire over it all."
+      "text": "Walk the terrace round it for the Doombot foundry, a garden, and Volkovar's pen."
     },
     {
       "type": "patchouli:text",
@@ -26,6 +26,21 @@
     {
       "type": "patchouli:text",
       "text": "$(li)In the castle's dragon pen, chained, is $(l)Volkovar$(), Doom's war Skrill. Beat Doom and it bows to you, already tamed."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "In the last stretch he throws a $(l)line of light$() on someone who walks a Hero Road. Then their power is his, and he uses it on you all.$(br2)$(l)Break the line:$() a friend steps into it, or get a pillar in the way, or hit him hard yourself. It snaps, and he staggers.",
+      "title": "What Doom Takes"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A third of the way down he calls a $(l)Latverian Witch$() (two, against four of you). She closes a ring where you stand: step out of it. Whoever she holds is stuck until a friend stands beside them, or anyone hits her.$(br2)In the last stretch his green turns $(l)white$(). A good hit to the face then takes the mask off.",
+      "title": "Witch and God"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:music_box",
+      "text": "There's a ladder in his bedchamber. Nothing in the room above it is green."
     },
     {
       "type": "patchouli:spotlight",
