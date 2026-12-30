@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "THIRD_PARTY.txt"
-hash = "bd6fcfca9c1df7ee253db0ddcf15c9a9878fcdb4b3c5aa694e8c54864b9eea58"
+hash = "05f4aae898f64a4ec7664395fc1a8955d4526ebba6897a39fa47f4985cc61109"
 
 [[files]]
 file = "addonpacks/mashup_gifts/data/mashup/palladium/powers/antling.json"
@@ -174,6 +174,10 @@ file = "config/aiimprovements-common.toml"
 hash = "08a9f7c6f63bd35d49b15fa5bccd8cdf667f21af0c9a8cb2ab5998eb598ee7c3"
 
 [[files]]
+file = "config/alexscaves-client.toml"
+hash = "4c146ba6e12b1bdc2259f9bb8ee48ffc20719b8c506726e1c736eccc99c94758"
+
+[[files]]
 file = "config/alexscaves-general.toml"
 hash = "f128c3bd61d372dd3b9da82683e38e1248f64c41661f90f800b9f6c731819b4d"
 
@@ -249,6 +253,10 @@ hash = "946ce267d09bcedf40defb277de8b64ee72b37118230d47b20eabf55aa32f91a"
 [[files]]
 file = "config/bettermineshafts-forge-1_20.toml"
 hash = "016afc8af06af822bdaa07681699b3c068ec26274116b30b359d5ff03ef9ce11"
+
+[[files]]
+file = "config/betteroceanmonuments-forge-1_20.toml"
+hash = "a3789bfdf19c068ae046d382d7fd627f31ecda4a91ecadef888ff91ea6b8ceb6"
 
 [[files]]
 file = "config/betterstrongholds-forge-1_20.toml"
@@ -513,7 +521,7 @@ hash = "a5ba22e63061c1fb67f0f895f17681351eaeccc225faef966c29ee630593275e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "b69b0326ac019bc5031ca7d27ab963b386e5388fe8c5e418908fa66fe80d7578"
+hash = "fda8cd499b3e731ebaa69924ff2d03dc22922c1db2494af8a450d78145bc2919"
 
 [[files]]
 file = "config/farmersdelight-client.toml"
@@ -560,6 +568,10 @@ file = "config/gwindlib.properties"
 hash = "1720111c88a434471f3deab99316a8ea867210562278cf26dd05a6c40c63c276"
 
 [[files]]
+file = "config/hybrid_aquatic.json"
+hash = "9215cf15449b34cbd48ec8042b5178ecbd67125de9e37f2d4a7bf13ccfd3fff9"
+
+[[files]]
 file = "config/immediatelyfast.json"
 hash = "f2b7f219198f0a911d04b09f545f2c1256e8d114951443924878dc10963e16aa"
 preserve = true
@@ -603,7 +615,7 @@ hash = "3ca754fefc49ea02e5203353bc3390e520e6717dd8b148aa07042f0b48a78621"
 
 [[files]]
 file = "config/jei/ingredient-list-mod-sort-order.ini"
-hash = "9850ed1ba40726ad6d85097614cf87748ad08e420de5e534318f3bf87bce2230"
+hash = "2945cedf69a9ee9ba8735fdfdb72ca525d9f567d50790c1fadbe1d74bf2b8171"
 preserve = true
 
 [[files]]
@@ -630,7 +642,7 @@ hash = "6a91c09d1cabc1980d90ab102a03ec58c0551213ab16a459b599d768b334d054"
 
 [[files]]
 file = "config/jei/recipe-category-sort-order.ini"
-hash = "c9b614509a2b8a1d51ab0eb555a7e5eb74db5e193e61c78b7d3683397c36d252"
+hash = "690c0989b46c289d450e2715316e61dc4ea6273910b03dba5a81019794c9231e"
 preserve = true
 
 [[files]]
@@ -832,6 +844,10 @@ hash = "fad9aea710ec3508eab562cd8f2b5f8e2dda6ee1c5fb1fe818f90ce253017f66"
 [[files]]
 file = "config/modernfix-mixins.properties"
 hash = "264a2320ef5c6c46c806e207c8934b3928b72254e2746312e29dddaa47d9d672"
+
+[[files]]
+file = "config/moogs_structures.json"
+hash = "c3516a4b53c902c0533869f7e0a83401a5273d75d4c92eab77a24ddb8f3374b8"
 
 [[files]]
 file = "config/oculus.properties"
@@ -6092,7 +6108,7 @@ hash = "347eee3037808a91e15687d92756981ac6954eef76d8a5c2b708044bd5fac2d6"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "fd84e6ef4f303b9842571b4efedb34ef5d81dfe1a6057ad44beedd7d2096230f"
+hash = "8841db32fa8a06734601eb0e8d25521f9c2cd9e516f2e8e6e7665c6f41afe8f2"
 
 [[files]]
 file = "config/palladium-client.toml"
@@ -6348,7 +6364,7 @@ hash = "9d4d635d6f9a06bad25bcb18f55cb0067ce01d6b09d5ad69fed172d023095b58"
 
 [[files]]
 file = "config/roadweaver/structure_cache_overworld.json"
-hash = "b52c6207f76871a5bb3aa311d23ffcf345fcf143d4557862ce71e89206ae71c6"
+hash = "16c85cdd408a09706745b0b66b27ec824f46116734edaee18962851ef3ab3436"
 
 [[files]]
 file = "config/saturn-optimizations.toml"
@@ -6360,12 +6376,12 @@ hash = "483f1a0209c8509c1505b15bed44108ee57e8b233152dafa1be0311c686d941a"
 
 [[files]]
 file = "config/showmeyourskin.json"
-hash = "1bac570f1eef4a12b4e8d5117460dd33e601e89f76fcaf06ca686eb8fa2bc860"
+hash = "bd5c765be884c9190731603cf1fe8ba2f83f4000e9919103556bf745f6008773"
 preserve = true
 
 [[files]]
 file = "config/sizeable_foliage.properties"
-hash = "23efba185cc6d0c52cc75565debe51208c0f8617818b85bd4930d8211c95826c"
+hash = "196c164146aae5ffa6e42f14e576cfa6a4d6f4194226a1a4acd3bc239811621d"
 
 [[files]]
 file = "config/skinlayers.json"
@@ -6376,8 +6392,24 @@ file = "config/sleepwarp-client.json"
 hash = "2c38874d1ce29104a7db67c0614213c9db9cf720e830f63d597169ab6f79ecf2"
 
 [[files]]
+file = "config/smallships-client.toml"
+hash = "7386d472907bc6a21e2a707bbbc98427c091a1c116e1ef934ce01bc340448b3c"
+
+[[files]]
+file = "config/sound_physics_remastered/occlusion.properties"
+hash = "ebbac45fbb3ca01487b85ffee9601b213b71896e6606fb297bcb0f3ac9c30ffb"
+
+[[files]]
+file = "config/sound_physics_remastered/reflectivity.properties"
+hash = "e26b00784bb6239988759ed1a64551b9f301dc33c5a855d91e976ee4bf40ac8a"
+
+[[files]]
 file = "config/sound_physics_remastered/sound_rates.properties"
 hash = "96919568341ea45df3d490de9ccfc3870c41f041fb33dba9c337647e5db387ff"
+
+[[files]]
+file = "config/sound_physics_remastered/soundphysics.properties"
+hash = "d29dede3f214ee4b1aa03314f92c3f973c21ee6e26d173eba3d01a2083237b6d"
 
 [[files]]
 file = "config/spark/config.json"
@@ -6541,7 +6573,7 @@ hash = "d60ec0bb7a604d1959a69d551e7c4ab7750ccad55eccd525a62f890ab31188ec"
 
 [[files]]
 file = "config/weatherglass.properties"
-hash = "a390f6e96bc4b40d84237095afc7afc10a098f08709a7b0725a7bc9e50d4c6d4"
+hash = "7910efdb13e3f6713dae9d0967742f73fe48475a41e2a986267e001ac2777ba7"
 
 [[files]]
 file = "config/whereisit.json5"
@@ -7031,7 +7063,7 @@ metafile = true
 
 [[files]]
 file = "mods/mashup.pw.toml"
-hash = "e27a5bec11c8d6f6e239d28841fca74a90d1f496dd4a28411ba3892d025d71c1"
+hash = "7ad6ec9205d8aa1415117fcc07b0791e6ba56bcd31b334f82fe0562d727fc38c"
 metafile = true
 
 [[files]]

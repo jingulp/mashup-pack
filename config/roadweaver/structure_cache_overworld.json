@@ -146,6 +146,76 @@
       "isVanilla": false
     },
     {
+      "id": "alexscaves:abyssal_ruins",
+      "displayName": "Abyssal Ruins",
+      "isVanilla": false
+    },
+    {
+      "id": "alexscaves:acid_pit",
+      "displayName": "Acid Pit",
+      "isVanilla": false
+    },
+    {
+      "id": "alexscaves:cake_cave",
+      "displayName": "Cake Cave",
+      "isVanilla": false
+    },
+    {
+      "id": "alexscaves:dino_bowl",
+      "displayName": "Dino Bowl",
+      "isVanilla": false
+    },
+    {
+      "id": "alexscaves:donut_arch",
+      "displayName": "Donut Arch",
+      "isVanilla": false
+    },
+    {
+      "id": "alexscaves:ferrocave",
+      "displayName": "Ferrocave",
+      "isVanilla": false
+    },
+    {
+      "id": "alexscaves:forlorn_bridge",
+      "displayName": "Forlorn Bridge",
+      "isVanilla": false
+    },
+    {
+      "id": "alexscaves:forlorn_canyon",
+      "displayName": "Forlorn Canyon",
+      "isVanilla": false
+    },
+    {
+      "id": "alexscaves:gingerbread_town",
+      "displayName": "Gingerbread Town",
+      "isVanilla": false
+    },
+    {
+      "id": "alexscaves:licowitch_tower",
+      "displayName": "Licowitch Tower",
+      "isVanilla": false
+    },
+    {
+      "id": "alexscaves:ocean_trench",
+      "displayName": "Ocean Trench",
+      "isVanilla": false
+    },
+    {
+      "id": "alexscaves:soda_bottle",
+      "displayName": "Soda Bottle",
+      "isVanilla": false
+    },
+    {
+      "id": "alexscaves:underground_cabin",
+      "displayName": "Underground Cabin",
+      "isVanilla": false
+    },
+    {
+      "id": "alexscaves:volcano",
+      "displayName": "Volcano",
+      "isVanilla": false
+    },
+    {
       "id": "antarchy:apple_cow_orchard",
       "displayName": "Apple Cow Orchard",
       "isVanilla": false
@@ -263,6 +333,11 @@
     {
       "id": "bettermineshafts:mineshaft_spruce_snowy",
       "displayName": "Mineshaft Spruce Snowy",
+      "isVanilla": false
+    },
+    {
+      "id": "betteroceanmonuments:ocean_monument",
+      "displayName": "Ocean Monument",
       "isVanilla": false
     },
     {
@@ -631,6 +706,31 @@
       "isVanilla": false
     },
     {
+      "id": "hopo:underwater/underwater_city",
+      "displayName": "Underwater/underwater City",
+      "isVanilla": false
+    },
+    {
+      "id": "hopo:underwater/underwater_fossils",
+      "displayName": "Underwater/underwater Fossils",
+      "isVanilla": false
+    },
+    {
+      "id": "hopo:underwater/underwater_small_ruins",
+      "displayName": "Underwater/underwater Small Ruins",
+      "isVanilla": false
+    },
+    {
+      "id": "hopo:underwater/underwater_warm_small_ruins",
+      "displayName": "Underwater/underwater Warm Small Ruins",
+      "isVanilla": false
+    },
+    {
+      "id": "hybrid_aquatic:whale_fall",
+      "displayName": "Whale Fall",
+      "isVanilla": false
+    },
+    {
       "id": "immersive_pillagers:camp",
       "displayName": "Camp",
       "isVanilla": false
@@ -696,8 +796,83 @@
       "isVanilla": false
     },
     {
+      "id": "joshie:sunken_spires/colossuem",
+      "displayName": "Sunken Spires/colossuem",
+      "isVanilla": false
+    },
+    {
+      "id": "joshie:sunken_spires/conduit_ruins",
+      "displayName": "Sunken Spires/conduit Ruins",
+      "isVanilla": false
+    },
+    {
+      "id": "joshie:sunken_spires/floating_spikes",
+      "displayName": "Sunken Spires/floating Spikes",
+      "isVanilla": false
+    },
+    {
+      "id": "joshie:sunken_spires/large_fossil",
+      "displayName": "Sunken Spires/large Fossil",
+      "isVanilla": false
+    },
+    {
+      "id": "joshie:sunken_spires/ocean_temple",
+      "displayName": "Sunken Spires/ocean Temple",
+      "isVanilla": false
+    },
+    {
+      "id": "joshie:sunken_spires/prismarine_forge",
+      "displayName": "Sunken Spires/prismarine Forge",
+      "isVanilla": false
+    },
+    {
+      "id": "joshie:sunken_spires/small_fossil",
+      "displayName": "Sunken Spires/small Fossil",
+      "isVanilla": false
+    },
+    {
+      "id": "joshie:sunken_spires/spires",
+      "displayName": "Sunken Spires/spires",
+      "isVanilla": false
+    },
+    {
+      "id": "joshie:sunken_spires/sunken_city",
+      "displayName": "Sunken Spires/sunken City",
+      "isVanilla": false
+    },
+    {
+      "id": "joshie:sunken_spires/trident_shrine",
+      "displayName": "Sunken Spires/trident Shrine",
+      "isVanilla": false
+    },
+    {
+      "id": "mashup:atoll",
+      "displayName": "Atoll",
+      "isVanilla": false
+    },
+    {
+      "id": "mashup:bloop_fall",
+      "displayName": "Bloop Fall",
+      "isVanilla": false
+    },
+    {
+      "id": "mashup:clam",
+      "displayName": "Clam",
+      "isVanilla": false
+    },
+    {
+      "id": "mashup:desert_fort",
+      "displayName": "Desert Fort",
+      "isVanilla": false
+    },
+    {
       "id": "mashup:fortune_flats",
       "displayName": "Fortune Flats",
+      "isVanilla": false
+    },
+    {
+      "id": "mashup:iceberg_hold",
+      "displayName": "Iceberg Hold",
       "isVanilla": false
     },
     {
@@ -706,8 +881,18 @@
       "isVanilla": false
     },
     {
+      "id": "mashup:moorings",
+      "displayName": "Moorings",
+      "isVanilla": false
+    },
+    {
       "id": "mashup:old_works",
       "displayName": "Old Works",
+      "isVanilla": false
+    },
+    {
+      "id": "mashup:panda_temple",
+      "displayName": "Panda Temple",
       "isVanilla": false
     },
     {
@@ -716,8 +901,213 @@
       "isVanilla": false
     },
     {
+      "id": "mashup:ribtown",
+      "displayName": "Ribtown",
+      "isVanilla": false
+    },
+    {
+      "id": "mashup:round_house",
+      "displayName": "Round House",
+      "isVanilla": false
+    },
+    {
+      "id": "mashup:sinkhole",
+      "displayName": "Sinkhole",
+      "isVanilla": false
+    },
+    {
       "id": "mashup:survey_camp",
       "displayName": "Survey Camp",
+      "isVanilla": false
+    },
+    {
+      "id": "mashup:talokan",
+      "displayName": "Talokan",
+      "isVanilla": false
+    },
+    {
+      "id": "mashup:tree_manor",
+      "displayName": "Tree Manor",
+      "isVanilla": false
+    },
+    {
+      "id": "mashup:well",
+      "displayName": "Well",
+      "isVanilla": false
+    },
+    {
+      "id": "mss:arena",
+      "displayName": "Arena",
+      "isVanilla": false
+    },
+    {
+      "id": "mss:birch_river",
+      "displayName": "Birch River",
+      "isVanilla": false
+    },
+    {
+      "id": "mss:calcite_house",
+      "displayName": "Calcite House",
+      "isVanilla": false
+    },
+    {
+      "id": "mss:castle_ruin",
+      "displayName": "Castle Ruin",
+      "isVanilla": false
+    },
+    {
+      "id": "mss:castle_tower",
+      "displayName": "Castle Tower",
+      "isVanilla": false
+    },
+    {
+      "id": "mss:cherry_river",
+      "displayName": "Cherry River",
+      "isVanilla": false
+    },
+    {
+      "id": "mss:desert_pyramid",
+      "displayName": "Desert Pyramid",
+      "isVanilla": false
+    },
+    {
+      "id": "mss:desert_well",
+      "displayName": "Desert Well",
+      "isVanilla": false
+    },
+    {
+      "id": "mss:diorite_house",
+      "displayName": "Diorite House",
+      "isVanilla": false
+    },
+    {
+      "id": "mss:frozen_pond",
+      "displayName": "Frozen Pond",
+      "isVanilla": false
+    },
+    {
+      "id": "mss:jungle",
+      "displayName": "Jungle",
+      "isVanilla": false
+    },
+    {
+      "id": "mss:large_tower",
+      "displayName": "Large Tower",
+      "isVanilla": false
+    },
+    {
+      "id": "mss:leaf_hollow",
+      "displayName": "Leaf Hollow",
+      "isVanilla": false
+    },
+    {
+      "id": "mss:mangrove",
+      "displayName": "Mangrove",
+      "isVanilla": false
+    },
+    {
+      "id": "mss:muddy_water_hole",
+      "displayName": "Muddy Water Hole",
+      "isVanilla": false
+    },
+    {
+      "id": "mss:mushroom",
+      "displayName": "Mushroom",
+      "isVanilla": false
+    },
+    {
+      "id": "mss:nether_portal",
+      "displayName": "Nether Portal",
+      "isVanilla": false
+    },
+    {
+      "id": "mss:palm_island",
+      "displayName": "Palm Island",
+      "isVanilla": false
+    },
+    {
+      "id": "mss:red_sand",
+      "displayName": "Red Sand",
+      "isVanilla": false
+    },
+    {
+      "id": "mss:small_deepslate_house",
+      "displayName": "Small Deepslate House",
+      "isVanilla": false
+    },
+    {
+      "id": "mss:small_oak_house",
+      "displayName": "Small Oak House",
+      "isVanilla": false
+    },
+    {
+      "id": "mss:small_pond",
+      "displayName": "Small Pond",
+      "isVanilla": false
+    },
+    {
+      "id": "mss:small_tower",
+      "displayName": "Small Tower",
+      "isVanilla": false
+    },
+    {
+      "id": "mss:spruce_huts",
+      "displayName": "Spruce Huts",
+      "isVanilla": false
+    },
+    {
+      "id": "mss:taiga",
+      "displayName": "Taiga",
+      "isVanilla": false
+    },
+    {
+      "id": "mss:tree_1",
+      "displayName": "Tree 1",
+      "isVanilla": false
+    },
+    {
+      "id": "mss:tree_2",
+      "displayName": "Tree 2",
+      "isVanilla": false
+    },
+    {
+      "id": "mss:tree_3",
+      "displayName": "Tree 3",
+      "isVanilla": false
+    },
+    {
+      "id": "mss:tree_4",
+      "displayName": "Tree 4",
+      "isVanilla": false
+    },
+    {
+      "id": "mss:tree_5",
+      "displayName": "Tree 5",
+      "isVanilla": false
+    },
+    {
+      "id": "mss:tree_6",
+      "displayName": "Tree 6",
+      "isVanilla": false
+    },
+    {
+      "id": "mss:tree_7",
+      "displayName": "Tree 7",
+      "isVanilla": false
+    },
+    {
+      "id": "mss:tree_8",
+      "displayName": "Tree 8",
+      "isVanilla": false
+    },
+    {
+      "id": "mss:volcano",
+      "displayName": "Volcano",
+      "isVanilla": false
+    },
+    {
+      "id": "mss:white_house",
+      "displayName": "White House",
       "isVanilla": false
     },
     {
@@ -908,7 +1298,11 @@
         "minecraft:ocean_ruin_cold",
         "minecraft:ocean_ruin_warm",
         "minecraft:shipwreck",
-        "minecraft:shipwreck_beached"
+        "minecraft:shipwreck_beached",
+        "hopo:underwater/underwater_city",
+        "hopo:underwater/underwater_fossils",
+        "hopo:underwater/underwater_small_ruins",
+        "hopo:underwater/underwater_warm_small_ruins"
       ]
     },
     {
@@ -952,7 +1346,8 @@
       "tagId": "minecraft:on_ocean_explorer_maps",
       "displayName": "#On Ocean Explorer Maps",
       "structureIds": [
-        "minecraft:monument"
+        "minecraft:monument",
+        "betteroceanmonuments:ocean_monument"
       ]
     },
     {
@@ -1095,6 +1490,13 @@
         "bettermineshafts:mineshaft_red_desert",
         "bettermineshafts:mineshaft_spruce",
         "bettermineshafts:mineshaft_spruce_snowy"
+      ]
+    },
+    {
+      "tagId": "betteroceanmonuments:better_ocean_monuments",
+      "displayName": "#Better Ocean Monuments",
+      "structureIds": [
+        "betteroceanmonuments:ocean_monument"
       ]
     },
     {
@@ -1265,10 +1667,52 @@
       ]
     },
     {
+      "tagId": "alexscaves:gingerbread_men_wander_through",
+      "displayName": "#Gingerbread Men Wander Through",
+      "structureIds": [
+        "alexscaves:gingerbread_town"
+      ]
+    },
+    {
+      "tagId": "mss:on_arena_maps",
+      "displayName": "#On Arena Maps",
+      "structureIds": [
+        "mss:arena"
+      ]
+    },
+    {
+      "tagId": "mss:on_castle_ruin_maps",
+      "displayName": "#On Castle Ruin Maps",
+      "structureIds": [
+        "mss:castle_ruin"
+      ]
+    },
+    {
+      "tagId": "mss:on_castle_tower_maps",
+      "displayName": "#On Castle Tower Maps",
+      "structureIds": [
+        "mss:castle_tower"
+      ]
+    },
+    {
       "tagId": "civilizations:on_china_maps",
       "displayName": "#On China Maps",
       "structureIds": [
         "civilizations:china"
+      ]
+    },
+    {
+      "tagId": "mss:on_desert_pyramid_maps",
+      "displayName": "#On Desert Pyramid Maps",
+      "structureIds": [
+        "mss:desert_pyramid"
+      ]
+    },
+    {
+      "tagId": "mss:on_diorite_house_maps",
+      "displayName": "#On Diorite House Maps",
+      "structureIds": [
+        "mss:diorite_house"
       ]
     },
     {
@@ -1283,6 +1727,20 @@
       "displayName": "#On Greece Maps",
       "structureIds": [
         "civilizations:greece"
+      ]
+    },
+    {
+      "tagId": "mss:on_large_tower_maps",
+      "displayName": "#On Large Tower Maps",
+      "structureIds": [
+        "mss:large_tower"
+      ]
+    },
+    {
+      "tagId": "mss:on_leaf_hollow_maps",
+      "displayName": "#On Leaf Hollow Maps",
+      "structureIds": [
+        "mss:leaf_hollow"
       ]
     },
     {
@@ -1305,10 +1763,31 @@
       ]
     },
     {
+      "tagId": "mss:on_muddy_water_hole_maps",
+      "displayName": "#On Muddy Water Hole Maps",
+      "structureIds": [
+        "mss:muddy_water_hole"
+      ]
+    },
+    {
+      "tagId": "mss:on_nether_portal_maps",
+      "displayName": "#On Nether Portal Maps",
+      "structureIds": [
+        "mss:nether_portal"
+      ]
+    },
+    {
       "tagId": "civilizations:on_nordic_maps",
       "displayName": "#On Nordic Maps",
       "structureIds": [
         "civilizations:nordic"
+      ]
+    },
+    {
+      "tagId": "mss:on_red_sand_maps",
+      "displayName": "#On Red Sand Maps",
+      "structureIds": [
+        "mss:red_sand"
       ]
     },
     {
@@ -1327,6 +1806,34 @@
         "bookofdragons:roost_cliff",
         "bookofdragons:roost_glade",
         "bookofdragons:roost_wetland"
+      ]
+    },
+    {
+      "tagId": "mss:on_taiga_maps",
+      "displayName": "#On Taiga Maps",
+      "structureIds": [
+        "mss:taiga"
+      ]
+    },
+    {
+      "tagId": "alexscaves:on_underground_cabin_maps",
+      "displayName": "#On Underground Cabin Maps",
+      "structureIds": [
+        "alexscaves:underground_cabin"
+      ]
+    },
+    {
+      "tagId": "mss:on_volcano_maps",
+      "displayName": "#On Volcano Maps",
+      "structureIds": [
+        "mss:volcano"
+      ]
+    },
+    {
+      "tagId": "mss:on_white_house_maps",
+      "displayName": "#On White House Maps",
+      "structureIds": [
+        "mss:white_house"
       ]
     },
     {
@@ -1416,6 +1923,16 @@
       "displayName": "#Shatterdome",
       "structureIds": [
         "rim:shatterdome"
+      ]
+    },
+    {
+      "tagId": "hopo:underwaterstructure",
+      "displayName": "#Underwaterstructure",
+      "structureIds": [
+        "hopo:underwater/underwater_city",
+        "hopo:underwater/underwater_fossils",
+        "hopo:underwater/underwater_small_ruins",
+        "hopo:underwater/underwater_warm_small_ruins"
       ]
     },
     {
