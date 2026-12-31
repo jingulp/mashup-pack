@@ -45,7 +45,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Each wizard's tower is home to a wizard who won't share. Your Compass's silver thread finds a tower when the Long Way is ready for one.$(br2)The $(l)Acolyte$() moves into town once someone writes a spell into a book: Kamar-Taj's student sells ink and the day's scrolls.",
+      "text": "Each wizard's tower is home to a wizard who won't share. Your Compass's silver thread finds a tower when the world is ready for one.$(br2)The $(l)Acolyte$() moves into town once someone writes a spell into a book: Kamar-Taj's student sells ink and the day's scrolls.",
       "title": "Where Magic Waits"
     },
     {

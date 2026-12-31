@@ -107,7 +107,7 @@
     {
       "type": "patchouli:spotlight",
       "item": "mashup:doom_mask",
-      "text": "Doctor Doom, or the Breach itself. Beat them and the Weave holds.",
+      "text": "Doctor Doom. Beat him and the Weave holds. The Breach can be sealed now, too.",
       "title": "Act VI: Doom",
       "advancement": "mashup:path/act5"
     },

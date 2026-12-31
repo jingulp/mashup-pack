@@ -36,7 +36,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Use an elder with any coin in your hand and their market stall opens: Egypt's scribes sell paper, lapis and sapphires; Rome, marble and Create parts; Greece, amethyst and Waystones scrolls; China, rice, dumplings and a cooking pot; the Nordic hall, rope, fish and a dragon whistle.",
+      "text": "Coins go into the $(l)purse$() beside your inventory and shops take them from there. Click it for a stack, right-click for one."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Use an elder with any coin in your hand, or crouch with an empty one, and their market stall opens: Egypt's scribes sell paper, lapis and sapphires; Rome, marble and Create parts; Greece, amethyst and Waystones scrolls; China, rice, dumplings and a cooking pot; the Nordic hall, rope, fish and a dragon whistle.",
       "title": "The Market Stall"
     },
     {

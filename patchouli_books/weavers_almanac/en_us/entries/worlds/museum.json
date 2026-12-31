@@ -15,8 +15,7 @@
     },
     {
       "type": "patchouli:crafting",
-      "recipe": "mashup:display_case",
-      "advancement": "mashup:path/act4"
+      "recipe": "mashup:display_case"
     },
     {
       "type": "patchouli:text",
@@ -27,5 +26,6 @@
       "type": "patchouli:text",
       "text": "What he's seen once he won't pay for again, so change what's on show. He comes every three days at most, only by day, and takes nothing you don't sell."
     }
-  ]
+  ],
+  "advancement": "mashup:path/act4"
 }

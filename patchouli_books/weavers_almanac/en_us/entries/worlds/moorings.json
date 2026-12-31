@@ -21,7 +21,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "The $(l)Harbormaster$() stands under the clocks. Use a silver coin on them and the locker opens. Talk to them, and there's always something the town needs hauled up.",
+      "text": "The $(l)Harbormaster$() stands under the clocks. Crouch with an empty hand and use them: the locker opens. Talk to them, and there's always something the town needs hauled up.",
       "title": "The Harbormaster"
     },
     {

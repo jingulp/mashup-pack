@@ -16,7 +16,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "The $(l)Pit Boss$() finds you soon after you arrive, and is always short of something a desert hasn't got: ice, tropical fish, bamboo. They pay in silver. Use a coin on the Pit Boss and the gift shop opens.",
+      "text": "The $(l)Pit Boss$() finds you soon after you arrive, and is always short of something a desert hasn't got: ice, tropical fish, bamboo. They pay in silver. Crouch with an empty hand, use the Pit Boss, and the gift shop opens.",
       "title": "The Pit Boss"
     },
     {

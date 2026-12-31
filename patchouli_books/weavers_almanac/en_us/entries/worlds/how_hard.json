@@ -21,7 +21,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Wear $(l)full diamond$().$(br2)Abandoned Temple, Ancient Battleground, Bastion Remnant, Bathhouse, Castle Ruin in the Sky, Catacombs, Cavaryn, Coliseum, Conduit Ruins, Cryomancer's Tower, Cursed Pyramid, Drowned Temple, Evoker Fort.",
+      "text": "Wear $(l)full diamond$().$(br2)Abandoned Temple, Ancient Battleground, Bastion Remnant, Bathhouse, Castle Ruin in the Sky, Cavaryn, Coliseum, Conduit Ruins, Cryomancer's Tower, Cursed Pyramid, Drowned Temple, Evoker Fort.",
       "title": "Bronze Places",
       "advancement": "mashup:path/act1"
     },
@@ -51,19 +51,19 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Wear $(l)netherite, or diamond with Protection III$().$(br2)Abandoned Spire, Abyssal Ruins, Ancient City, Ancient Factory, Bandit Towers, Burning Arena, Deep Dark Temple, Draugr Village, End City, Fallen Kingdom Castle, Foundry, Greenwood Pub, Heavenly Challenger.",
+      "text": "Wear $(l)netherite, or diamond with Protection III$().$(br2)Abandoned Spire, Abyssal Ruins, Ancient City, Ancient Factory, Bandit Towers, Burning Arena, Catacombs, Deep Dark Temple, Draugr Village, End City, Fallen Kingdom Castle, Foundry, Greenwood Pub.",
       "title": "Silver Places",
       "advancement": "mashup:path/act2"
     },
     {
       "type": "patchouli:text",
-      "text": "Keep Kayra, Ruined Citadel, Shiraz Palace, Stampy's House, Temple Of Technoblade, The Citadel, The Drifting Keep, Toreterror Arena, Underside Ruins.",
+      "text": "Heavenly Challenger, Keep Kayra, Ruined Citadel, Shiraz Palace, Stampy's House, Temple Of Technoblade, The Drifting Keep, Toreterror Arena, Underside Ruins.",
       "title": "Silver, Further",
       "advancement": "mashup:path/act2"
     },
     {
       "type": "patchouli:text",
-      "text": "Wear $(l)a hero suit, or armor from Act III$().$(br2)Aviary, Frosted Prison, Mechanical Nest, Morag Temple, Obelisk, Odin's Vault, Ruined Arena, Sunken City, The Black, The Queen's Castle.",
+      "text": "Wear $(l)a hero suit, or armor from Act III$().$(br2)Aviary, Frosted Prison, Mechanical Nest, Morag Temple, Obelisk, Odin's Vault, Ruined Arena, Sunken City, The Black, The Citadel, The Queen's Castle.",
       "title": "Gold Places",
       "advancement": "mashup:path/act3"
     },

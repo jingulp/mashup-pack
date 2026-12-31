@@ -64,7 +64,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(l)Nanotech Housing$(): The suit that lives in the reactor housing (§45).$(br)$(li)Iron Legion Drone: An empty suit for the Legion. Launch it to orbit from a Stark Launch Pad (up to six).$(br)$(li)Iron Legion: A road key: your drones in orbit (up to four) come down and fight beside you for 45 seconds, then fly home. 2,500 FE each.",
+      "text": "$(l)Nanotech Housing$(): The suit that lives in the reactor housing.$(br)$(li)Iron Legion Drone: An empty suit for the Legion. Launch it to orbit from a Stark Launch Pad (up to six).$(br)$(li)Iron Legion: A road key: your drones in orbit (up to four) come down and fight beside you for 45 seconds, then fly home. 2,500 FE each.",
       "title": "Step V",
       "advancement": "mashup:path/act4"
     },

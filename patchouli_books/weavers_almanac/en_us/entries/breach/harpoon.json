@@ -21,7 +21,9 @@
     },
     {
       "type": "patchouli:crafting",
-      "recipe": "mashup:kaiju_harpoon"
+      "recipe": "mashup:kaiju_harpoon",
+      "advancement": "mashup:path/act3"
     }
-  ]
+  ],
+  "advancement": "mashup:path/act2"
 }

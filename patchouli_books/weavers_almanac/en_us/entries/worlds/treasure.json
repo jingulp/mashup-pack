@@ -11,7 +11,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)Underground, look for $(l)campsites$(): a bedroll, a lantern, a barrel and a chest. If the chest has teeth, it's a mimic. Hit it until it stops.$(li)Wear an artifact in its slot: press $(l)I$() for the Curios slots.$(li)Old chests start turning these up after the first few days.",
+      "text": "$(li)Underground, look for $(l)campsites$(): a bedroll, a lantern, a barrel and a chest. If the chest has teeth, it's a mimic. Hit it until it stops.$(li)Wear an artifact in its slot: press $(l)I$() for the Curios slots.$(li)Old chests start turning these up the morning after the first full iron.",
       "title": "Where and How"
     },
     {

@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Gifts are superpowers (Palladium). Passive gifts are always on. Gifts with an ability show up on the bar at the right of your screen.$(br2)$(li)$(l)V$() uses the ability shown.$(li)$(l)X$() switches to your next gift.$(br2)You can rebind them under Controls > Abilities.",
+      "text": "Gifts are superpowers (Palladium). Passive gifts are always on. Gifts with an ability show up on the ability bar at the bottom.$(br2)Hold $(l)V$() to choose what goes on the bar; $(l)V Z C Y ,$() use it.$(br2)You can rebind them under Controls.",
       "title": "Weaver Gifts"
     },
     {

@@ -8,7 +8,7 @@
     "description": "Beat the leader of a Civilizations city (the Weaver's Compass knows the way). Their coins and keys buy Lucky Blocks, trades and casino stakes.",
     "frame": "goal",
     "show_toast": false,
-    "announce_to_chat": true,
+    "announce_to_chat": false,
     "hidden": false
   },
   "criteria": {

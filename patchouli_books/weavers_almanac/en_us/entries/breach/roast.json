@@ -27,5 +27,6 @@
       "type": "patchouli:crafting",
       "recipe": "mashup:kaiju_roast"
     }
-  ]
+  ],
+  "advancement": "mashup:path/act3"
 }

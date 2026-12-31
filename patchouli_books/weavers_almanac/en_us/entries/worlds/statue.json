@@ -15,8 +15,8 @@
     },
     {
       "type": "patchouli:crafting",
-      "recipe": "mashup:statue_plinth",
-      "advancement": "mashup:path/act5"
+      "recipe": "mashup:statue_plinth"
     }
-  ]
+  ],
+  "advancement": "mashup:path/act5"
 }

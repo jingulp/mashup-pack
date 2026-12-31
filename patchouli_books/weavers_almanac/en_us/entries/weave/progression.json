@@ -6,16 +6,13 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "$(l)Arrival$() (days 1-5): roads, villages, Civilization trade, Lucky Blocks, your first dragon sighting.$(br2)$(l)Settler$() (5-20): titanium and uranium (Antarchy), tame your first dragon, first machines, your first copper Restoration Stand.",
-      "title": "Tiers"
+      "text": "There is no calendar. An act lasts until its boss falls, a week or a year. Beat any one of them and the next act opens for everyone. A stronger boss, met early, still opens only one.$(br2)Kaiju grow with the world, but beating one never opens an act.",
+      "title": "How It Goes"
     },
     {
       "type": "patchouli:text",
-      "text": "$(l)Warden$() (20-45): craft the eyes and face the first Usurpers, break into the World Below for rubies, pilot a Jaeger, Applied Energistics storage.$(br2)$(l)Paragon$() (45+): Leviathan, Scylla, the Harbinger, the Antarchy Queen and King, a Civilization god, Ultimate gear, the MekaSuit."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "$(l)Finale$(): forge the $(item)Breach Charge$() (it needs a Void Core from the Ender Guardian) and seal the Breach. The advancement $(l)The Weave Holds$() asks for one deed from every corner of the world."
+      "text": "$(l)Act I$(): iron, cities, the first machines, a Hearth.$(br)$(l)Act II$(): diamond, dragons, the old lairs.$(br)$(l)Act III$(): netherite, the End, bigger power.$(br2)The $(l)To Do$() page always says what opens the next one.",
+      "title": "The Acts"
     }
   ],
   "advancement": "mashup:way/open1"

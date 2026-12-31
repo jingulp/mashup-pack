@@ -22,5 +22,6 @@
       "title": "Going Below",
       "advancement": "mashup:path/act4"
     }
-  ]
+  ],
+  "advancement": "mashup:path/act4"
 }

@@ -8,7 +8,7 @@
     "description": "The Leviathan or Maledictus. Past this, Kaiju come at full strength and the Black Order hunts anyone carrying Stones.",
     "frame": "goal",
     "show_toast": false,
-    "announce_to_chat": true,
+    "announce_to_chat": false,
     "hidden": false
   },
   "criteria": {

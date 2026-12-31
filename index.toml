@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "THIRD_PARTY.txt"
-hash = "05f4aae898f64a4ec7664395fc1a8955d4526ebba6897a39fa47f4985cc61109"
+hash = "83d1974991ec8c5e4bcded9d0eaae7a129f0e04971c355515640d7f880b92ea6"
 
 [[files]]
 file = "addonpacks/mashup_gifts/data/mashup/palladium/powers/antling.json"
@@ -521,7 +521,7 @@ hash = "a5ba22e63061c1fb67f0f895f17681351eaeccc225faef966c29ee630593275e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "fda8cd499b3e731ebaa69924ff2d03dc22922c1db2494af8a450d78145bc2919"
+hash = "7b6aa2e49285817a0a69f30aaefa0ec43f05ebeb97543b67b74b3545f0577a45"
 
 [[files]]
 file = "config/farmersdelight-client.toml"
@@ -1784,27 +1784,27 @@ hash = "25660d106e1bc6f822f5c409353425e2899e141dbc7b474ac44267392cb808e2"
 
 [[files]]
 file = "config/openloader/data/mashup_weave/data/mashup/advancements/path/act1.json"
-hash = "8a0f1066c73b168d4d5687d0d944589f804b42bfa5ac92d50895056bd134865d"
+hash = "a0bc78900e9e6b27bfd4cec335683a33863b820992d4989166ff4eeaa1d65254"
 
 [[files]]
 file = "config/openloader/data/mashup_weave/data/mashup/advancements/path/act2.json"
-hash = "68d8e2af1b2abea7ed098c81137d34229b3d80125fc9fe731e7148fb896609a1"
+hash = "7d6e9002bb71bfb96f4933f6f0867636ffd24de8f873afbfb5b65583d67d6434"
 
 [[files]]
 file = "config/openloader/data/mashup_weave/data/mashup/advancements/path/act3.json"
-hash = "187d5fa0ec9388058ca6a4d4677007e0deb87a3783df8d806286c2ce551efd93"
+hash = "100faf41dca34139195131a734bb3fea22ce1f947a75c3d5bc4219e63e6026f7"
 
 [[files]]
 file = "config/openloader/data/mashup_weave/data/mashup/advancements/path/act4.json"
-hash = "b0b6a124153e32e5f999d943769ba55a33c7a36b20aa5e2725d9fddb86f58ba6"
+hash = "34d4234ffe542072627c9a45ee531e3d305db46aa2374e6742f540ac305154f6"
 
 [[files]]
 file = "config/openloader/data/mashup_weave/data/mashup/advancements/path/act5.json"
-hash = "00e32e7e332da7a08c8146f41abbd766fe71bf847f4d957c969fc3964daa5931"
+hash = "991bfd877cce0d9a7819635f6979527f1bdb9470d1b6b8ff56609e112660adec"
 
 [[files]]
 file = "config/openloader/data/mashup_weave/data/mashup/advancements/path/act6.json"
-hash = "3801250b87a48c27b9589958c20dba697db97e5927189067cd39df1730415e32"
+hash = "141573a2bb523a3d68245f56e5bb7b5440b020ca283837a2e89e776794b3f64c"
 
 [[files]]
 file = "config/openloader/data/mashup_weave/data/mashup/advancements/path/root.json"
@@ -6108,7 +6108,7 @@ hash = "347eee3037808a91e15687d92756981ac6954eef76d8a5c2b708044bd5fac2d6"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "8841db32fa8a06734601eb0e8d25521f9c2cd9e516f2e8e6e7665c6f41afe8f2"
+hash = "009e4a14438eb99b8ed6a48c4b4f56d1438aedf4da7ae6ef7f4b09f4fd35d64f"
 
 [[files]]
 file = "config/palladium-client.toml"
@@ -6376,12 +6376,12 @@ hash = "483f1a0209c8509c1505b15bed44108ee57e8b233152dafa1be0311c686d941a"
 
 [[files]]
 file = "config/showmeyourskin.json"
-hash = "bd5c765be884c9190731603cf1fe8ba2f83f4000e9919103556bf745f6008773"
+hash = "c7ed25dbafaa5064b35d99d23f854b102f8342d5278d0551f1fd1a14386c1e58"
 preserve = true
 
 [[files]]
 file = "config/sizeable_foliage.properties"
-hash = "196c164146aae5ffa6e42f14e576cfa6a4d6f4194226a1a4acd3bc239811621d"
+hash = "6158920f4d6f8f0cd4fd16617fde96bfa371971c2582e335a7e140437e3dbbfa"
 
 [[files]]
 file = "config/skinlayers.json"
@@ -7063,7 +7063,7 @@ metafile = true
 
 [[files]]
 file = "mods/mashup.pw.toml"
-hash = "7ad6ec9205d8aa1415117fcc07b0791e6ba56bcd31b334f82fe0562d727fc38c"
+hash = "9a1affbb36d797ed8b58e7e2360f032e5d3da1f6a731504845cec712b260e5d5"
 metafile = true
 
 [[files]]
@@ -7479,7 +7479,7 @@ hash = "04c837058e8efbc419008e6aa792c58fe8a8609382103623b3398b7af71bf2ad"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/breach/harpoon.json"
-hash = "d8162b5aaf2d7963fa210a8d72d851d33a384ced32aee5c5a8860a8f463389db"
+hash = "b1da010eadacf77ca5ef0f8655ad79902f8d85fb344a4e86342b01515618266d"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/breach/jaegers.json"
@@ -7491,11 +7491,11 @@ hash = "41a5cc980c4b589b12e2fcb78b22aee7cb632b706652d20b955377aff1f00095"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/breach/ribtown.json"
-hash = "f5891dec5bcb1a3e5ff50e8b553187c3001c562dde6b387b259ca02506561238"
+hash = "ebf665e2c730fc178049313dc30a92d5580d91b56478bd49afa0da86ece7e456"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/breach/roast.json"
-hash = "80cff0d0f835053d2832e5b3e4b2a2a751bde6e3227504911028f63ab15a55ed"
+hash = "1d57b62a43f363435c16118004a5a0f03190271694409e6ca385bf9e5b046ea3"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/breach/seal.json"
@@ -7579,7 +7579,7 @@ hash = "7bb588a3b95a1921705bd10c647b7307ceef026c15a6ba61d00b8997e2ed2a39"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/gifts/gifts_intro.json"
-hash = "0951fd5b06bf4b3671a592e63cdaa348fadbce9f2b61fddc96bdf4d874a05da2"
+hash = "5a0c574cbd2d4f9cc0e91b9381706b8969529ea714752bf9de7d201a42079b60"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/gifts/godspark.json"
@@ -7687,7 +7687,7 @@ hash = "17452c51f3e681a0768ba5ff8821a735ca9977c6ef3d0ee0370c2b50a8e5a196"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/mystic/first_spells.json"
-hash = "740e4d20bc62d5f7f97ea295d896e921ce9b393e9d08201b415a1ddd56392e9b"
+hash = "5914c66c60a8816b6257f27713ae3160cafc82be9d0ebcbd9beaacc0011c11e4"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/mystic/fizzle.json"
@@ -7739,7 +7739,7 @@ hash = "5cb358f1a810b4401d7b678d4c024b70bf504d9b66bb28421f56cd1b3bac8233"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/roads/malibu.json"
-hash = "674ea9f6c387881ef424f3de6e59008c0855dd0dd79500870a153b5b2025c358"
+hash = "9a58161704c76c499a4246fb1be29ca673d2d8c4bf7ad01b00b2c2b273771abf"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/roads/metropolis.json"
@@ -7827,7 +7827,7 @@ hash = "fac8ee292590cdb9b541c95b0dc324dc50c146fc4719c1647c126e9229aa0735"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/villains/stones.json"
-hash = "eafd7b3cb6bd7417cb56b28e0ce39c867dbbc0b86a5fe0bcb0aadbea0a6a6d62"
+hash = "ce1b7ac31d47c64821fdfe59283de490d364b1843b6910efd2479d8cce74c42b"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/villains/thanos.json"
@@ -7851,11 +7851,11 @@ hash = "8c4382886389fa6b898065494425b75c06a985f3a6d0086356bf1a61b2d6b7ce"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/weave/balance.json"
-hash = "2a1f397684613fddd8c26e75a8a576c37dcc7a6822ac8013787c47d187d29b9d"
+hash = "945acd470d60b6c27acebb34bd57a3f92d730d687e369f59dc57dbaf894b3e7e"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/weave/first_days.json"
-hash = "f7c303134eb7da7fab764ab8d74d32dd3817ef2ec51984253dcf31d2d954b08a"
+hash = "e3b4cd993f8cb5bc84df838fddc9dd3a8b4bc6ad1e18d034e021179c7c1ac88c"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/weave/hearth.json"
@@ -7863,15 +7863,15 @@ hash = "e5133e2752e5160814f345a9205768eb8512b5f56c26b0b2f2a492e0dc13d851"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/weave/keys.json"
-hash = "65c65d09425654b10e577712c1f908c0ecffdd2eb976d070ef9e110afa13ad06"
+hash = "2690df9ec3c2135fccda8d815e00f9ccd879a98af060e3b94d9407ac1a60d5c8"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/weave/long_way.json"
-hash = "7e75e7be9bdf87e28da2f5147a7d1db7f70f9bc2a33e8a2f5e4da8e7bef228d1"
+hash = "1be4b41ba7795ecf72eb7f30a57c0ebd9a0e0904e5fde045fe609d2398325445"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/weave/progression.json"
-hash = "7c46533d4cbedc32a926ef3aa5d662d807599302aa35cd85502941878e64533f"
+hash = "b4a378a026d48114e0d44c2db558f693587635da81d9ce61d9995d3279ed5abf"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/weave/still_minecraft.json"
@@ -7883,7 +7883,7 @@ hash = "ab6cc06fd4bb06373436f5168a3416c582fbc2736d327aea7f9118630d58d413"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/weave/the_path.json"
-hash = "36198e545200c737ecf16df6cecf86b5813ceee37f811915dc3bba0d3d2584c1"
+hash = "73ebb0ac361401c88dcc5a40a0f0076d098a0d691a49e927155334690c36b266"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/weave/threat_ladder.json"
@@ -7959,11 +7959,11 @@ hash = "ac2d9c59fab402525d0a09e5c3af114caebbc920b0164ef5027a6b5cfc302101"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/worlds/casino.json"
-hash = "3e36aa5ab690783b29a12a395247ddc1ca8f403f851e662574c63d3db3aa35d2"
+hash = "71a7fdd9c54fed24543309700632ab0c0a7e41692eeed2f5964d0079032a7bbb"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/worlds/civilizations.json"
-hash = "73601ed3a437c8f024d625c32ee50cbd456b5266db8043d18eff044a417b0723"
+hash = "0217818807debd4b7c2dbd485db9902d4a8ce1db861bad55d59706eaeefdfebf"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/worlds/companions.json"
@@ -8019,7 +8019,7 @@ hash = "da302aaffab603bd7817259aed478b2dee2392b8dd840137d914c10cad906e28"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/worlds/how_hard.json"
-hash = "766e822babcfa59fe7dabef83b910282bd802089279327023aa404313f6f3ee6"
+hash = "73f8264a03816ca80c700346156247e524d8f072ee20ccfc3304ea3875a06716"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/worlds/infinity.json"
@@ -8039,11 +8039,11 @@ hash = "7c3a5ba234f67de635e456a0e3f7b1646fa05cdcdc776f0882c8f50beef1bff9"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/worlds/moorings.json"
-hash = "61026d49b2de9a8fa15ccf80faebf4222838f2c21d5375c9fb6e66a55579d31d"
+hash = "1190cc5cecfb873d5852e3edd54dcb3ff94b645cf15a0eda9bcaa055b47cd87b"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/worlds/museum.json"
-hash = "daf47c2c865f06c5d84ccab610b10b3e24b97c9a1b8aee64835fd0ad5fb76cd1"
+hash = "9d0405ad67c1d3ef8af1c9e01bb87029ff2588733557b51cc17adec01798527a"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/worlds/patchwork.json"
@@ -8059,11 +8059,11 @@ hash = "f7a124b6a9646eb8cc59ddae22d9b01371a74b8bf3618c7b372ba23c31bd35c8"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/worlds/projector.json"
-hash = "9deef1bcb45dd960b1d0cc9a3a94dbeb72b34ecc1db31117f61748cc3da952c1"
+hash = "41fe132230787ecde157172500c51b6030d95a3f1de6e3464958563285fe49c9"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/worlds/raft.json"
-hash = "2bbc97d6c58254e9f2687e5c9c93f6cf3d63e9b217a657f5a02ab3d8c6951900"
+hash = "af2cabbcb6132b60a61560d560c1fb9908073380150ff2f8ba17b0fb2d622b25"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/worlds/raiders.json"
@@ -8083,7 +8083,7 @@ hash = "970867e419dbca117a0d0d575dd34e9ef62fed492a71de8dba565be7f38116d2"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/worlds/savage.json"
-hash = "fa1fc320be8ca9224da21f1058c655058bbe4b5627448f89a08d34cbf277b21c"
+hash = "461aec9dbcc8ba7e548b952db863e44e31555c32038f3e56a6ef35fab1b8367c"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/worlds/sewn.json"
@@ -8103,7 +8103,7 @@ hash = "1a6b3923d4bf679792749ca795b0338a8b5d200897f9e7c29ae44d80514b70eb"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/worlds/statue.json"
-hash = "a0abbee013933790531dda94f8f0aef0cffc5fb4b0baeb222a6ea4590ec64eba"
+hash = "41a7cfe80c54d341df300bc0b63d4546bd93b322b9e99aad3cd46f4944260806"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/worlds/talokan.json"
@@ -8115,7 +8115,7 @@ hash = "bc90b58046f0a2a4b0ca07cfd99e0f07582da1e9b3eeb310846698455f6be405"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/worlds/treasure.json"
-hash = "1e771cacaa7ce48a3f247267d9f9d0a87dde0692356fe3e384b7af672edfa798"
+hash = "0e9d40259c34c6ec73f69af619b743bdb15a7d881876583ab4cf2aa30ec4a18d"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/worlds/voyages.json"

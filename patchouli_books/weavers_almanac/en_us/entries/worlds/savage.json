@@ -21,19 +21,18 @@
     {
       "type": "patchouli:spotlight",
       "item": "alexscaves:serene_salad",
-      "text": "Something with teeth that long can still be made a friend. Get it to hold still, and feed it this. Then get on.$(br2)An $(l)egg$() taken home and hatched is easier, if its mother isn't looking.",
-      "advancement": "mashup:path/act2"
+      "text": "Something with teeth that long can still be made a friend. Get it to hold still, and feed it this. Then get on.$(br2)An $(l)egg$() taken home and hatched is easier, if its mother isn't looking."
     },
     {
       "type": "patchouli:spotlight",
       "item": "alexscaves:tough_hide",
-      "text": "On a cutting board, three leather. It also makes warm clothes in the local fashion.$(br2)$(l)Heavy bones$() go in the crushing wheels, and a dinosaur's $(l)chop$() feeds a whole table.",
-      "advancement": "mashup:path/act2"
+      "text": "On a cutting board, three leather. It also makes warm clothes in the local fashion.$(br2)$(l)Heavy bones$() go in the crushing wheels, and a dinosaur's $(l)chop$() feeds a whole table."
     },
     {
       "type": "patchouli:text",
       "text": "People lived there. Look in their huts: they left spears, amber, and lumps of $(l)antimetal$(), the metal that pushes.$(br2)Later, in Act V, their amber and bones can wake what sleeps in the $(l)volcano$().",
       "title": "Old Huts"
     }
-  ]
+  ],
+  "advancement": "mashup:path/act2"
 }

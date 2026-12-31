@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "$(li)$(l)Time Stone$(): The Kingpin keeps it in his vault.$(li)$(l)Mind Stone$(): The Green Goblin wears it on his glider.$(li)$(l)Reality Stone$(): Mysterio's illusions run on it.$(li)$(l)Space Stone$(): Ultron built his drone gates around it.$(li)$(l)Power Stone$(): It fell into the Breach: once the world reaches Act III, any Kaiju may carry it out.",
+      "text": "$(li)$(l)Time Stone$(): The Kingpin keeps it in his vault.$(li)$(l)Mind Stone$(): The Green Goblin wears it on his glider.$(li)$(l)Reality Stone$(): Mysterio's illusions run on it.$(li)$(l)Space Stone$(): Ultron built his drone gates around it.$(li)$(l)Power Stone$(): It fell into the Breach: from Act IV on, any Kaiju may carry it out.",
       "title": "The Stones"
     },
     {

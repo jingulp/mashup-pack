@@ -17,13 +17,12 @@
     {
       "type": "patchouli:spotlight",
       "item": "mashup:projector_lens",
-      "text": "Sometimes an Illusion Drone comes down with its lens whole.",
-      "advancement": "mashup:path/act2"
+      "text": "Sometimes an Illusion Drone comes down with its lens whole."
     },
     {
       "type": "patchouli:crafting",
-      "recipe": "mashup:stage_projector",
-      "advancement": "mashup:path/act2"
+      "recipe": "mashup:stage_projector"
     }
-  ]
+  ],
+  "advancement": "mashup:path/act2"
 }
