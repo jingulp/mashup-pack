@@ -161,6 +161,12 @@
       "type": "patchouli:text",
       "text": "Set an add-on within 4 blocks of your bench. Benches and add-ons are big: with no room they stay packed in a crate.",
       "advancement": "mashup:path/act1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Some parts nobody can make. You buy each one once.$(br2)$(li)$(l)Wayne Flight Fabric$(), for the Memory-Cloth Cape: Alfred, 16 gold, or any city's elder, 2 platinum and 6 gold.",
+      "title": "Who Sells What",
+      "advancement": "mashup:path/act1"
     }
   ]
 }

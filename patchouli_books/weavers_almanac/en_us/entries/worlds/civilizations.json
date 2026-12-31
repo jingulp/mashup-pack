@@ -27,7 +27,12 @@
     {
       "type": "patchouli:spotlight",
       "item": "mashup:gold_coin",
-      "text": "Nine silver. The Goblin Tinkerer's best work is priced in these."
+      "text": "Nine silver. The Goblin Tinkerer's bench is the first thing worth saving these for."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mashup:platinum_coin",
+      "text": "Nine gold. Every act pays more than the last, for errands, monsters, bosses and chests, and its best things cost more."
     },
     {
       "type": "patchouli:spotlight",

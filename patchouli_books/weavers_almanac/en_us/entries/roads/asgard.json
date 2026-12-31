@@ -89,6 +89,12 @@
       "type": "patchouli:text",
       "text": "Set an add-on within 4 blocks of your bench. Benches and add-ons are big: with no room they stay packed in a crate.",
       "advancement": "mashup:path/act1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Some parts nobody can make. You buy each one once.$(br2)$(li)$(l)Dwarven Pattern$(), for the Mjolnir mold: Eitri, 8 platinum, or any city's elder, 12 platinum.$(br)$(li)$(l)Groot's Arm$(), Stormbreaker's handle: the Ravager sells a twig for 8 platinum (an elder, 12). Raise it, then show Groot the axe's mold.",
+      "title": "Who Sells What",
+      "advancement": "mashup:path/act1"
     }
   ]
 }

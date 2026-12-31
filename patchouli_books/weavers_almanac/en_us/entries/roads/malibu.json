@@ -111,6 +111,12 @@
       "type": "patchouli:text",
       "text": "$(li)$(l)Suit Gantry$(): for the Hulkbuster, the Legion and the nanotech housing. Mechanical Crafters: sturdy sheets, a mechanical arm, repulsor coils, an elite circuit.$(br2)Set an add-on within 4 blocks of your bench. Benches and add-ons are big: with no room they stay packed in a crate.",
       "advancement": "mashup:path/act1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Some parts nobody can make. You buy each one once.$(br2)$(li)$(l)Refined Palladium$(), for the Mark I chestplate: the Salvage Agent, 16 gold, or any city's elder, 2 platinum and 6 gold.$(br)$(li)$(l)Vibranium Shipment$(), for the Nanotech Housing: the Salvage Agent, 10 platinum, or any city's elder, 15 platinum.",
+      "title": "Who Sells What",
+      "advancement": "mashup:path/act1"
     }
   ]
 }

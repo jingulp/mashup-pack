@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "THIRD_PARTY.txt"
-hash = "83d1974991ec8c5e4bcded9d0eaae7a129f0e04971c355515640d7f880b92ea6"
+hash = "dafbd331c012dd881be56a3d4e87ee76a1639d92ecb42a3649fd2cb312bb4f2d"
 
 [[files]]
 file = "addonpacks/mashup_gifts/data/mashup/palladium/powers/antling.json"
@@ -4512,7 +4512,7 @@ hash = "55ca3b05d787562350995ca75511d0a1cc7ccaf50363c2b78701b965c0f3a3ad"
 
 [[files]]
 file = "config/openloader/data/mashup_weave/data/mashup/recipes/heroes/mjolnir_mould.json"
-hash = "29162c5b201fac9a9741c10bd342efdabb444a9e9b529338aebd62ca74011dc2"
+hash = "4d38130bfffca51c84083235ec36fd0cf1f9b06943c55b492ff6bd41422edc15"
 
 [[files]]
 file = "config/openloader/data/mashup_weave/data/mashup/recipes/heroes/palladium_core.json"
@@ -7063,7 +7063,7 @@ metafile = true
 
 [[files]]
 file = "mods/mashup.pw.toml"
-hash = "9a1affbb36d797ed8b58e7e2360f032e5d3da1f6a731504845cec712b260e5d5"
+hash = "57c92c8b07ae3b0cea9a1cc22673a960fc29219ff9628b24dc290814d1bf7372"
 metafile = true
 
 [[files]]
@@ -7719,7 +7719,7 @@ hash = "c741f660def58e4260c204c2406356b384ceda0ba8429e06e49bdf968774d69c"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/roads/asgard.json"
-hash = "8033f02e7f9f2f7e56544d06a2f516d6a1925005404cfb40cd1ac0c9ff7794a0"
+hash = "227eef5f91f91fe3477b243d10a2a4daa20d08228f8832e180bc515c4018f154"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/roads/built_not_bought.json"
@@ -7727,7 +7727,7 @@ hash = "4aa8b5713fc8d2bf7ddd1b60dfa736e123d2b9aa9babe1530a41f48121606d34"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/roads/central_city.json"
-hash = "6ea897ac1fd2d3fc0e18eb9e99d3393e94b5620197eab3a757210ad8625d50ae"
+hash = "4427a9a291b449d297578855a14a805c907a4e218e7913fc8f1e1e58228ea193"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/roads/choosing.json"
@@ -7735,19 +7735,19 @@ hash = "4ea1ca3b21ead0fe4b6a491c72e8dd2ec269aeeb3ae2c80e7df7a2834b805936"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/roads/gotham.json"
-hash = "5cb358f1a810b4401d7b678d4c024b70bf504d9b66bb28421f56cd1b3bac8233"
+hash = "343753a9940b38a958b25412b347a178d1c1a08141d21485b1f9eb5352868f69"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/roads/malibu.json"
-hash = "9a58161704c76c499a4246fb1be29ca673d2d8c4bf7ad01b00b2c2b273771abf"
+hash = "db3d3edeb6552ed4c6b825f51076933513193ec9af8f21644391c4119f557003"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/roads/metropolis.json"
-hash = "c0899ae27eb17a4d59a728595ab0f6c68c793880ae299471081a57f403bc3c93"
+hash = "2816e84f56c47ff3d40d030daa48cef507185875164f32ea81eacd04ca50740c"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/roads/queens.json"
-hash = "a2c7e063993612e7c6585c42d1c27f43312c447ddb9de8aeae1a377e08c34d72"
+hash = "4028ce1446d1d7dee77853fce02590b9b7dcaf06c2b92b3988f6256046a0b998"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/usurpers/ancient_remnant.json"
@@ -7855,11 +7855,11 @@ hash = "945acd470d60b6c27acebb34bd57a3f92d730d687e369f59dc57dbaf894b3e7e"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/weave/first_days.json"
-hash = "e3b4cd993f8cb5bc84df838fddc9dd3a8b4bc6ad1e18d034e021179c7c1ac88c"
+hash = "7a6d3c5f9d99657d1294ca385e5b740957cb39d8438dded4af610e5657c07207"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/weave/hearth.json"
-hash = "e5133e2752e5160814f345a9205768eb8512b5f56c26b0b2f2a492e0dc13d851"
+hash = "15fed02b0a74806ff766830ae4cece511b4187cb7e06b8c76c2ea3d20a5de87b"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/weave/keys.json"
@@ -7919,7 +7919,7 @@ hash = "57de6aea1173511b3a781bfc6e1c1be14673282553f7b5beda937a4e0b2133ba"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/workshops/star_forge.json"
-hash = "ac9cdb28561a294f968a2b1334850cf2f47029df4d90c288593a2a41c98697aa"
+hash = "933572e354cbdfc100e7c6a62e2a1bf071e0bbf09e589b98996a348e429ed641"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/workshops/stark.json"
@@ -7963,7 +7963,7 @@ hash = "71a7fdd9c54fed24543309700632ab0c0a7e41692eeed2f5964d0079032a7bbb"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/worlds/civilizations.json"
-hash = "0217818807debd4b7c2dbd485db9902d4a8ce1db861bad55d59706eaeefdfebf"
+hash = "64fd30b5d77075571feec8cef857b7689964d4d8bf4e8a60e58939f48e678ce1"
 
 [[files]]
 file = "patchouli_books/weavers_almanac/en_us/entries/worlds/companions.json"

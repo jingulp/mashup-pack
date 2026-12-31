@@ -64,6 +64,12 @@
       "type": "patchouli:text",
       "text": "Set an add-on within 4 blocks of your bench. Benches and add-ons are big: with no room they stay packed in a crate.",
       "advancement": "mashup:path/act1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Some parts nobody can make. You buy each one once.$(br2)$(li)$(l)Web Fluid Catalyst$(), for the Web Wings: Dr. Cho, 3 platinum, or any city's elder, 4 platinum and 5 gold.",
+      "title": "Who Sells What",
+      "advancement": "mashup:path/act1"
     }
   ]
 }

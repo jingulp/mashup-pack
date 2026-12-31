@@ -11,7 +11,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(l)Makes:$() Mjolnir from 6 Uru, Stormbreaker from 8 Uru and a Royal Log."
+      "text": "$(l)Makes:$() Mjolnir from 6 Uru, Stormbreaker from 8 Uru and Groot's Arm."
     },
     {
       "type": "patchouli:text",
@@ -38,8 +38,12 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Feed it $(l)50,000 FE every tick$() for a minute (a fission plant, or a fusion reactor) through any side. Short of that, the star gutters and the work waits.$(br2)Put in the Uru and a mold; for Stormbreaker, a $(item)Royal Log$() from Antarchy for the haft. Crouch with an empty hand to take everything back out. Pipes can feed it too.",
+      "text": "Feed it $(l)50,000 FE every tick$() for a minute (a fission plant, or a fusion reactor) through any side. Short of that, the star gutters and the work waits.",
       "title": "Running It"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Put in the Uru and a mold; for Stormbreaker, $(item)Groot's Arm$() for the haft: show a grown Groot the axe's mold. Crouch with an empty hand to take everything back out. Pipes can feed it too."
     },
     {
       "type": "patchouli:spotlight",
@@ -70,7 +74,7 @@
     {
       "type": "patchouli:spotlight",
       "item": "legends_superheroes:stormbreaker",
-      "text": "8 Uru, the Stormbreaker mold and a Royal Log.$(br2)Eitri's axe, forged for the Infinity War: the worthy who first lift it are dressed for that war. It calls the $(l)Bifrost$(). Hover over it, and hold Shift, for its keys."
+      "text": "8 Uru, the Stormbreaker mold and Groot's Arm.$(br2)Eitri's axe, forged for the Infinity War: the worthy who first lift it are dressed for that war. It calls the $(l)Bifrost$(). Hover over it, and hold Shift, for its keys."
     },
     {
       "type": "patchouli:text",

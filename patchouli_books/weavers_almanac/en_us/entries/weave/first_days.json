@@ -20,7 +20,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)A $(l)Building Wand$() places a whole row or wall of blocks at once.$(li)Chests in ruins and dungeons hold their own loot for each of you: everyone gets to open them.$(li)If you die, you keep your things. Only the $(l)coins$() you carried fall where you did. Go back for them soon.",
+      "text": "$(li)A $(l)Building Wand$() places a whole row or wall of blocks at once.$(li)Chests in ruins and dungeons hold their own loot for each of you: everyone gets to open them.$(li)If you die, you keep your things. A seventh of your $(l)coins$() is gone; the rest lies where you fell. Walk back for it, or pay the $(l)Ferryman$() who comes to you.",
       "title": "Friends and Falls"
     },
     {

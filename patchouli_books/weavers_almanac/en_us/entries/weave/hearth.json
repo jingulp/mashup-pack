@@ -150,8 +150,13 @@
     {
       "type": "patchouli:spotlight",
       "item": "mashup:groot_cutting",
-      "text": "Do a contract and he throws in a $(l)twig in a pot$(). Give it light and a bottle of water a day; a jukebox close by makes it grow twice as fast.$(br2)Grown, he goes where you go. Use him with an empty hand and he $(l)stays$(), and the crops round him grow. Keep him close in a bad fight.",
+      "text": "Do a contract and he throws in a $(l)twig in a pot$(), or buy one. Give it light and a bottle of water a day; a jukebox close by makes it grow twice as fast.",
       "title": "The Twig",
+      "advancement": "mashup:way/open4"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Grown, he goes where you go. Use him with an empty hand and he $(l)stays$(), and the crops round him grow. Show him Stormbreaker's mold and he gives you its handle.",
       "advancement": "mashup:way/open4"
     },
     {

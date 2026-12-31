@@ -2,11 +2,14 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "pattern": [
-    "SSS",
+    "SPS",
     "SAS",
     " S "
   ],
   "key": {
+    "P": {
+      "item": "mashup:dwarven_pattern"
+    },
     "S": {
       "tag": "forge:ingots/steel"
     },
